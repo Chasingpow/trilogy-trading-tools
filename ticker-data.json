@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "entries": [
     {
-      "symbol": "SLGL",
-      "company": "Sol-Gel Technologies Ltd.",
-      "price": 193.84,
-      "changePct": 253.85177
+      "symbol": "EZGO",
+      "company": "EZGO Technologies Ltd.",
+      "price": 4.1,
+      "changePct": 230.64516
     },
     {
-      "symbol": "CIRC",
-      "company": "Circle8 Group, Inc.",
-      "price": 0.36,
-      "changePct": 163.15789
+      "symbol": "VGAS",
+      "company": "Verde Clean Fuels, Inc.",
+      "price": 3.05,
+      "changePct": 205.36644
     },
     {
-      "symbol": "POWB",
-      "company": "PowerBank Corporation",
-      "price": 1.7,
-      "changePct": -95.58671
+      "symbol": "IMCC",
+      "company": "IM Cannabis Corp.",
+      "price": 0.6291,
+      "changePct": -60.92547
     },
     {
-      "symbol": "RETO",
-      "company": "ReTo Eco-Solutions, Inc.",
-      "price": 11.85,
-      "changePct": 116.24088
+      "symbol": "BYAH",
+      "company": "Park Ha Biological Technol",
+      "price": 2.295,
+      "changePct": 91.25
     },
     {
-      "symbol": "DDC",
-      "company": "DDC Enterprise Limited",
-      "price": 1.36,
-      "changePct": 96.77776
+      "symbol": "TWG",
+      "company": "Top Wealth Group Holding L",
+      "price": 2.9155,
+      "changePct": 84.52532
     },
     {
-      "symbol": "PSIG",
-      "company": "PS International Group Ltd",
-      "price": 0.4091,
-      "changePct": -89.53708
+      "symbol": "OMH",
+      "company": "Ohmyhome Limited",
+      "price": 4.9909,
+      "changePct": -55.51782
     },
     {
-      "symbol": "SMMT",
-      "company": "Summit Therapeutics Inc.",
-      "price": 20.41,
-      "changePct": 92.00378
+      "symbol": "JEM",
+      "company": "707 Cayman Holdings Limite",
+      "price": 21.0449,
+      "changePct": 49.99929
     },
     {
-      "symbol": "APUS",
-      "company": "Apimeds Pharmaceuticals US",
-      "price": 4.22,
-      "changePct": 80.34188
+      "symbol": "OXBR",
+      "company": "Oxbridge Re Holdings Limit",
+      "price": 0.5513,
+      "changePct": 43.94256
     },
     {
-      "symbol": "ZYN",
-      "company": "PTL Limited Class A",
-      "price": 0.4999,
-      "changePct": -79.42798
+      "symbol": "NAK",
+      "company": "Northern Dynasty Minerals ",
+      "price": 0.3024,
+      "changePct": -45.87435
     },
     {
-      "symbol": "AEI",
-      "company": "Alset Inc.",
-      "price": 3.58,
-      "changePct": 78.10945
+      "symbol": "AIXI",
+      "company": "Xiao-I Corporation",
+      "price": 1.97,
+      "changePct": 40.71429
     },
     {
-      "symbol": "CNTY",
-      "company": "Century Casinos, Inc.",
-      "price": 0.4901,
-      "changePct": 57.58842
+      "symbol": "TGEN",
+      "company": "Tecogen Inc.",
+      "price": 2.7368,
+      "changePct": 36.84
     },
     {
-      "symbol": "DCX",
-      "company": "Digital Currency X Technol",
-      "price": 0.3472,
-      "changePct": -70.32479
+      "symbol": "OLOX",
+      "company": "Olenox Industries Inc",
+      "price": 0.3166,
+      "changePct": -39.20891
     }
   ]
 }
