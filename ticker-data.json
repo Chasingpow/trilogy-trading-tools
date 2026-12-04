@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "entries": [
     {
       "symbol": "INV",
       "company": "Innventure, Inc.",
-      "price": 0.2669,
-      "changePct": 424.36149
+      "price": 0.275,
+      "changePct": 440.27505
     },
     {
       "symbol": "AUID",
@@ -16,8 +16,8 @@
     {
       "symbol": "JEM",
       "company": "707 Cayman Holdings Limite",
-      "price": 1.8684,
-      "changePct": -94.15028
+      "price": 2.02,
+      "changePct": -93.67564
     },
     {
       "symbol": "CCTG",
@@ -50,10 +50,10 @@
       "changePct": 58.70855
     },
     {
-      "symbol": "TWG",
-      "company": "Top Wealth Group Holding L",
-      "price": 2.1501,
-      "changePct": -44.86923
+      "symbol": "YMAT",
+      "company": "J-Star Holding Co., Ltd. O",
+      "price": 0.3899,
+      "changePct": -44.3
     },
     {
       "symbol": "LICN",
@@ -68,10 +68,10 @@
       "changePct": 49.45652
     },
     {
-      "symbol": "YMAT",
-      "company": "J-Star Holding Co., Ltd. O",
-      "price": 0.3899,
-      "changePct": -44.3
+      "symbol": "TWG",
+      "company": "Top Wealth Group Holding L",
+      "price": 2.19,
+      "changePct": -43.84615
     }
   ]
 }
