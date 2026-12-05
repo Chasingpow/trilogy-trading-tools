@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "entries": [
     {
-      "symbol": "INV",
-      "company": "Innventure, Inc.",
-      "price": 0.275,
-      "changePct": 440.27505
+      "symbol": "EVRL",
+      "company": "Everli Global Holdings, In",
+      "price": 1.24,
+      "changePct": 170.03482
     },
     {
-      "symbol": "AUID",
-      "company": "authID Inc.",
-      "price": 0.4237,
-      "changePct": 160.41795
-    },
-    {
-      "symbol": "JEM",
-      "company": "707 Cayman Holdings Limite",
-      "price": 2.02,
-      "changePct": -93.67564
-    },
-    {
-      "symbol": "CCTG",
-      "company": "CCSC Technology Internatio",
-      "price": 12.31,
-      "changePct": 145.95405
-    },
-    {
-      "symbol": "FGL",
-      "company": "Founder Group Limited",
-      "price": 1.17,
-      "changePct": 122.6451
+      "symbol": "POLA",
+      "company": "Polar Power, Inc.",
+      "price": 0.3707,
+      "changePct": 88.6514
     },
     {
       "symbol": "RETO",
       "company": "ReTo Eco-Solutions, Inc.",
-      "price": 10.37,
-      "changePct": -66.53759
+      "price": 0.408,
+      "changePct": -96.06557
     },
     {
-      "symbol": "QXL",
-      "company": "Quantum X Labs Inc.",
-      "price": 4.17,
-      "changePct": 108.5
+      "symbol": "EHGO",
+      "company": "Eshallgo Inc. Class A Ordi",
+      "price": 3.45,
+      "changePct": 76.92308
     },
     {
-      "symbol": "QCLS",
-      "company": "Q/C Technologies, Inc.",
-      "price": 0.4547,
-      "changePct": 58.70855
+      "symbol": "FGL",
+      "company": "Founder Group Limited",
+      "price": 1.93,
+      "changePct": 64.95726
     },
     {
-      "symbol": "YMAT",
-      "company": "J-Star Holding Co., Ltd. O",
-      "price": 0.3899,
-      "changePct": -44.3
+      "symbol": "CCASX",
+      "company": "Conestoga Small Cap Fund I",
+      "price": 21.73,
+      "changePct": -65.86017
     },
     {
-      "symbol": "LICN",
-      "company": "Lichen International Limit",
-      "price": 2.14,
-      "changePct": 58.51852
+      "symbol": "JAGX",
+      "company": "Jaguar Health, Inc.",
+      "price": 8.48,
+      "changePct": 61.52381
     },
     {
-      "symbol": "WQEY",
-      "company": "WISeQey Corp",
-      "price": 11,
-      "changePct": 49.45652
+      "symbol": "SPWR",
+      "company": "SunPower Inc.",
+      "price": 3.6,
+      "changePct": 55.17241
     },
     {
-      "symbol": "TWG",
-      "company": "Top Wealth Group Holding L",
-      "price": 2.19,
-      "changePct": -43.84615
+      "symbol": "CCALX",
+      "company": "Conestoga Small Cap Instit",
+      "price": 23.6,
+      "changePct": -63.99146
+    },
+    {
+      "symbol": "GOVX",
+      "company": "GeoVax Labs, Inc.",
+      "price": 8.31,
+      "changePct": 53.60444
+    },
+    {
+      "symbol": "DPU",
+      "company": "Nexpu Ltd.",
+      "price": 1.22,
+      "changePct": 49.16249
+    },
+    {
+      "symbol": "NXAT",
+      "company": "Nexus Advanced Technologie",
+      "price": 0.439,
+      "changePct": -48.35294
     }
   ]
 }
