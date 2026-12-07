@@ -241,8 +241,8 @@
   /* dividend calendar: screenshot stage synced to the step rail + thumbnail strip */
   #dividends .product>*{min-width:0}
   #dividends .stage-url{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .stage-shots{position:relative;aspect-ratio:16/10;min-height:0;padding:0;background:#04060c}
-  .stage-shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;opacity:0;transition:opacity .7s ease}
+  .stage-shots{position:relative;aspect-ratio:16/11;min-height:0;padding:0;background:#04060c}
+  .stage-shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;opacity:0;transition:opacity .7s ease}
   .stage-shots img.on{opacity:1}
   .shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
   .shots figure{margin:0}
@@ -922,27 +922,27 @@
 <section class="section soon" id="soon">
   <div class="wrap">
     <div class="sec-head">
-      <canvas class="ghost-cv" data-word="NEXT UP" aria-hidden="true"></canvas>
-      <h2>The trilogy is <span class="serif-i grad-text">growing</span></h2>
+      <canvas class="ghost-cv" data-word="NEW" aria-hidden="true"></canvas>
+      <h2>Fresh out of the <span class="serif-i grad-text">lab</span></h2>
     </div>
     <div class="soon-grid">
       <div class="soon-card live">
-        <span class="soon-tag">LAUNCHING SOON</span>
+        <span class="soon-tag live">NOW AVAILABLE</span>
         <h3>The Reaction Lab</h3>
         <p>How the tape reacts to scheduled macro events — minute by minute. CPI, FOMC, jobs day and six more releases, backtested across years of 1-minute bars: hit rates, median moves, the range you must survive, and a quant desk read before you step into the candle.</p>
         <ul class="feat">
           <li><span class="f-t">Nine events, one workflow</span><span class="f-d">NFP · CPI · FOMC · PCE · PPI · retail · GDP · JOLTS · ISM, plus a release calendar with countdowns.</span></li>
         </ul>
-        <div class="card-cta"><a class="btn btn-brand" href="#waitlist" data-plan="The Reaction Lab">Get notified at launch</a></div>
+        <div class="card-cta"><a class="btn btn-brand" href="#pricing">$50 CAD/month · see pricing</a></div>
       </div>
-      <div class="soon-card">
-        <span class="soon-tag">COMING SOON</span>
+      <div class="soon-card live">
+        <span class="soon-tag live">NOW AVAILABLE</span>
         <h3>Trilogy Tax Edge</h3>
         <p>An AI tax agent built for traders, covering the CRA and the IRS. Ask it anything about your trading taxes and it answers only from canada.ca and irs.gov — with calculators for capital gains, wash sales and superficial losses, which account each holding belongs in, and contribution room.</p>
         <ul class="feat">
           <li><span class="f-t">Canada + US, cited answers</span><span class="f-d">A curated trader rulebook, five calculators, and every answer sourced from the tax authority itself.</span></li>
         </ul>
-        <div class="card-cta"><a class="btn btn-ghost" href="#waitlist" data-plan="Trilogy Tax Edge">Get notified at launch</a></div>
+        <div class="card-cta"><a class="btn btn-ghost" href="#pricing">From $39 CAD/month · see pricing</a></div>
       </div>
     </div>
     <div class="shipped">
@@ -1042,6 +1042,34 @@
           <li>Cancel anytime</li>
         </ul>
         <a class="btn btn-ghost" href="#waitlist" data-plan="Trilogy Journal">Join the launch list</a>
+      </div>
+      <div class="plan">
+        <span class="cycle">Monthly</span>
+        <p class="try-line">Try it 7 days — full refund, no questions.</p>
+        <h3>The Reaction Lab</h3>
+        <span class="amount">$50<small> CAD/mo</small></span>
+        <div class="yr-deal num">Year upfront: <b>$540</b><span class="pct">save 10%</span></div>
+        <p>Macro event reactions, minute by minute — CPI, FOMC, jobs day and six more releases.</p>
+        <ul class="feat">
+          <li>Nine releases, years of 1-minute bars</li>
+          <li>Hit rates, median moves, quant desk read</li>
+          <li>Release calendar with countdowns</li>
+        </ul>
+        <a class="btn btn-ghost" href="#waitlist" data-plan="The Reaction Lab">Join the launch list</a>
+      </div>
+      <div class="plan">
+        <span class="cycle">Monthly · Two tiers</span>
+        <p class="try-line">Try it 7 days — full refund, no questions.</p>
+        <h3>Trilogy Tax Edge</h3>
+        <span class="amount">$39<small> CAD/mo · Starter</small></span>
+        <div class="yr-deal num">Pro — 50 AI answers a month: <b>$69</b><span class="pct">CAD/mo</span></div>
+        <p>The AI tax agent for traders — CRA and IRS, every answer cited from the source.</p>
+        <ul class="feat">
+          <li>Starter: 25 AI answers a month</li>
+          <li>Five calculators + the trader rulebook</li>
+          <li>Only finished answers count against your quota</li>
+        </ul>
+        <a class="btn btn-ghost" href="#waitlist" data-plan="Trilogy Tax Edge">Join the launch list</a>
       </div>
       <div class="plan yr">
         <span class="cycle">Yearly</span>
@@ -1240,7 +1268,7 @@
     <button class="btn btn-ghost close-x" type="button" data-close>✕ Close</button>
     <h3>Privacy Policy</h3>
     <span class="updated">LAST UPDATED · NOVEMBER 10, 2026</span>
-    <p>This policy explains what Trilogy Trading Tools ("we", "us") collects when you use our products — the 3T Pro Scanner, Halal 3T Scanner, Trilogy Journal, Wealth Builder, and Dividend Calendar — why we collect it, and the control you have over it. We keep the data we hold to the minimum needed to run the products.</p>
+    <p>This policy explains what Trilogy Trading Tools ("we", "us") collects when you use our products — the 3T Pro Scanner, Halal 3T Scanner, Trilogy Journal, Wealth Builder, Dividend Calendar, The Reaction Lab, and Trilogy Tax Edge — why we collect it, and the control you have over it. Questions you ask Tax Edge's AI agent are processed by Anthropic (Claude) to generate the answer and are not used to train models. We keep the data we hold to the minimum needed to run the products.</p>
     <h4>What we collect</h4>
     <ul>
       <li><b>Account information</b> — your email address, and a display name if you set one.</li>
@@ -1277,7 +1305,7 @@
     <h3>Terms of Use</h3>
     <span class="updated">LAST UPDATED · NOVEMBER 10, 2026</span>
     <h4>The service</h4>
-    <p>Trilogy Trading Tools rents access to software: the 3T Pro Scanner, Halal 3T Scanner, and Trilogy Journal on monthly subscriptions, and Wealth Builder and the Dividend Calendar on yearly plans. Your subscription is a licence to use the tools while it is active — not a purchase of the software.</p>
+    <p>Trilogy Trading Tools rents access to software: the 3T Pro Scanner, Halal 3T Scanner, Trilogy Journal, The Reaction Lab, and Trilogy Tax Edge on monthly subscriptions, and Wealth Builder and the Dividend Calendar on yearly plans. Trilogy Tax Edge provides general tax information drawn from official government sources; it is not tax, legal, or accounting advice, and anything that matters should be confirmed with a qualified professional. Your subscription is a licence to use the tools while it is active — not a purchase of the software.</p>
     <h4>Billing &amp; cancellation</h4>
     <p>Monthly plans renew each month and can be cancelled anytime — access continues to the end of the paid period. If a monthly tool does not earn its keep, email us within the first 7 days of your first subscription to it for a full refund. Annual-upfront plans cover twelve months at the discounted rate. Payments are processed by Stripe.</p>
     <h4>Not financial advice</h4>
