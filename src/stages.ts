@@ -4,7 +4,7 @@
  */
 import { $$, reduced } from './util';
 
-type DemoKey = 'scanner' | 'journal' | 'wealth';
+type DemoKey = 'scanner' | 'journal' | 'wealth' | 'dividends';
 const STEP_INTERVAL_MS = 4500;
 
 export function initStages(): void {
@@ -19,6 +19,8 @@ export function initStages(): void {
     const rail = rails.get(demo);
     if (!rail) return;
     [...rail.children].forEach((step, j) => step.classList.toggle('on', j === index));
+    // screenshot stages (no footage) show the frame that matches the active step
+    $$(`[data-shots="${demo}"] img`).forEach((img, j) => img.classList.toggle('on', j === index));
   }
 
   const timers = new Map<DemoKey, number>();
@@ -67,7 +69,7 @@ export function initStages(): void {
     entries.forEach(entry => {
       const section = entry.target.closest('section');
       if (!section) return;
-      const key = (['scanner', 'journal', 'wealth'] as DemoKey[])
+      const key = (['scanner', 'journal', 'wealth', 'dividends'] as DemoKey[])
         .find(k => k === section.id);
       if (!key) return;
       if (entry.isIntersecting && !running.has(key)) { running.add(key); startLoop(key); }

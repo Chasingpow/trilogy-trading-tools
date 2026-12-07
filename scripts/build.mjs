@@ -62,6 +62,7 @@ const plans = [
   { name: 'Halal 3T Scanner', price: 200, unit: 'MON', desc: 'The 3T scanning engine on a Sharia-compliant, AAOIFI-screened universe.' },
   { name: 'Trilogy Journal', price: 100, unit: 'MON', desc: 'Trading journal with fast trade logging, live win rate, profit factor and average R, and the 3D Edge Surface.' },
   { name: 'Wealth Builder', price: 200, unit: 'ANN', desc: 'Budgeting app built around the Trilogy Split, with a bill calendar, card interest tracker and savings goals.' },
+  { name: 'Dividend Calendar', price: 100, unit: 'ANN', desc: 'Dividend income calendar for US and Canadian ETFs: weekly, monthly and quarterly payers, DRIP, account-placement tax checks for Canadians, and a total return check.' },
 ];
 
 const jsonLd = (obj) => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`;
@@ -306,7 +307,7 @@ function fillTrust(html) {
     .replace('<!-- PROOF-BLOCK (filled by the build from src/proof.json when proof entries exist) -->\n', proofHtml ? proofHtml + '\n' : '');
 }
 
-const homeDesc = 'Trilogy Trading Tools - rent the 3T Pro Scanner, Halal 3T Scanner, Trilogy Journal, and Wealth Builder. Find the move, prove your edge, keep what the market gives you.';
+const homeDesc = 'Trilogy Trading Tools - rent the 3T Pro Scanner, Halal 3T Scanner, Trilogy Journal, Wealth Builder, and Dividend Calendar. Find the move, prove your edge, keep what the market gives you.';
 const stripAboutOnly = (html) => html.replace(/<!-- ABOUT-ONLY[\s\S]*?<!-- \/ABOUT-ONLY -->\n?/g, '');
 const stripPricingOnly = (html) => html.replace(/ *<!-- PRICING-ONLY[\s\S]*?<!-- \/PRICING-ONLY -->\n?/g, '');
 const siteBase = fillTrust(videoAsFile.replace('<!-- CHANGELOG-LATEST (filled by the build from src/changelog.json) -->', changelogLatest()));
@@ -321,7 +322,7 @@ const pages = [
   {
     file: 'pricing/index.html', path: '/pricing/', body: subpage(site, 'pricing'),
     title: 'Trading Tool Pricing in CAD - Trilogy',
-    description: 'CAD pricing: 3T Pro Scanner $175/mo, Halal 3T Scanner $200/mo, Journal $100/mo, Wealth Builder $200/yr, bundles from $225/mo. Cancel anytime.',
+    description: 'CAD pricing: 3T Pro Scanner $175/mo, Halal 3T Scanner $200/mo, Journal $100/mo, Wealth Builder $200/yr, Dividend Calendar $100/yr, bundles from $225/mo. Cancel anytime.',
     ld: products.map(jsonLd).join('\n') + '\n' + faqLd(block(videoAsFile, 'pricing')),
   },
   {
@@ -424,7 +425,7 @@ Sitemap: ${SITE}/sitemap.xml
 `);
 writeFileSync(resolve(root, 'llms.txt'), `# Trilogy Trading Tools
 
-> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, and a budgeting app, sold month to month in CAD. Pre-launch: plans are open on a launch list.
+> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, a budgeting app and a dividend calendar, priced in CAD. Pre-launch: plans are open on a launch list.
 
 ## Tools
 ${plans.map(p => `- ${p.name}: $${p.price} CAD/${p.unit === 'MON' ? 'mo' : 'yr'}. ${p.desc}`).join('\n')}

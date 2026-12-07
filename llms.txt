@@ -1,12 +1,13 @@
 # Trilogy Trading Tools
 
-> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, and a budgeting app, sold month to month in CAD. Pre-launch: plans are open on a launch list.
+> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, a budgeting app and a dividend calendar, priced in CAD. Pre-launch: plans are open on a launch list.
 
 ## Tools
 - 3T Pro Scanner: $175 CAD/mo. Real-time small-cap gapper scanner: live gap %, volume and float, dual charts and audio alerts, premarket through power hour.
 - Halal 3T Scanner: $200 CAD/mo. The 3T scanning engine on a Sharia-compliant, AAOIFI-screened universe.
 - Trilogy Journal: $100 CAD/mo. Trading journal with fast trade logging, live win rate, profit factor and average R, and the 3D Edge Surface.
 - Wealth Builder: $200 CAD/yr. Budgeting app built around the Trilogy Split, with a bill calendar, card interest tracker and savings goals.
+- Dividend Calendar: $100 CAD/yr. Dividend income calendar for US and Canadian ETFs: weekly, monthly and quarterly payers, DRIP, account-placement tax checks for Canadians, and a total return check.
 
 ## Bundles
 - Trader Pack (3T Pro Scanner + Trilogy Journal): $225 CAD/mo
