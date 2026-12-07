@@ -257,7 +257,8 @@
 
   /* ---------- coming soon ---------- */
   .soon{background:color-mix(in srgb,var(--surface) 82%,transparent);border-block:1px solid var(--line-soft)}
-  .soon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+  .soon-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch;
+    max-width:880px;margin:0 auto}
   @media (max-width:980px){.soon-grid{grid-template-columns:1fr}}
   .soon-card{border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;
     flex-direction:column;gap:14px;background:var(--surface);box-shadow:var(--sh-card)}
