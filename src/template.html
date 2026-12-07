@@ -245,10 +245,12 @@
   .soon-meter .mfill{height:100%;width:78%;border-radius:5px;background:var(--brand-grad)}
 
   /* ---------- pricing ---------- */
-  .plans{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
-  .plans>.plan{grid-column:span 2}.plans>.plan.yr{grid-column:span 3}
-  @media (max-width:1020px){.plans{grid-template-columns:1fr 1fr}.plans>.plan,.plans>.plan.yr{grid-column:auto}}
-  @media (max-width:620px){.plans{grid-template-columns:1fr}}
+  .plans{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+  .plans>.plan{flex:0 1 352px;min-width:280px;display:flex;flex-direction:column;gap:14px}
+  @media (max-width:680px){.plans>.plan{flex-basis:100%}}
+  .plans-label{margin:38px auto 16px;text-align:center;font-size:12px;font-weight:700;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+  .plans-label:first-of-type{margin-top:0}
   .plan{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;
     display:grid;gap:14px;align-content:start;box-shadow:var(--sh-card);position:relative}
   .plan.hl{border-color:var(--brand)}
@@ -258,7 +260,7 @@
   .plan .amount small,.bundle .amount small{font-size:15px;color:var(--ink-3);font-weight:600}
   .plan p{margin:0;color:var(--ink-2);font-size:14.5px}
   .plan .feat li{font-size:14px}
-  .plan .btn{justify-self:start;margin-top:6px}
+  .plan .btn{align-self:flex-start;margin-top:auto}
   .plans-note{margin-top:26px;color:var(--ink-3);font-size:14px;text-align:center}
 
   /* package deals */
@@ -960,10 +962,10 @@
       <h2>Rent the tools you <span class="serif-i grad-text">need</span></h2>
       <p>Month to month on the trading tools, simple yearly plans on Wealth Builder and the Dividend Calendar. All prices in CAD. Cancel anytime. <a href="#waitlist">Join the launch list ↓</a></p>
     </div>
+    <p class="plans-label">Monthly tools · 7-day full refund · cancel anytime</p>
     <div class="plans">
       <div class="plan hl">
         <span class="cycle">Monthly</span>
-        <p class="try-line">Try it 7 days — full refund, no questions.</p>
         <h3>3T Pro Scanner</h3>
         <span class="amount">$175<small> CAD/mo</small></span>
         <div class="yr-deal num">Year upfront: <b>$1,890</b><span class="pct">save 10%</span></div>
@@ -973,12 +975,11 @@
           <li>Premarket through power hour</li>
           <li>Cancel anytime</li>
         </ul>
-        <p class="value-line">What the $175 covers: a board built only for small-cap momentum, real-time data included, and a 7-day refund. That is about what Trade Ideas Standard costs in Canadian dollars ($127 USD/mo), but this board is tuned for low-float gappers instead of every US stock. <a href="/vs/trade-ideas">Compare →</a></p>
+        <p class="value-line">Roughly Trade Ideas money, tuned for low-float gappers instead of every US stock. <a href="/vs/trade-ideas">Compare →</a></p>
         <a class="btn btn-brand" href="#waitlist" data-plan="3T Pro Scanner">Join the launch list</a>
       </div>
       <div class="plan">
         <span class="cycle">Monthly</span>
-        <p class="try-line">Try it 7 days — full refund, no questions.</p>
         <h3>Halal 3T Scanner</h3>
         <span class="amount">$200<small> CAD/mo</small></span>
         <div class="yr-deal num">Year upfront: <b>$2,160</b><span class="pct">save 10%</span></div>
@@ -993,7 +994,6 @@
       </div>
       <div class="plan">
         <span class="cycle">Monthly</span>
-        <p class="try-line">Try it 7 days — full refund, no questions.</p>
         <h3>Trilogy Journal</h3>
         <span class="amount">$100<small> CAD/mo</small></span>
         <div class="yr-deal num">Year upfront: <b>$1,080</b><span class="pct">save 10%</span></div>
@@ -1007,7 +1007,6 @@
       </div>
       <div class="plan">
         <span class="cycle">Monthly</span>
-        <p class="try-line">Try it 7 days — full refund, no questions.</p>
         <h3>The Reaction Lab</h3>
         <span class="amount">$50<small> CAD/mo</small></span>
         <div class="yr-deal num">Year upfront: <b>$540</b><span class="pct">save 10%</span></div>
@@ -1021,7 +1020,6 @@
       </div>
       <div class="plan">
         <span class="cycle">Monthly · Two tiers</span>
-        <p class="try-line">Try it 7 days — full refund, no questions.</p>
         <h3>Trilogy Tax Edge</h3>
         <span class="amount">$39<small> CAD/mo · Starter</small></span>
         <div class="yr-deal num">Pro — 50 AI answers a month: <b>$69</b><span class="pct">CAD/mo</span></div>
