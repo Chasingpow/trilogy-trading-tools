@@ -26,7 +26,7 @@ const PRODUCTS: Record<string, { id: string; yearlyOnly?: boolean; bundle?: bool
   'Trilogy Journal': { id: 'journal', ready: true },
   'The Reaction Lab': { id: 'reaction-lab', ready: true },
   'Trilogy Tax Edge': { id: 'tax-edge-starter', ready: true },
-  'Wealth Builder': { id: 'wealth', yearlyOnly: true, ready: false },
+  'Wealth Builder': { id: 'wealth', yearlyOnly: true, ready: true },
   'Dividend Calendar': { id: 'dividends', yearlyOnly: true, ready: true },
   'Trader Pack': { id: 'trader-pack', bundle: true, ready: true },
   'Halal Trader Pack': { id: 'halal-pack', bundle: true, ready: false },
