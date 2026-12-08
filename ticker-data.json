@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "entries": [
     {
-      "symbol": "EVRL",
-      "company": "Everli Global Holdings, In",
-      "price": 1.24,
-      "changePct": 170.03482
+      "symbol": "JLHL",
+      "company": "Julong Holding Limited",
+      "price": 9.42,
+      "changePct": 122.85309
     },
     {
-      "symbol": "POLA",
-      "company": "Polar Power, Inc.",
-      "price": 0.3707,
-      "changePct": 88.6514
+      "symbol": "CHGA",
+      "company": "Change Agents Corp.",
+      "price": 1.16,
+      "changePct": 85.30351
     },
     {
-      "symbol": "RETO",
-      "company": "ReTo Eco-Solutions, Inc.",
-      "price": 0.408,
-      "changePct": -96.06557
+      "symbol": "SXTC",
+      "company": "China SXT Pharmaceuticals,",
+      "price": 0.22,
+      "changePct": -93.71429
     },
     {
-      "symbol": "EHGO",
-      "company": "Eshallgo Inc. Class A Ordi",
-      "price": 3.45,
-      "changePct": 76.92308
+      "symbol": "IPXG",
+      "company": "Inflection Point Acquisiti",
+      "price": 7.22,
+      "changePct": 85.12821
+    },
+    {
+      "symbol": "ELRY",
+      "company": "Elroy Air, Inc.",
+      "price": 6.95,
+      "changePct": 78.20513
+    },
+    {
+      "symbol": "JYD",
+      "company": "Jayud Global Logistics Lim",
+      "price": 0.4603,
+      "changePct": -73.69714
+    },
+    {
+      "symbol": "WFF",
+      "company": "WF Holding Limited",
+      "price": 1.16,
+      "changePct": 62.21507
+    },
+    {
+      "symbol": "ZYN",
+      "company": "PTL Limited Class A",
+      "price": 0.3946,
+      "changePct": 60.1461
+    },
+    {
+      "symbol": "EPRX",
+      "company": "Eupraxia Pharmaceuticals I",
+      "price": 2.56,
+      "changePct": -59.17065
+    },
+    {
+      "symbol": "IZM",
+      "company": "ICZOOM Group Inc.",
+      "price": 0.828,
+      "changePct": 45.11041
+    },
+    {
+      "symbol": "POAS",
+      "company": "Phaos Technology Holdings ",
+      "price": 2.09,
+      "changePct": 43.64261
     },
     {
       "symbol": "FGL",
       "company": "Founder Group Limited",
-      "price": 1.93,
-      "changePct": 64.95726
-    },
-    {
-      "symbol": "CCASX",
-      "company": "Conestoga Small Cap Fund I",
-      "price": 21.73,
-      "changePct": -65.86017
-    },
-    {
-      "symbol": "JAGX",
-      "company": "Jaguar Health, Inc.",
-      "price": 8.48,
-      "changePct": 61.52381
-    },
-    {
-      "symbol": "SPWR",
-      "company": "SunPower Inc.",
-      "price": 3.6,
-      "changePct": 55.17241
-    },
-    {
-      "symbol": "CCALX",
-      "company": "Conestoga Small Cap Instit",
-      "price": 23.6,
-      "changePct": -63.99146
-    },
-    {
-      "symbol": "GOVX",
-      "company": "GeoVax Labs, Inc.",
-      "price": 8.31,
-      "changePct": 53.60444
-    },
-    {
-      "symbol": "DPU",
-      "company": "Nexpu Ltd.",
-      "price": 1.22,
-      "changePct": 49.16249
-    },
-    {
-      "symbol": "NXAT",
-      "company": "Nexus Advanced Technologie",
-      "price": 0.439,
-      "changePct": -48.35294
+      "price": 0.8826,
+      "changePct": -54.26943
     }
   ]
 }
