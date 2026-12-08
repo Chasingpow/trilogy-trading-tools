@@ -25,7 +25,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Trilogy Journal","applicationCategory":"FinanceApplication","operatingSystem":"Web browser","description":"Trading journal with fast trade logging, live win rate, profit factor and average R, and the 3D Edge Surface.","url":"https://trilogytradingtools.com/pricing/","publisher":{"@type":"Organization","name":"Trilogy Trading Tools"},"offers":{"@type":"Offer","price":"100","priceCurrency":"CAD","url":"https://trilogytradingtools.com/pricing/","priceSpecification":{"@type":"UnitPriceSpecification","price":"100","priceCurrency":"CAD","unitCode":"MON"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Wealth Builder","applicationCategory":"FinanceApplication","operatingSystem":"Web browser","description":"Budgeting app built around the Trilogy Split, with a bill calendar, card interest tracker and savings goals.","url":"https://trilogytradingtools.com/pricing/","publisher":{"@type":"Organization","name":"Trilogy Trading Tools"},"offers":{"@type":"Offer","price":"200","priceCurrency":"CAD","url":"https://trilogytradingtools.com/pricing/","priceSpecification":{"@type":"UnitPriceSpecification","price":"200","priceCurrency":"CAD","unitCode":"ANN"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dividend Calendar","applicationCategory":"FinanceApplication","operatingSystem":"Web browser","description":"Dividend income calendar for US and Canadian ETFs: weekly, monthly and quarterly payers, DRIP, account-placement tax checks for Canadians, and a total return check.","url":"https://trilogytradingtools.com/pricing/","publisher":{"@type":"Organization","name":"Trilogy Trading Tools"},"offers":{"@type":"Offer","price":"100","priceCurrency":"CAD","url":"https://trilogytradingtools.com/pricing/","priceSpecification":{"@type":"UnitPriceSpecification","price":"100","priceCurrency":"CAD","unitCode":"ANN"}}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I cancel anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes. Monthly tools renew each month and you can cancel whenever you like — access runs to the end of the period you paid for. No long contracts."}},{"@type":"Question","name":"Is there a trial or refund?","acceptedAnswer":{"@type":"Answer","text":"First 7 days on any monthly tool: full refund if it does not earn its keep. Just email us."}},{"@type":"Question","name":"What currency are the prices in?","acceptedAnswer":{"@type":"Answer","text":"All prices are in Canadian dollars (CAD). Pay the year upfront and take 10% off any monthly tool or package."}},{"@type":"Question","name":"How is payment handled?","acceptedAnswer":{"@type":"Answer","text":"Checkout and billing run entirely through Stripe. We never see or store your card number."}},{"@type":"Question","name":"Is the market data real-time?","acceptedAnswer":{"@type":"Answer","text":"Yes. The scanner runs on real-time US stock data from Massive (formerly Polygon.io), and the board refreshes about every 8 seconds from premarket through after-hours. Like any market data feed, it can occasionally lag or carry an error, so confirm the price in your broker before you place an order."}},{"@type":"Question","name":"Does the scanner tell me what to trade?","acceptedAnswer":{"@type":"Answer","text":"No. These are tools for finding, reviewing and planning your own trades — nothing here is financial advice, and you make every call. Trading involves substantial risk of loss."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I cancel anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes. Monthly tools renew each month and you can cancel whenever you like — access runs to the end of the period you paid for. No long contracts."}},{"@type":"Question","name":"What currency are the prices in?","acceptedAnswer":{"@type":"Answer","text":"All prices are in Canadian dollars (CAD). Pay the year upfront and take 10% off any monthly tool or package."}},{"@type":"Question","name":"How is payment handled?","acceptedAnswer":{"@type":"Answer","text":"Checkout and billing run entirely through Stripe. We never see or store your card number."}},{"@type":"Question","name":"Is the market data real-time?","acceptedAnswer":{"@type":"Answer","text":"Yes. The scanner runs on real-time US stock data from Massive (formerly Polygon.io), and the board refreshes about every 8 seconds from premarket through after-hours. Like any market data feed, it can occasionally lag or carry an error, so confirm the price in your broker before you place an order."}},{"@type":"Question","name":"Does the scanner tell me what to trade?","acceptedAnswer":{"@type":"Answer","text":"No. These are tools for finding, reviewing and planning your own trades — nothing here is financial advice, and you make every call. Trading involves substantial risk of loss."}}]}</script>
 </head>
 <body style="margin:0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -314,6 +314,13 @@
   .yr-deal{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);
     background:var(--brand-soft);border-radius:10px;padding:8px 12px}
   .yr-deal b{color:var(--brand-ink);font-weight:800}
+  .yr-link{font-size:12.5px;font-weight:700;color:var(--brand-ink);text-decoration:underline;text-underline-offset:2px}
+  .yr-deal .yr-link{margin-left:8px}
+  .bundle .b-buy{display:flex;flex-direction:column;gap:8px;align-items:flex-start;margin-top:6px}
+  .trial-offer{margin:36px 0 28px;padding:20px 22px;border-radius:18px;border:1px solid var(--line);background:var(--surface)}
+  .trial-offer h3{margin:0 0 10px}
+  .trial-offer ul{margin:0;padding-left:18px;display:grid;gap:6px;color:var(--ink-2);font-size:14.5px;line-height:1.55}
+  [data-when][hidden]{display:none!important}
   .yr-deal .pct{margin-left:auto;font-size:10.5px;font-weight:800;letter-spacing:.06em;
     color:var(--gain-ink);background:var(--gain-soft);border-radius:999px;padding:3px 9px;text-transform:uppercase}
 
@@ -690,7 +697,8 @@
     </div>
     <span class="hero-note">Rented month-to-month — no long contracts. Now with the Halal 3T Scanner and the Dividend Calendar.</span>
     <!-- Refund guarantee: 7 days, confirmed by owner 2026-11-10. Terms match. -->
-    <p class="guarantee">First 7 days on any monthly tool: full refund if the board does not earn its keep.</p>
+    <p class="guarantee" data-when="launchlist">First 7 days on any monthly tool: full refund if the board does not earn its keep.</p>
+    <p class="guarantee" data-when="checkout" hidden>Try any single tool free for 7 days. Cancel before day 8 and you pay nothing.</p>
   </div>
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track" id="tickerTrack"></div>
@@ -989,7 +997,8 @@
       <h2>Rent the tools you <span class="serif-i grad-text">need</span></h2>
       <p>Month to month on the trading tools, simple yearly plans on Wealth Builder and the Dividend Calendar. All prices in CAD. Cancel anytime. <a href="#waitlist">Join the launch list ↓</a></p>
     </div>
-    <p class="plans-label">Monthly tools · 7-day full refund · cancel anytime</p>
+    <p class="plans-label" data-when="launchlist">Monthly tools · 7-day full refund · cancel anytime</p>
+    <p class="plans-label" data-when="checkout" hidden>Every single tool · 7-day free trial · cancel anytime</p>
     <div class="plans">
       <div class="plan hl">
         <span class="cycle">Monthly</span>
@@ -1085,6 +1094,16 @@
     </div>
 
 
+    <div class="trial-offer" data-when="checkout" hidden>
+      <h3>Try any tool <span class="serif-i grad-text">free for 7 days</span></h3>
+      <ul>
+        <li><b>Pick one tool.</b> The scanner, the Journal, the Reaction Lab, Tax Edge or the Dividend Calendar: start a 7-day free trial on whichever you want to try first.</li>
+        <li><b>Card up front, nothing charged for 7 days.</b> You add a card to start. It's charged on day 8 unless you cancel before then, from Manage billing in the app.</li>
+        <li><b>One free trial per person.</b> It covers one tool, once, across all of Trilogy. After that, every tool is a regular subscription.</li>
+        <li><b>Bundles skip the trial</b> and start at the bundle price straight away.</li>
+      </ul>
+    </div>
+
     <div class="bundles-head" id="waitlist">
       <h3>Package <span class="serif-i grad-text">deals</span></h3>
       <p>Each tool is stronger next to the others — the discount is just the bonus. Pay the year upfront and take another <b>10% off any package or monthly tool</b>.</p>
@@ -1159,7 +1178,8 @@
     </div>
     <div class="faq">
       <details><summary>Can I cancel anytime?</summary><p>Yes. Monthly tools renew each month and you can cancel whenever you like — access runs to the end of the period you paid for. No long contracts.</p></details>
-      <details><summary>Is there a trial or refund?</summary><p>First 7 days on any monthly tool: full refund if it does not earn its keep. Just email us.</p></details>
+      <details data-when="launchlist"><summary>Is there a trial or refund?</summary><p>First 7 days on any monthly tool: full refund if it does not earn its keep. Just email us.</p></details>
+      <details data-when="checkout" hidden><summary>Is there a free trial?</summary><p>Yes. Every single tool starts with a 7-day free trial. A card is needed to start, and it's charged on day 8 unless you cancel first; cancel any time from Manage billing in the app. One free trial per person across all Trilogy tools, so pick the one you want to try first. Bundles don't include a trial.</p></details>
       <details><summary>What currency are the prices in?</summary><p>All prices are in Canadian dollars (CAD). Pay the year upfront and take 10% off any monthly tool or package.</p></details>
       <details><summary>How is payment handled?</summary><p>Checkout and billing run entirely through Stripe. We never see or store your card number.</p></details>
       <details><summary>Is the market data real-time?</summary><p>Yes. The scanner runs on real-time US stock data from Massive (formerly Polygon.io), and the board refreshes about every 8 seconds from premarket through after-hours. Like any market data feed, it can occasionally lag or carry an error, so confirm the price in your broker before you place an order.</p></details>
@@ -1834,6 +1854,75 @@ Tool: ${plan.value || "Not sure yet"}`);
     });
   }
 
+  // src/checkout.ts
+  var CHECKOUT_LIVE = false;
+  var CHECKOUT_URL = "https://trilogy-trading-journal-production.up.railway.app/api/checkout";
+  var PRODUCTS = {
+    "3T Pro Scanner": { id: "scanner", ready: true },
+    "Halal 3T Scanner": { id: "halal", ready: false },
+    "Trilogy Journal": { id: "journal", ready: true },
+    "The Reaction Lab": { id: "reaction-lab", ready: true },
+    "Trilogy Tax Edge": { id: "tax-edge-starter", ready: true },
+    "Wealth Builder": { id: "wealth", yearlyOnly: true, ready: false },
+    "Dividend Calendar": { id: "dividends", yearlyOnly: true, ready: true },
+    "Trader Pack": { id: "trader-pack", bundle: true, ready: true },
+    "Halal Trader Pack": { id: "halal-pack", bundle: true, ready: false },
+    "The Full Trilogy": { id: "full-trilogy", bundle: true, ready: false }
+  };
+  function enabled() {
+    if (CHECKOUT_LIVE) return true;
+    try {
+      const q = new URLSearchParams(location.search).get("checkout");
+      if (q === "1") sessionStorage.setItem("trilogy-checkout", "1");
+      if (q === "0") sessionStorage.removeItem("trilogy-checkout");
+      return sessionStorage.getItem("trilogy-checkout") === "1";
+    } catch {
+      return false;
+    }
+  }
+  var link = (id, interval) => `${CHECKOUT_URL}?product=${encodeURIComponent(id)}&interval=${interval}`;
+  function initCheckout() {
+    if (!enabled()) return;
+    document.documentElement.classList.add("checkout-on");
+    $$("a[data-plan]").forEach((a) => {
+      const p = PRODUCTS[a.dataset.plan ?? ""];
+      if (!p || !p.ready) return;
+      a.href = link(p.id, p.yearlyOnly ? "year" : "month");
+      a.removeAttribute("data-plan");
+      if (!p.bundle && a.classList.contains("btn")) {
+        a.textContent = "Start 7-day free trial";
+        const yr = a.closest(".plan")?.querySelector(".yr-deal");
+        if (yr && !p.yearlyOnly && !yr.querySelector("a")) {
+          const y = document.createElement("a");
+          y.className = "yr-link";
+          if (p.id === "tax-edge-starter") {
+            y.href = link("tax-edge-pro", "month");
+            y.textContent = "Start with Pro";
+          } else {
+            y.href = link(p.id, "year");
+            y.textContent = "Pay yearly";
+          }
+          yr.appendChild(y);
+        }
+      }
+    });
+    $$(".bundle").forEach((card) => {
+      const name = card.querySelector("h3")?.textContent?.trim() ?? "";
+      const p = PRODUCTS[name];
+      if (!p || !p.ready || card.querySelector(".b-buy")) return;
+      const row = document.createElement("div");
+      row.className = "b-buy";
+      row.innerHTML = `<a class="btn btn-brand" href="${link(p.id, "month")}">Get the ${name} · monthly</a><a class="yr-link" href="${link(p.id, "year")}">or pay the year upfront</a>`;
+      card.appendChild(row);
+    });
+    $$('[data-when="launchlist"]').forEach((el) => {
+      el.hidden = true;
+    });
+    $$('[data-when="checkout"]').forEach((el) => {
+      el.hidden = false;
+    });
+  }
+
   // src/aichat.ts
   var esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   function renderMarkdown(src) {
@@ -2021,6 +2110,7 @@ Tool: ${plan.value || "Not sure yet"}`);
   initCandleWords();
   initTicker();
   initStages();
+  initCheckout();
   initWaitlist();
   initAiChat();
 })();

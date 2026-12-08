@@ -308,6 +308,13 @@
   .yr-deal{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);
     background:var(--brand-soft);border-radius:10px;padding:8px 12px}
   .yr-deal b{color:var(--brand-ink);font-weight:800}
+  .yr-link{font-size:12.5px;font-weight:700;color:var(--brand-ink);text-decoration:underline;text-underline-offset:2px}
+  .yr-deal .yr-link{margin-left:8px}
+  .bundle .b-buy{display:flex;flex-direction:column;gap:8px;align-items:flex-start;margin-top:6px}
+  .trial-offer{margin:36px 0 28px;padding:20px 22px;border-radius:18px;border:1px solid var(--line);background:var(--surface)}
+  .trial-offer h3{margin:0 0 10px}
+  .trial-offer ul{margin:0;padding-left:18px;display:grid;gap:6px;color:var(--ink-2);font-size:14.5px;line-height:1.55}
+  [data-when][hidden]{display:none!important}
   .yr-deal .pct{margin-left:auto;font-size:10.5px;font-weight:800;letter-spacing:.06em;
     color:var(--gain-ink);background:var(--gain-soft);border-radius:999px;padding:3px 9px;text-transform:uppercase}
 
@@ -1291,6 +1298,75 @@ Tool: ${plan.value || "Not sure yet"}`);
     });
   }
 
+  // src/checkout.ts
+  var CHECKOUT_LIVE = false;
+  var CHECKOUT_URL = "https://trilogy-trading-journal-production.up.railway.app/api/checkout";
+  var PRODUCTS = {
+    "3T Pro Scanner": { id: "scanner", ready: true },
+    "Halal 3T Scanner": { id: "halal", ready: false },
+    "Trilogy Journal": { id: "journal", ready: true },
+    "The Reaction Lab": { id: "reaction-lab", ready: true },
+    "Trilogy Tax Edge": { id: "tax-edge-starter", ready: true },
+    "Wealth Builder": { id: "wealth", yearlyOnly: true, ready: false },
+    "Dividend Calendar": { id: "dividends", yearlyOnly: true, ready: true },
+    "Trader Pack": { id: "trader-pack", bundle: true, ready: true },
+    "Halal Trader Pack": { id: "halal-pack", bundle: true, ready: false },
+    "The Full Trilogy": { id: "full-trilogy", bundle: true, ready: false }
+  };
+  function enabled() {
+    if (CHECKOUT_LIVE) return true;
+    try {
+      const q = new URLSearchParams(location.search).get("checkout");
+      if (q === "1") sessionStorage.setItem("trilogy-checkout", "1");
+      if (q === "0") sessionStorage.removeItem("trilogy-checkout");
+      return sessionStorage.getItem("trilogy-checkout") === "1";
+    } catch {
+      return false;
+    }
+  }
+  var link = (id, interval) => `${CHECKOUT_URL}?product=${encodeURIComponent(id)}&interval=${interval}`;
+  function initCheckout() {
+    if (!enabled()) return;
+    document.documentElement.classList.add("checkout-on");
+    $$("a[data-plan]").forEach((a) => {
+      const p = PRODUCTS[a.dataset.plan ?? ""];
+      if (!p || !p.ready) return;
+      a.href = link(p.id, p.yearlyOnly ? "year" : "month");
+      a.removeAttribute("data-plan");
+      if (!p.bundle && a.classList.contains("btn")) {
+        a.textContent = "Start 7-day free trial";
+        const yr = a.closest(".plan")?.querySelector(".yr-deal");
+        if (yr && !p.yearlyOnly && !yr.querySelector("a")) {
+          const y = document.createElement("a");
+          y.className = "yr-link";
+          if (p.id === "tax-edge-starter") {
+            y.href = link("tax-edge-pro", "month");
+            y.textContent = "Start with Pro";
+          } else {
+            y.href = link(p.id, "year");
+            y.textContent = "Pay yearly";
+          }
+          yr.appendChild(y);
+        }
+      }
+    });
+    $$(".bundle").forEach((card) => {
+      const name = card.querySelector("h3")?.textContent?.trim() ?? "";
+      const p = PRODUCTS[name];
+      if (!p || !p.ready || card.querySelector(".b-buy")) return;
+      const row = document.createElement("div");
+      row.className = "b-buy";
+      row.innerHTML = `<a class="btn btn-brand" href="${link(p.id, "month")}">Get the ${name} · monthly</a><a class="yr-link" href="${link(p.id, "year")}">or pay the year upfront</a>`;
+      card.appendChild(row);
+    });
+    $$('[data-when="launchlist"]').forEach((el) => {
+      el.hidden = true;
+    });
+    $$('[data-when="checkout"]').forEach((el) => {
+      el.hidden = false;
+    });
+  }
+
   // src/aichat.ts
   var esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   function renderMarkdown(src) {
@@ -1478,6 +1554,7 @@ Tool: ${plan.value || "Not sure yet"}`);
   initCandleWords();
   initTicker();
   initStages();
+  initCheckout();
   initWaitlist();
   initAiChat();
 })();
