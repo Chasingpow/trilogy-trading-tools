@@ -8,7 +8,7 @@ Edit src/template.html (not the generated pages). Content between `<!-- PAGE:nam
 ## Owner TODOs (search the template for `TODO(owner)`)
 - Launch-list form: posts to Formspree (https://formspree.io/f/xkjrnvnq, free plan 50/month); emptying data-endpoint falls back to a prefilled email.
 - Trust data: set `waitlistCount` and add third-party `proof` entries in `src/proof.json` (nothing renders while empty). Testimonials are live (`#traders`); add more as `.quote` cards with an initials avatar.
-- 7-day refund policy (confirmed): shown on the hero, monthly plans, FAQ and Terms; change all together.
+- 7-day free trial on every single tool, no refunds after (owner, 2026-12-08; replaced the 7-day refund): shown on the hero, plans, FAQ, Terms and the vs pages; change all together.
 - og-image.png and logo.png are rendered from scripts/assets/*.html.
 
 ## Blog (HeyCatch)

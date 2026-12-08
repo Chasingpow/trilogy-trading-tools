@@ -10,7 +10,7 @@
  *  - single tools: "Start 7-day free trial" (monthly; Wealth Builder and the
  *    Dividend Calendar are yearly) and a "Year upfront" link (no trial);
  *  - bundles: a buy button, no trial;
- *  - the 7-day refund wording is swapped for the trial offer and the
+ *  - the launch-list wording is swapped for the checkout offer and the
  *    "one free trial per person" section is shown.
  * Tools not yet on the shared login stay on the launch list (READY below).
  */

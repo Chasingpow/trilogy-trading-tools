@@ -31,7 +31,7 @@ Small-cap momentum traders at every level: complete beginners, aspiring day trad
 - Halal 3T Scanner: the same scanning engine on a Sharia-compliant, AAOIFI-screened universe. $200 CAD/mo.
 - Trilogy Journal: trade journal with fast logging, live win rate, profit factor and average R, and a 3D Edge Surface that shows which setups and times actually pay. $100 CAD/mo.
 - Wealth Builder: budgeting app built around the Trilogy Split (55% living, 5% giving, 10% safety, 15% investing, 15% freedom; every dollar gets a job the moment it lands), with a bill calendar, card interest tracker and savings goals. $200 CAD/yr.
-- Bundles: Trader Pack (scanner + journal) $225 CAD/mo; Halal Trader Pack $275 CAD/mo; Full Trilogy $325 CAD/mo. 10% off when paying a year upfront. Month to month, cancel anytime, 7-day refund on monthly tools.
+- Bundles: Trader Pack (scanner + journal) $225 CAD/mo; Halal Trader Pack $275 CAD/mo; Full Trilogy $325 CAD/mo. 10% off when paying a year upfront. Month to month, cancel anytime. Every single tool starts with a 7-day free trial (one per person; bundles have none); after that, payments are not refunded, and cancelling keeps access to the end of the paid period.
 - Prices can change. Point people to trilogytradingtools.com/pricing for current prices. For account or billing help, email info@trilogytradingtools.com.
 
 ## Style
