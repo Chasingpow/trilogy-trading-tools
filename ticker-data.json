@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "entries": [
     {
-      "symbol": "JLHL",
-      "company": "Julong Holding Limited",
-      "price": 9.42,
-      "changePct": 122.85309
+      "symbol": "FAMI",
+      "company": "Farmmi, Inc.",
+      "price": 0.3791,
+      "changePct": 273.12992
     },
     {
-      "symbol": "CHGA",
-      "company": "Change Agents Corp.",
-      "price": 1.16,
-      "changePct": 85.30351
+      "symbol": "MYND",
+      "company": "Mynd.ai, Inc.",
+      "price": 2.18,
+      "changePct": 118
     },
     {
-      "symbol": "SXTC",
-      "company": "China SXT Pharmaceuticals,",
-      "price": 0.22,
-      "changePct": -93.71429
+      "symbol": "IMUX",
+      "company": "Immunic, Inc.",
+      "price": 1.08,
+      "changePct": -85.97403
     },
     {
-      "symbol": "IPXG",
-      "company": "Inflection Point Acquisiti",
-      "price": 7.22,
-      "changePct": 85.12821
+      "symbol": "MYSE",
+      "company": "Myseum Inc.",
+      "price": 1.34,
+      "changePct": 97.94638
     },
     {
-      "symbol": "ELRY",
-      "company": "Elroy Air, Inc.",
-      "price": 6.95,
-      "changePct": 78.20513
+      "symbol": "RAYA",
+      "company": "Erayak Power Solution Grou",
+      "price": 1.005,
+      "changePct": 76.00701
     },
     {
-      "symbol": "JYD",
-      "company": "Jayud Global Logistics Lim",
-      "price": 0.4603,
-      "changePct": -73.69714
+      "symbol": "FVN",
+      "company": "Future Vision II Acquisiti",
+      "price": 10,
+      "changePct": -57.80591
     },
     {
-      "symbol": "WFF",
-      "company": "WF Holding Limited",
-      "price": 1.16,
-      "changePct": 62.21507
+      "symbol": "AUID",
+      "company": "authID Inc.",
+      "price": 0.3987,
+      "changePct": 75.63877
     },
     {
-      "symbol": "ZYN",
-      "company": "PTL Limited Class A",
-      "price": 0.3946,
-      "changePct": 60.1461
+      "symbol": "JZ",
+      "company": "Jianzhi Education Technolo",
+      "price": 1.34,
+      "changePct": 67.01982
     },
     {
-      "symbol": "EPRX",
-      "company": "Eupraxia Pharmaceuticals I",
-      "price": 2.56,
-      "changePct": -59.17065
+      "symbol": "JEM",
+      "company": "707 Cayman Holdings Limite",
+      "price": 0.5227,
+      "changePct": -54.54783
     },
     {
-      "symbol": "IZM",
-      "company": "ICZOOM Group Inc.",
-      "price": 0.828,
-      "changePct": 45.11041
+      "symbol": "RPGL",
+      "company": "Republic Power Group Limit",
+      "price": 15.99,
+      "changePct": 52.14082
     },
     {
-      "symbol": "POAS",
-      "company": "Phaos Technology Holdings ",
-      "price": 2.09,
-      "changePct": 43.64261
+      "symbol": "SPWR",
+      "company": "SunPower Inc.",
+      "price": 5.28,
+      "changePct": 47.48603
     },
     {
-      "symbol": "FGL",
-      "company": "Founder Group Limited",
-      "price": 0.8826,
-      "changePct": -54.26943
+      "symbol": "DRMA",
+      "company": "Dermata Therapeutics, Inc.",
+      "price": 0.224,
+      "changePct": -51.18762
     }
   ]
 }
