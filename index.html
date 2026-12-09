@@ -1872,7 +1872,7 @@ Tool: ${plan.value || "Not sure yet"}`);
   function enabled() {
     if (CHECKOUT_LIVE) return true;
     try {
-      const q = new URLSearchParams(location.search).get("checkout");
+      const q = (new URLSearchParams(location.search).get("checkout") ?? "").replace(/[^01]/g, "");
       if (q === "1") sessionStorage.setItem("trilogy-checkout", "1");
       if (q === "0") sessionStorage.removeItem("trilogy-checkout");
       return sessionStorage.getItem("trilogy-checkout") === "1";

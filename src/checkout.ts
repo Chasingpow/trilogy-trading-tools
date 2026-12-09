@@ -36,7 +36,8 @@ const PRODUCTS: Record<string, { id: string; yearlyOnly?: boolean; bundle?: bool
 function enabled(): boolean {
   if (CHECKOUT_LIVE) return true;
   try {
-    const q = new URLSearchParams(location.search).get('checkout');
+    // Tolerate stray punctuation pasted with the link (e.g. "?checkout=1.").
+    const q = (new URLSearchParams(location.search).get('checkout') ?? '').replace(/[^01]/g, '');
     if (q === '1') sessionStorage.setItem('trilogy-checkout', '1');
     if (q === '0') sessionStorage.removeItem('trilogy-checkout');
     return sessionStorage.getItem('trilogy-checkout') === '1';
