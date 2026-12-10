@@ -22,15 +22,15 @@ const CHECKOUT_URL = 'https://trilogy-trading-journal-production.up.railway.app/
 /** Button label (data-plan) -> catalog product id, and whether that tool is on the shared login yet. */
 const PRODUCTS: Record<string, { id: string; yearlyOnly?: boolean; bundle?: boolean; ready: boolean }> = {
   '3T Pro Scanner': { id: 'scanner', ready: true },
-  'Halal 3T Scanner': { id: 'halal', ready: false },
+  'Halal 3T Scanner': { id: 'halal', ready: true },
   'Trilogy Journal': { id: 'journal', ready: true },
   'The Reaction Lab': { id: 'reaction-lab', ready: true },
   'Trilogy Tax Edge': { id: 'tax-edge-starter', ready: true },
   'Wealth Builder': { id: 'wealth', yearlyOnly: true, ready: true },
   'Dividend Calendar': { id: 'dividends', yearlyOnly: true, ready: true },
   'Trader Pack': { id: 'trader-pack', bundle: true, ready: true },
-  'Halal Trader Pack': { id: 'halal-pack', bundle: true, ready: false },
-  'The Full Trilogy': { id: 'full-trilogy', bundle: true, ready: false },
+  'Halal Trader Pack': { id: 'halal-pack', bundle: true, ready: true },
+  'The Full Trilogy': { id: 'full-trilogy', bundle: true, ready: true },
 };
 
 function enabled(): boolean {

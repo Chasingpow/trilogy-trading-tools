@@ -1859,15 +1859,15 @@ Tool: ${plan.value || "Not sure yet"}`);
   var CHECKOUT_URL = "https://trilogy-trading-journal-production.up.railway.app/api/checkout";
   var PRODUCTS = {
     "3T Pro Scanner": { id: "scanner", ready: true },
-    "Halal 3T Scanner": { id: "halal", ready: false },
+    "Halal 3T Scanner": { id: "halal", ready: true },
     "Trilogy Journal": { id: "journal", ready: true },
     "The Reaction Lab": { id: "reaction-lab", ready: true },
     "Trilogy Tax Edge": { id: "tax-edge-starter", ready: true },
     "Wealth Builder": { id: "wealth", yearlyOnly: true, ready: true },
     "Dividend Calendar": { id: "dividends", yearlyOnly: true, ready: true },
     "Trader Pack": { id: "trader-pack", bundle: true, ready: true },
-    "Halal Trader Pack": { id: "halal-pack", bundle: true, ready: false },
-    "The Full Trilogy": { id: "full-trilogy", bundle: true, ready: false }
+    "Halal Trader Pack": { id: "halal-pack", bundle: true, ready: true },
+    "The Full Trilogy": { id: "full-trilogy", bundle: true, ready: true }
   };
   function enabled() {
     if (CHECKOUT_LIVE) return true;
