@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
     {
       "symbol": "FAMI",
       "company": "Farmmi, Inc.",
-      "price": 0.3791,
-      "changePct": 273.12992
+      "price": 2.25,
+      "changePct": 493.51095
     },
     {
-      "symbol": "MYND",
-      "company": "Mynd.ai, Inc.",
-      "price": 2.18,
-      "changePct": 118
+      "symbol": "XHG",
+      "company": "XChange TEC.INC",
+      "price": 7.92,
+      "changePct": 146.72897
     },
     {
-      "symbol": "IMUX",
-      "company": "Immunic, Inc.",
-      "price": 1.08,
-      "changePct": -85.97403
+      "symbol": "IVA",
+      "company": "Inventiva S.A.",
+      "price": 0.5163,
+      "changePct": -82.61616
     },
     {
-      "symbol": "MYSE",
-      "company": "Myseum Inc.",
-      "price": 1.34,
-      "changePct": 97.94638
+      "symbol": "DTSS",
+      "company": "Datasea Intelligent Techno",
+      "price": 1.14,
+      "changePct": 105.3684
     },
     {
-      "symbol": "RAYA",
-      "company": "Erayak Power Solution Grou",
-      "price": 1.005,
-      "changePct": 76.00701
+      "symbol": "MOBX",
+      "company": "Mobix Labs, Inc.",
+      "price": 1.75,
+      "changePct": 87.08574
     },
     {
-      "symbol": "FVN",
-      "company": "Future Vision II Acquisiti",
-      "price": 10,
-      "changePct": -57.80591
+      "symbol": "CURR",
+      "company": "Currenc Group, Inc.",
+      "price": 0.9118,
+      "changePct": -62.93496
     },
     {
-      "symbol": "AUID",
-      "company": "authID Inc.",
-      "price": 0.3987,
-      "changePct": 75.63877
+      "symbol": "AVXX",
+      "company": "Defiance Daily Target 2X L",
+      "price": 16.51,
+      "changePct": 67.44422
     },
     {
-      "symbol": "JZ",
-      "company": "Jianzhi Education Technolo",
-      "price": 1.34,
-      "changePct": 67.01982
+      "symbol": "MBX",
+      "company": "MBX Biosciences, Inc. Comm",
+      "price": 80.38,
+      "changePct": 64.0743
     },
     {
-      "symbol": "JEM",
-      "company": "707 Cayman Holdings Limite",
-      "price": 0.5227,
-      "changePct": -54.54783
+      "symbol": "YAAS",
+      "company": "Youxin Technology Ltd",
+      "price": 1.81,
+      "changePct": -60.65217
     },
     {
-      "symbol": "RPGL",
-      "company": "Republic Power Group Limit",
-      "price": 15.99,
-      "changePct": 52.14082
+      "symbol": "TANH",
+      "company": "Tantech Holdings Ltd",
+      "price": 26.64,
+      "changePct": 52.22857
     },
     {
-      "symbol": "SPWR",
-      "company": "SunPower Inc.",
-      "price": 5.28,
-      "changePct": 47.48603
+      "symbol": "NUS",
+      "company": "Nu Skin Enterprises, Inc.",
+      "price": 5.16,
+      "changePct": 42.93629
     },
     {
-      "symbol": "DRMA",
-      "company": "Dermata Therapeutics, Inc.",
-      "price": 0.224,
-      "changePct": -51.18762
+      "symbol": "TGHL",
+      "company": "Growhub Ltd",
+      "price": 0.5207,
+      "changePct": -58.344
     }
   ]
 }
