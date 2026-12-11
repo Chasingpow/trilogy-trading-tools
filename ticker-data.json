@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "entries": [
+    {
+      "symbol": "OLOX",
+      "company": "Olenox Industries Inc",
+      "price": 0.2304,
+      "changePct": 125.44031
+    },
+    {
+      "symbol": "TOPP",
+      "company": "Toppoint Holdings Inc.",
+      "price": 0.92,
+      "changePct": 114.55224
+    },
     {
       "symbol": "FAMI",
       "company": "Farmmi, Inc.",
-      "price": 2.25,
-      "changePct": 493.51095
+      "price": 0.275,
+      "changePct": -87.77778
+    },
+    {
+      "symbol": "JUNS",
+      "company": "Jupiter Neurosciences, Inc",
+      "price": 1.2,
+      "changePct": 109.79021
+    },
+    {
+      "symbol": "PDC",
+      "company": "Perpetuals.com Ltd",
+      "price": 0.7901,
+      "changePct": 85.07847
     },
     {
       "symbol": "XHG",
       "company": "XChange TEC.INC",
-      "price": 7.92,
-      "changePct": 146.72897
+      "price": 2.9,
+      "changePct": -63.38384
     },
     {
-      "symbol": "IVA",
-      "company": "Inventiva S.A.",
-      "price": 0.5163,
-      "changePct": -82.61616
+      "symbol": "AURE",
+      "company": "Aurelion Inc.",
+      "price": 0.7639,
+      "changePct": 67.59544
     },
     {
-      "symbol": "DTSS",
-      "company": "Datasea Intelligent Techno",
-      "price": 1.14,
-      "changePct": 105.3684
+      "symbol": "JZ",
+      "company": "Jianzhi Education Technolo",
+      "price": 2.165,
+      "changePct": 64.01515
     },
     {
-      "symbol": "MOBX",
-      "company": "Mobix Labs, Inc.",
-      "price": 1.75,
-      "changePct": 87.08574
+      "symbol": "MEI",
+      "company": "Methode Electronics, Inc.",
+      "price": 4.33,
+      "changePct": -57.4238
     },
     {
-      "symbol": "CURR",
-      "company": "Currenc Group, Inc.",
-      "price": 0.9118,
-      "changePct": -62.93496
+      "symbol": "HDRN",
+      "company": "GigCapital7 Corp.",
+      "price": 0.34,
+      "changePct": 57.04388
     },
     {
-      "symbol": "AVXX",
-      "company": "Defiance Daily Target 2X L",
-      "price": 16.51,
-      "changePct": 67.44422
+      "symbol": "YDKG",
+      "company": "Yueda Digital Holding, Inc",
+      "price": 0.65,
+      "changePct": 49.42529
     },
     {
-      "symbol": "MBX",
-      "company": "MBX Biosciences, Inc. Comm",
-      "price": 80.38,
-      "changePct": 64.0743
-    },
-    {
-      "symbol": "YAAS",
-      "company": "Youxin Technology Ltd",
-      "price": 1.81,
-      "changePct": -60.65217
-    },
-    {
-      "symbol": "TANH",
-      "company": "Tantech Holdings Ltd",
-      "price": 26.64,
-      "changePct": 52.22857
-    },
-    {
-      "symbol": "NUS",
-      "company": "Nu Skin Enterprises, Inc.",
-      "price": 5.16,
-      "changePct": 42.93629
-    },
-    {
-      "symbol": "TGHL",
-      "company": "Growhub Ltd",
-      "price": 0.5207,
-      "changePct": -58.344
+      "symbol": "ACRV",
+      "company": "Acrivon Therapeutics, Inc.",
+      "price": 0.3901,
+      "changePct": -55.83107
     }
   ]
 }
