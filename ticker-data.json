@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "entries": [
     {
-      "symbol": "OLOX",
-      "company": "Olenox Industries Inc",
-      "price": 0.2304,
-      "changePct": 125.44031
+      "symbol": "CABO",
+      "company": "Cable One, Inc.",
+      "price": 3.95,
+      "changePct": 169.16525
     },
     {
-      "symbol": "TOPP",
-      "company": "Toppoint Holdings Inc.",
-      "price": 0.92,
-      "changePct": 114.55224
+      "symbol": "GNLN",
+      "company": "Greenlane Holdings, Inc.",
+      "price": 1.15,
+      "changePct": 137.1134
     },
     {
-      "symbol": "FAMI",
-      "company": "Farmmi, Inc.",
-      "price": 0.275,
-      "changePct": -87.77778
+      "symbol": "LVWR",
+      "company": "LiveWire Group, Inc.",
+      "price": 0.5021,
+      "changePct": -62.24812
     },
     {
-      "symbol": "JUNS",
-      "company": "Jupiter Neurosciences, Inc",
-      "price": 1.2,
-      "changePct": 109.79021
+      "symbol": "ZSQR",
+      "company": "Coeptis Therapeutics Holdi",
+      "price": 3,
+      "changePct": 79.64072
     },
     {
-      "symbol": "PDC",
-      "company": "Perpetuals.com Ltd",
-      "price": 0.7901,
-      "changePct": 85.07847
+      "symbol": "PASW",
+      "company": "Ping An Biomedical Co., Lt",
+      "price": 1.21,
+      "changePct": 61.31183
     },
     {
-      "symbol": "XHG",
-      "company": "XChange TEC.INC",
-      "price": 2.9,
-      "changePct": -63.38384
+      "symbol": "TRNR",
+      "company": "Interactive Strength Inc.",
+      "price": 0.2082,
+      "changePct": -41.35211
     },
     {
-      "symbol": "AURE",
-      "company": "Aurelion Inc.",
-      "price": 0.7639,
-      "changePct": 67.59544
+      "symbol": "TANH",
+      "company": "Tantech Holdings Ltd",
+      "price": 45.3,
+      "changePct": 60.46759
     },
     {
-      "symbol": "JZ",
-      "company": "Jianzhi Education Technolo",
-      "price": 2.165,
-      "changePct": 64.01515
+      "symbol": "SFIX",
+      "company": "Stitch Fix, Inc.",
+      "price": 3.45,
+      "changePct": 55.40541
     },
     {
-      "symbol": "MEI",
-      "company": "Methode Electronics, Inc.",
-      "price": 4.33,
-      "changePct": -57.4238
+      "symbol": "NSCCX",
+      "company": "Nuveen Small-Cap Value Opp",
+      "price": 25.77,
+      "changePct": -36.88464
     },
     {
-      "symbol": "HDRN",
-      "company": "GigCapital7 Corp.",
-      "price": 0.34,
-      "changePct": 57.04388
+      "symbol": "XTLB",
+      "company": "XTL Biopharmaceuticals Ltd",
+      "price": 1.89,
+      "changePct": 54.91803
     },
     {
-      "symbol": "YDKG",
-      "company": "Yueda Digital Holding, Inc",
-      "price": 0.65,
-      "changePct": 49.42529
+      "symbol": "FISN",
+      "company": "Deep Fission, Inc.",
+      "price": 5.1,
+      "changePct": 51.78571
     },
     {
-      "symbol": "ACRV",
-      "company": "Acrivon Therapeutics, Inc.",
-      "price": 0.3901,
-      "changePct": -55.83107
+      "symbol": "AGXI",
+      "company": "Ace Green Holdings, Inc. C",
+      "price": 21.74,
+      "changePct": -36.05882
     }
   ]
 }
