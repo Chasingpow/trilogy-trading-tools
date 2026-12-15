@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "entries": [
     {
-      "symbol": "CABO",
-      "company": "Cable One, Inc.",
-      "price": 3.95,
-      "changePct": 169.16525
+      "symbol": "BZAI",
+      "company": "Blaize Holdings Inc.",
+      "price": 0.2766,
+      "changePct": 233.65501
     },
     {
-      "symbol": "GNLN",
-      "company": "Greenlane Holdings, Inc.",
-      "price": 1.15,
-      "changePct": 137.1134
+      "symbol": "AUUD",
+      "company": "Auddia Inc.",
+      "price": 2.725,
+      "changePct": 114.56692
     },
     {
-      "symbol": "LVWR",
-      "company": "LiveWire Group, Inc.",
-      "price": 0.5021,
-      "changePct": -62.24812
+      "symbol": "PMAX",
+      "company": "Powell Max Limited Class A",
+      "price": 0.33,
+      "changePct": -57.92963
     },
     {
-      "symbol": "ZSQR",
-      "company": "Coeptis Therapeutics Holdi",
-      "price": 3,
-      "changePct": 79.64072
+      "symbol": "SPWH",
+      "company": "Sportsman's Warehouse Hold",
+      "price": 2.7011,
+      "changePct": 94.32375
     },
     {
-      "symbol": "PASW",
-      "company": "Ping An Biomedical Co., Lt",
-      "price": 1.21,
-      "changePct": 61.31183
+      "symbol": "CGTL",
+      "company": "Creative Global Technology",
+      "price": 3.72,
+      "changePct": 74.64789
     },
     {
-      "symbol": "TRNR",
-      "company": "Interactive Strength Inc.",
-      "price": 0.2082,
-      "changePct": -41.35211
+      "symbol": "JL",
+      "company": "J-Long Group Limited",
+      "price": 1.9799,
+      "changePct": -45.00278
     },
     {
-      "symbol": "TANH",
-      "company": "Tantech Holdings Ltd",
-      "price": 45.3,
-      "changePct": 60.46759
+      "symbol": "PPCB",
+      "company": "Propanc Biopharma, Inc.",
+      "price": 2.9715,
+      "changePct": 58.96325
     },
     {
-      "symbol": "SFIX",
-      "company": "Stitch Fix, Inc.",
-      "price": 3.45,
-      "changePct": 55.40541
+      "symbol": "KYNB",
+      "company": "Kyntra Bio, Inc.",
+      "price": 2.5705,
+      "changePct": 54.8494
     },
     {
-      "symbol": "NSCCX",
-      "company": "Nuveen Small-Cap Value Opp",
-      "price": 25.77,
-      "changePct": -36.88464
+      "symbol": "ESYN",
+      "company": "EnerSyn Global Inc.",
+      "price": 1.73,
+      "changePct": -40.75342
     },
     {
-      "symbol": "XTLB",
-      "company": "XTL Biopharmaceuticals Ltd",
-      "price": 1.89,
-      "changePct": 54.91803
+      "symbol": "SVRE",
+      "company": "SaverOne 2014 Ltd",
+      "price": 0.887,
+      "changePct": 36.00123
     },
     {
-      "symbol": "FISN",
-      "company": "Deep Fission, Inc.",
-      "price": 5.1,
-      "changePct": 51.78571
+      "symbol": "ATPC",
+      "company": "Agape ATP Corporation",
+      "price": 1.56,
+      "changePct": 34.48276
     },
     {
-      "symbol": "AGXI",
-      "company": "Ace Green Holdings, Inc. C",
-      "price": 21.74,
-      "changePct": -36.05882
+      "symbol": "ABSI",
+      "company": "Absci Corporation",
+      "price": 6.12,
+      "changePct": -40.46693
     }
   ]
 }
