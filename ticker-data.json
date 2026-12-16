@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "entries": [
     {
       "symbol": "BZAI",
       "company": "Blaize Holdings Inc.",
-      "price": 0.2766,
-      "changePct": 233.65501
+      "price": 0.2122,
+      "changePct": 155.97105
     },
     {
-      "symbol": "AUUD",
-      "company": "Auddia Inc.",
-      "price": 2.725,
-      "changePct": 114.56692
+      "symbol": "NWGL",
+      "company": "CL Workshop Group Limited",
+      "price": 5.18,
+      "changePct": 142.05607
     },
     {
-      "symbol": "PMAX",
-      "company": "Powell Max Limited Class A",
-      "price": 0.33,
-      "changePct": -57.92963
-    },
-    {
-      "symbol": "SPWH",
-      "company": "Sportsman's Warehouse Hold",
-      "price": 2.7011,
-      "changePct": 94.32375
-    },
-    {
-      "symbol": "CGTL",
-      "company": "Creative Global Technology",
-      "price": 3.72,
-      "changePct": 74.64789
-    },
-    {
-      "symbol": "JL",
-      "company": "J-Long Group Limited",
-      "price": 1.9799,
-      "changePct": -45.00278
+      "symbol": "FOFO",
+      "company": "Hang Feng Technology Innov",
+      "price": 0.7801,
+      "changePct": -65.4823
     },
     {
       "symbol": "PPCB",
       "company": "Propanc Biopharma, Inc.",
-      "price": 2.9715,
-      "changePct": 58.96325
+      "price": 3.66,
+      "changePct": 95.79522
     },
     {
-      "symbol": "KYNB",
-      "company": "Kyntra Bio, Inc.",
-      "price": 2.5705,
-      "changePct": 54.8494
+      "symbol": "SPWH",
+      "company": "Sportsman's Warehouse Hold",
+      "price": 2.68,
+      "changePct": 92.80576
     },
     {
-      "symbol": "ESYN",
-      "company": "EnerSyn Global Inc.",
-      "price": 1.73,
-      "changePct": -40.75342
+      "symbol": "CSTE",
+      "company": "Caesarstone Ltd.",
+      "price": 0.3682,
+      "changePct": -62.63825
+    },
+    {
+      "symbol": "YAAS",
+      "company": "Youxin Technology Ltd",
+      "price": 3.9,
+      "changePct": 64.55696
+    },
+    {
+      "symbol": "TRUG",
+      "company": "TruGolf Holdings, Inc.",
+      "price": 0.88,
+      "changePct": 64.42451
+    },
+    {
+      "symbol": "PMAX",
+      "company": "Powell Max Limited Class A",
+      "price": 0.3136,
+      "changePct": -60.0204
     },
     {
       "symbol": "SVRE",
       "company": "SaverOne 2014 Ltd",
-      "price": 0.887,
-      "changePct": 36.00123
+      "price": 1.05,
+      "changePct": 60.99356
     },
     {
-      "symbol": "ATPC",
-      "company": "Agape ATP Corporation",
-      "price": 1.56,
-      "changePct": 34.48276
+      "symbol": "ENRD",
+      "company": "Einride AB",
+      "price": 0.4611,
+      "changePct": 60.10417
     },
     {
-      "symbol": "ABSI",
-      "company": "Absci Corporation",
-      "price": 6.12,
-      "changePct": -40.46693
+      "symbol": "BMDSX",
+      "company": "Baird Mid Cap Growth Fund ",
+      "price": 8.37,
+      "changePct": -51.5625
     }
   ]
 }
