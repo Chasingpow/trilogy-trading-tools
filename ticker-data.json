@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "entries": [
     {
-      "symbol": "BZAI",
-      "company": "Blaize Holdings Inc.",
-      "price": 0.2122,
-      "changePct": 155.97105
+      "symbol": "CSAI",
+      "company": "Cloudastructure Inc. Cl A",
+      "price": 0.8245,
+      "changePct": 115.8377
     },
     {
-      "symbol": "NWGL",
-      "company": "CL Workshop Group Limited",
-      "price": 5.18,
-      "changePct": 142.05607
+      "symbol": "SKIL",
+      "company": "Skillsoft Corp.",
+      "price": 3.65,
+      "changePct": 105.05618
     },
     {
       "symbol": "FOFO",
       "company": "Hang Feng Technology Innov",
-      "price": 0.7801,
-      "changePct": -65.4823
+      "price": 0.264,
+      "changePct": -66.15818
     },
     {
-      "symbol": "PPCB",
-      "company": "Propanc Biopharma, Inc.",
-      "price": 3.66,
-      "changePct": 95.79522
+      "symbol": "LIDR",
+      "company": "AEye, Inc.",
+      "price": 1.07,
+      "changePct": 82.56271
     },
     {
-      "symbol": "SPWH",
-      "company": "Sportsman's Warehouse Hold",
-      "price": 2.68,
-      "changePct": 92.80576
+      "symbol": "OLB",
+      "company": "The OLB Group, Inc.",
+      "price": 0.2242,
+      "changePct": 78.64542
     },
     {
-      "symbol": "CSTE",
-      "company": "Caesarstone Ltd.",
-      "price": 0.3682,
-      "changePct": -62.63825
+      "symbol": "TRIB",
+      "company": "Trinity Biotech plc",
+      "price": 1.96,
+      "changePct": -64.20091
     },
     {
-      "symbol": "YAAS",
-      "company": "Youxin Technology Ltd",
-      "price": 3.9,
-      "changePct": 64.55696
+      "symbol": "MB",
+      "company": "MasterBeef Group",
+      "price": 5.26,
+      "changePct": 71.89542
     },
     {
-      "symbol": "TRUG",
-      "company": "TruGolf Holdings, Inc.",
-      "price": 0.88,
-      "changePct": 64.42451
+      "symbol": "SEGG",
+      "company": "Sports Entertainment Gamin",
+      "price": 0.7936,
+      "changePct": 58.40319
     },
     {
-      "symbol": "PMAX",
-      "company": "Powell Max Limited Class A",
-      "price": 0.3136,
-      "changePct": -60.0204
+      "symbol": "MSFLX",
+      "company": "Morgan Stanley Institution",
+      "price": 13.02,
+      "changePct": -50.21033
     },
     {
-      "symbol": "SVRE",
-      "company": "SaverOne 2014 Ltd",
-      "price": 1.05,
-      "changePct": 60.99356
+      "symbol": "GVAI",
+      "company": "Goodvision AI Holding Limi",
+      "price": 5.88,
+      "changePct": 51.54639
     },
     {
-      "symbol": "ENRD",
-      "company": "Einride AB",
-      "price": 0.4611,
-      "changePct": 60.10417
+      "symbol": "TMCR",
+      "company": "The Metals Royalty Company",
+      "price": 1.97,
+      "changePct": 48.1203
     },
     {
-      "symbol": "BMDSX",
-      "company": "Baird Mid Cap Growth Fund ",
-      "price": 8.37,
-      "changePct": -51.5625
+      "symbol": "MSFBX",
+      "company": "Morgan Stanley Institution",
+      "price": 13.29,
+      "changePct": -49.77324
     }
   ]
 }
