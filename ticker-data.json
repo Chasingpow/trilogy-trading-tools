@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "entries": [
     {
-      "symbol": "CSAI",
-      "company": "Cloudastructure Inc. Cl A",
-      "price": 0.8245,
-      "changePct": 115.8377
+      "symbol": "WIMI",
+      "company": "WiMi Hologram Cloud Inc.",
+      "price": 2.29,
+      "changePct": 473.93484
     },
     {
-      "symbol": "SKIL",
-      "company": "Skillsoft Corp.",
-      "price": 3.65,
-      "changePct": 105.05618
+      "symbol": "SMJF",
+      "company": "SMJ International Holdings",
+      "price": 0.638,
+      "changePct": 126.96549
     },
     {
-      "symbol": "FOFO",
-      "company": "Hang Feng Technology Innov",
-      "price": 0.264,
-      "changePct": -66.15818
+      "symbol": "XHG",
+      "company": "XChange TEC.INC",
+      "price": 0.3657,
+      "changePct": -75.94079
     },
     {
-      "symbol": "LIDR",
-      "company": "AEye, Inc.",
-      "price": 1.07,
-      "changePct": 82.56271
+      "symbol": "LVWR",
+      "company": "LiveWire Group, Inc.",
+      "price": 0.27,
+      "changePct": 84.55229
     },
     {
-      "symbol": "OLB",
-      "company": "The OLB Group, Inc.",
-      "price": 0.2242,
-      "changePct": 78.64542
+      "symbol": "VBIO",
+      "company": "Valion Bio, Inc.",
+      "price": 1.8,
+      "changePct": 80.3788
     },
     {
-      "symbol": "TRIB",
-      "company": "Trinity Biotech plc",
-      "price": 1.96,
-      "changePct": -64.20091
+      "symbol": "WAEMX",
+      "company": "Wasatch Emerging Markets S",
+      "price": 0.72,
+      "changePct": -60.43956
     },
     {
-      "symbol": "MB",
-      "company": "MasterBeef Group",
-      "price": 5.26,
-      "changePct": 71.89542
+      "symbol": "BNKK",
+      "company": "Bonk, Inc.",
+      "price": 1.34,
+      "changePct": 72.41379
     },
     {
-      "symbol": "SEGG",
-      "company": "Sports Entertainment Gamin",
-      "price": 0.7936,
-      "changePct": 58.40319
+      "symbol": "MLGO",
+      "company": "MicroAlgo Inc.",
+      "price": 2.43,
+      "changePct": 63.846
     },
     {
-      "symbol": "MSFLX",
-      "company": "Morgan Stanley Institution",
-      "price": 13.02,
-      "changePct": -50.21033
+      "symbol": "MWYN",
+      "company": "Marwynn Holdings, Inc. Com",
+      "price": 0.5906,
+      "changePct": -53.85937
     },
     {
-      "symbol": "GVAI",
-      "company": "Goodvision AI Holding Limi",
-      "price": 5.88,
-      "changePct": 51.54639
+      "symbol": "XPON",
+      "company": "Expion360 Inc.",
+      "price": 1.62,
+      "changePct": 62
     },
     {
-      "symbol": "TMCR",
-      "company": "The Metals Royalty Company",
-      "price": 1.97,
-      "changePct": 48.1203
+      "symbol": "OCC",
+      "company": "Optical Cable Corporation",
+      "price": 12.86,
+      "changePct": 59.75155
     },
     {
-      "symbol": "MSFBX",
-      "company": "Morgan Stanley Institution",
-      "price": 13.29,
-      "changePct": -49.77324
+      "symbol": "WIIOX",
+      "company": "Wasatch International Oppo",
+      "price": 0.86,
+      "changePct": -52.22222
     }
   ]
 }
