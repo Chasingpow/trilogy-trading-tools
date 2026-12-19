@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
     {
-      "symbol": "WIMI",
-      "company": "WiMi Hologram Cloud Inc.",
-      "price": 2.29,
-      "changePct": 473.93484
+      "symbol": "JUNS",
+      "company": "Jupiter Neurosciences, Inc",
+      "price": 3.2,
+      "changePct": 219.68032
     },
     {
-      "symbol": "SMJF",
-      "company": "SMJ International Holdings",
-      "price": 0.638,
-      "changePct": 126.96549
+      "symbol": "BDRX",
+      "company": "Biodexa Pharmaceuticals Pl",
+      "price": 2.27,
+      "changePct": 131.23154
     },
     {
-      "symbol": "XHG",
-      "company": "XChange TEC.INC",
-      "price": 0.3657,
-      "changePct": -75.94079
+      "symbol": "FFTT",
+      "company": "Masonglory Limited",
+      "price": 0.4297,
+      "changePct": -94.22446
     },
     {
-      "symbol": "LVWR",
-      "company": "LiveWire Group, Inc.",
-      "price": 0.27,
-      "changePct": 84.55229
+      "symbol": "BGLC",
+      "company": "BioNexus Gene Lab Corp.",
+      "price": 1.14,
+      "changePct": 96.72131
     },
     {
-      "symbol": "VBIO",
-      "company": "Valion Bio, Inc.",
-      "price": 1.8,
-      "changePct": 80.3788
+      "symbol": "EUDA",
+      "company": "EUDA Health Holdings Limit",
+      "price": 3.91,
+      "changePct": 69.26407
     },
     {
-      "symbol": "WAEMX",
-      "company": "Wasatch Emerging Markets S",
-      "price": 0.72,
-      "changePct": -60.43956
+      "symbol": "TROO",
+      "company": "TROOPS, Inc.",
+      "price": 0.58,
+      "changePct": -83.40486
     },
     {
-      "symbol": "BNKK",
-      "company": "Bonk, Inc.",
-      "price": 1.34,
-      "changePct": 72.41379
+      "symbol": "NWCL",
+      "company": "newcleo plc Ordinary Share",
+      "price": 3.55,
+      "changePct": 61.36364
     },
     {
-      "symbol": "MLGO",
-      "company": "MicroAlgo Inc.",
-      "price": 2.43,
-      "changePct": 63.846
+      "symbol": "TKLF",
+      "company": "Tokyo Lifestyle Co., Ltd.",
+      "price": 2.2,
+      "changePct": 51.72414
     },
     {
-      "symbol": "MWYN",
-      "company": "Marwynn Holdings, Inc. Com",
-      "price": 0.5906,
-      "changePct": -53.85937
+      "symbol": "EJH",
+      "company": "E-Home Household Service H",
+      "price": 0.2407,
+      "changePct": -65.42163
     },
     {
-      "symbol": "XPON",
-      "company": "Expion360 Inc.",
-      "price": 1.62,
-      "changePct": 62
+      "symbol": "CABO",
+      "company": "Cable One, Inc.",
+      "price": 3.78,
+      "changePct": 50.59761
     },
     {
-      "symbol": "OCC",
-      "company": "Optical Cable Corporation",
-      "price": 12.86,
-      "changePct": 59.75155
+      "symbol": "ZDGE",
+      "company": "Zedge, Inc.",
+      "price": 3.01,
+      "changePct": 46.82927
     },
     {
-      "symbol": "WIIOX",
-      "company": "Wasatch International Oppo",
-      "price": 0.86,
-      "changePct": -52.22222
+      "symbol": "MSOX",
+      "company": "AdvisorShares MSOS Daily L",
+      "price": 0.68,
+      "changePct": -48.87218
     }
   ]
 }
