@@ -16,7 +16,7 @@
  */
 import { $$ } from './util';
 
-const CHECKOUT_LIVE = false;
+const CHECKOUT_LIVE = true;
 const CHECKOUT_URL = 'https://trilogy-trading-journal-production.up.railway.app/api/checkout';
 
 /** Button label (data-plan) -> catalog product id, and whether that tool is on the shared login yet. */
