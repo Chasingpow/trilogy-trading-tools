@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "entries": [
     {
-      "symbol": "JUNS",
-      "company": "Jupiter Neurosciences, Inc",
-      "price": 3.2,
-      "changePct": 219.68032
+      "symbol": "DOGZ",
+      "company": "Dogness (International) Co",
+      "price": 0.9565,
+      "changePct": 111.1479
     },
     {
-      "symbol": "BDRX",
-      "company": "Biodexa Pharmaceuticals Pl",
-      "price": 2.27,
-      "changePct": 131.23154
+      "symbol": "CSBR",
+      "company": "Champions Oncology, Inc.",
+      "price": 13.1,
+      "changePct": 94.07407
     },
     {
-      "symbol": "FFTT",
-      "company": "Masonglory Limited",
-      "price": 0.4297,
-      "changePct": -94.22446
+      "symbol": "BOLD",
+      "company": "Boundless Bio, Inc.",
+      "price": 0.4311,
+      "changePct": -83.82303
     },
     {
-      "symbol": "BGLC",
-      "company": "BioNexus Gene Lab Corp.",
-      "price": 1.14,
-      "changePct": 96.72131
+      "symbol": "DGNX",
+      "company": "Diginex Limited",
+      "price": 9.53,
+      "changePct": 67.19298
     },
     {
-      "symbol": "EUDA",
-      "company": "EUDA Health Holdings Limit",
-      "price": 3.91,
-      "changePct": 69.26407
+      "symbol": "MYND",
+      "company": "Mynd.ai, Inc.",
+      "price": 1.27,
+      "changePct": 64.91365
     },
     {
-      "symbol": "TROO",
-      "company": "TROOPS, Inc.",
-      "price": 0.58,
-      "changePct": -83.40486
+      "symbol": "NSTR",
+      "company": "NorthStar Earth & Space En",
+      "price": 0.33,
+      "changePct": -74.4186
     },
     {
-      "symbol": "NWCL",
-      "company": "newcleo plc Ordinary Share",
-      "price": 3.55,
-      "changePct": 61.36364
+      "symbol": "VRAX",
+      "company": "Virax Biolabs Group Limite",
+      "price": 0.55,
+      "changePct": 62.24189
     },
     {
-      "symbol": "TKLF",
-      "company": "Tokyo Lifestyle Co., Ltd.",
-      "price": 2.2,
-      "changePct": 51.72414
+      "symbol": "MODD",
+      "company": "Modular Medical, Inc.",
+      "price": 1.12,
+      "changePct": 53.42466
     },
     {
-      "symbol": "EJH",
-      "company": "E-Home Household Service H",
-      "price": 0.2407,
-      "changePct": -65.42163
+      "symbol": "CRIS",
+      "company": "Curis, Inc.",
+      "price": 0.7901,
+      "changePct": -69.61154
     },
     {
-      "symbol": "CABO",
-      "company": "Cable One, Inc.",
-      "price": 3.78,
-      "changePct": 50.59761
+      "symbol": "DPU",
+      "company": "Nexpu Ltd.",
+      "price": 29.01,
+      "changePct": 52.69225
     },
     {
-      "symbol": "ZDGE",
-      "company": "Zedge, Inc.",
-      "price": 3.01,
-      "changePct": 46.82927
+      "symbol": "LXEH",
+      "company": "Lixiang Education Holding ",
+      "price": 1.81,
+      "changePct": 50.20747
     },
     {
-      "symbol": "MSOX",
-      "company": "AdvisorShares MSOS Daily L",
-      "price": 0.68,
-      "changePct": -48.87218
+      "symbol": "OMSW",
+      "company": "Ohmyswift Limited",
+      "price": 0.2201,
+      "changePct": -61.90723
     }
   ]
 }
