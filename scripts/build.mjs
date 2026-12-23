@@ -425,7 +425,7 @@ Sitemap: ${SITE}/sitemap.xml
 `);
 writeFileSync(resolve(root, 'llms.txt'), `# Trilogy Trading Tools
 
-> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, a budgeting app and a dividend calendar, priced in CAD. Pre-launch: plans are open on a launch list.
+> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, a budgeting app and a dividend calendar, priced in CAD. Every single tool starts with a 7-day free trial.
 
 ## Tools
 ${plans.map(p => `- ${p.name}: $${p.price} CAD/${p.unit === 'MON' ? 'mo' : 'yr'}. ${p.desc}`).join('\n')}

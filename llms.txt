@@ -1,6 +1,6 @@
 # Trilogy Trading Tools
 
-> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, a budgeting app and a dividend calendar, priced in CAD. Pre-launch: plans are open on a launch list.
+> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, a budgeting app and a dividend calendar, priced in CAD. Every single tool starts with a 7-day free trial.
 
 ## Tools
 - 3T Pro Scanner: $175 CAD/mo. Real-time small-cap gapper scanner: live gap %, volume and float, dual charts and audio alerts, premarket through power hour.

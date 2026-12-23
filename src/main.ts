@@ -10,7 +10,6 @@ import { initCosmos } from './cosmos';
 import { initCandleWords } from './candles';
 import { initTicker } from './ticker';
 import { initStages } from './stages';
-import { initWaitlist } from './waitlist';
 import { initCheckout } from './checkout';
 import { initAiChat } from './aichat';
 
@@ -24,6 +23,5 @@ initCosmos();
 initCandleWords();
 initTicker();
 initStages();
-initCheckout(); // before the launch list: it takes over the buttons it switches to checkout
-initWaitlist();
+initCheckout();
 initAiChat();

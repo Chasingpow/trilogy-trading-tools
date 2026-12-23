@@ -25,7 +25,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Trilogy Journal","applicationCategory":"FinanceApplication","operatingSystem":"Web browser","description":"Trading journal with fast trade logging, live win rate, profit factor and average R, and the 3D Edge Surface.","url":"https://trilogytradingtools.com/pricing/","publisher":{"@type":"Organization","name":"Trilogy Trading Tools"},"offers":{"@type":"Offer","price":"100","priceCurrency":"CAD","url":"https://trilogytradingtools.com/pricing/","priceSpecification":{"@type":"UnitPriceSpecification","price":"100","priceCurrency":"CAD","unitCode":"MON"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Wealth Builder","applicationCategory":"FinanceApplication","operatingSystem":"Web browser","description":"Budgeting app built around the Trilogy Split, with a bill calendar, card interest tracker and savings goals.","url":"https://trilogytradingtools.com/pricing/","publisher":{"@type":"Organization","name":"Trilogy Trading Tools"},"offers":{"@type":"Offer","price":"200","priceCurrency":"CAD","url":"https://trilogytradingtools.com/pricing/","priceSpecification":{"@type":"UnitPriceSpecification","price":"200","priceCurrency":"CAD","unitCode":"ANN"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dividend Calendar","applicationCategory":"FinanceApplication","operatingSystem":"Web browser","description":"Dividend income calendar for US and Canadian ETFs: weekly, monthly and quarterly payers, DRIP, account-placement tax checks for Canadians, and a total return check.","url":"https://trilogytradingtools.com/pricing/","publisher":{"@type":"Organization","name":"Trilogy Trading Tools"},"offers":{"@type":"Offer","price":"100","priceCurrency":"CAD","url":"https://trilogytradingtools.com/pricing/","priceSpecification":{"@type":"UnitPriceSpecification","price":"100","priceCurrency":"CAD","unitCode":"ANN"}}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I cancel anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes. Monthly tools renew each month and you can cancel whenever you like — access runs to the end of the period you paid for. No long contracts."}},{"@type":"Question","name":"What currency are the prices in?","acceptedAnswer":{"@type":"Answer","text":"All prices are in Canadian dollars (CAD). Applicable sales tax for where you live (GST, HST or PST) is added at checkout and shown before you pay. Pay the year upfront and take 10% off any monthly tool or package."}},{"@type":"Question","name":"How is payment handled?","acceptedAnswer":{"@type":"Answer","text":"Checkout and billing run entirely through Stripe. We never see or store your card number."}},{"@type":"Question","name":"Is the market data real-time?","acceptedAnswer":{"@type":"Answer","text":"Yes. The scanner runs on real-time US stock data from Massive (formerly Polygon.io), and the board refreshes about every 8 seconds from premarket through after-hours. Like any market data feed, it can occasionally lag or carry an error, so confirm the price in your broker before you place an order."}},{"@type":"Question","name":"Does the scanner tell me what to trade?","acceptedAnswer":{"@type":"Answer","text":"No. These are tools for finding, reviewing and planning your own trades — nothing here is financial advice, and you make every call. Trading involves substantial risk of loss."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I cancel anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes. Monthly tools renew each month and you can cancel whenever you like — access runs to the end of the period you paid for. No long contracts."}},{"@type":"Question","name":"Is there a free trial?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every single tool starts with a 7-day free trial. A card is needed to start, and it's charged on day 8 unless you cancel first; cancel any time from Manage billing in the app. One free trial per person across all Trilogy tools, so pick the one you want to try first. Bundles don't include a trial. After the trial, payments aren't refunded, but cancelling keeps your access until the end of the period you paid for."}},{"@type":"Question","name":"What currency are the prices in?","acceptedAnswer":{"@type":"Answer","text":"All prices are in Canadian dollars (CAD). Applicable sales tax for where you live (GST, HST or PST) is added at checkout and shown before you pay. Pay the year upfront and take 10% off any monthly tool or package."}},{"@type":"Question","name":"How is payment handled?","acceptedAnswer":{"@type":"Answer","text":"Checkout and billing run entirely through Stripe. We never see or store your card number."}},{"@type":"Question","name":"Is the market data real-time?","acceptedAnswer":{"@type":"Answer","text":"Yes. The scanner runs on real-time US stock data from Massive (formerly Polygon.io), and the board refreshes about every 8 seconds from premarket through after-hours. Like any market data feed, it can occasionally lag or carry an error, so confirm the price in your broker before you place an order."}},{"@type":"Question","name":"Does the scanner tell me what to trade?","acceptedAnswer":{"@type":"Answer","text":"No. These are tools for finding, reviewing and planning your own trades — nothing here is financial advice, and you make every call. Trading involves substantial risk of loss."}}]}</script>
 </head>
 <body style="margin:0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -334,17 +334,7 @@
   .contact-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
   .contact-row .btn{font-size:16px;padding:14px 26px}
 
-  /* launch-list form */
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-  .wl-form{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:6px}
-  .wl-form input[type=email]{flex:1 1 260px;min-width:0;background:var(--surface-2);border:1px solid var(--line);
-    color:var(--ink);border-radius:999px;padding:13px 20px;font:inherit;font-size:16px;min-height:48px}
-  .wl-form input[type=email]:focus{outline:2px solid var(--brand);outline-offset:2px;border-color:var(--brand)}
-  .wl-form input::placeholder{color:var(--ink-3)}
-  .wl-plan{flex-basis:100%;font-size:13px;color:var(--brand-ink);margin:0}
-  .wl-msg{flex-basis:100%;margin:0;font-size:13.5px;color:var(--gain-ink);min-height:1em}
-  .wl-msg.err{color:var(--loss-ink)}
-  .wl-count{margin:0;font-size:13.5px;color:var(--ink-2)}
   .try-line{margin:2px 0 4px;align-self:start;justify-self:start;display:inline-block;font-size:13px;font-weight:800;color:var(--gain-ink);
     background:color-mix(in srgb, var(--gain) 14%, transparent);border:1px solid color-mix(in srgb, var(--gain) 40%, transparent);
     border-radius:10px;padding:6px 12px;line-height:1.4}
@@ -679,7 +669,7 @@
       <a href="/ai-chat/">Ai Chat</a>
       <a href="/blog/" data-blog-link hidden>Blog</a>
       <a href="#contact">Contact</a>
-      <a class="btn btn-brand" href="#waitlist">Join the launch list</a>
+      <a class="btn btn-brand" href="/pricing/">Start free trial</a>
     </div>
   </div>
 </nav>
@@ -697,8 +687,7 @@
     </div>
     <span class="hero-note">Rented month-to-month — no long contracts. Now with the Halal 3T Scanner and the Dividend Calendar.</span>
     <!-- Offer: 7-day free trial on every single tool, no refunds (owner, 2026-12-08). Terms match. -->
-    <p class="guarantee" data-when="launchlist">Every single tool starts with a 7-day free trial. Cancel before day 8 and you pay nothing.</p>
-    <p class="guarantee" data-when="checkout" hidden>Try any single tool free for 7 days. Cancel before day 8 and you pay nothing.</p>
+    <p class="guarantee">Try any single tool free for 7 days. Cancel before day 8 and you pay nothing.</p>
   </div>
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track" id="tickerTrack"></div>
@@ -710,7 +699,7 @@
   <div class="wrap">
     <p class="aud-title">Built for wherever you are in the game</p>
     <div class="aud-grid">
-      <a class="aud" href="#waitlist" data-plan="Trader Pack">
+      <a class="aud" href="#pricing" data-plan="Trader Pack">
         <b>Active traders</b>
         <span>You trade every session — find the movers first, and let the journal grade every fill.</span>
         <i>Scanner + Journal · Trader Pack →</i>
@@ -725,7 +714,7 @@
         <span>You don't trade — you just want every dollar of income to have a job and your goals to fill on autopilot.</span>
         <i>Start with Wealth Builder →</i>
       </a>
-      <a class="aud" href="#waitlist" data-plan="The Full Trilogy">
+      <a class="aud" href="#pricing" data-plan="The Full Trilogy">
         <b>Professionals</b>
         <span>You want the full edge — all three tools working as one stack, and first in line for every new Trilogy tool.</span>
         <i>Get the Full Trilogy →</i>
@@ -987,7 +976,9 @@
     <p class="quotes-note">Shared by beta testers in their own words. Individual experiences; not a promise of results.</p>
   </div>
 </section>
+<!-- PROOF-BLOCK (filled by the build from src/proof.json when proof entries exist) -->
 
+<!-- STATS-STRIP (filled by the build from src/proof.json "stats" when set) -->
 <!-- PAGE:pricing -->
 <!-- ============ PRICING ============ -->
 <section class="section" id="pricing">
@@ -995,10 +986,9 @@
     <div class="sec-head">
       <canvas class="ghost-cv" data-word="PRICING" aria-hidden="true"></canvas>
       <h2>Rent the tools you <span class="serif-i grad-text">need</span></h2>
-      <p>Month to month on the trading tools, simple yearly plans on Wealth Builder and the Dividend Calendar. All prices in CAD, plus applicable sales tax. Cancel anytime. <a href="#waitlist">Join the launch list ↓</a></p>
+      <p>Month to month on the trading tools, simple yearly plans on Wealth Builder and the Dividend Calendar. All prices in CAD, plus applicable sales tax. Cancel anytime.</p>
     </div>
-    <p class="plans-label" data-when="launchlist">Every single tool · 7-day free trial · cancel anytime</p>
-    <p class="plans-label" data-when="checkout" hidden>Every single tool · 7-day free trial · cancel anytime</p>
+    <p class="plans-label">Every single tool · 7-day free trial · cancel anytime</p>
     <div class="plans">
       <div class="plan hl">
         <span class="cycle">Monthly</span>
@@ -1012,7 +1002,7 @@
           <li>Cancel anytime</li>
         </ul>
         <p class="value-line">Roughly Trade Ideas money, tuned for low-float gappers instead of every US stock. <a href="/vs/trade-ideas">Compare →</a></p>
-        <a class="btn btn-brand" href="#waitlist" data-plan="3T Pro Scanner">Join the launch list</a>
+        <a class="btn btn-brand" href="https://trilogy-trading-journal-production.up.railway.app/api/checkout?product=scanner&amp;interval=month" data-plan="3T Pro Scanner">Start 7-day free trial</a>
       </div>
       <div class="plan">
         <span class="cycle">Monthly</span>
@@ -1026,7 +1016,7 @@
           <li>Cancel anytime</li>
         </ul>
         <p class="value-line"><a href="#screening">How we screen the universe →</a></p>
-        <a class="btn btn-ghost" href="#waitlist" data-plan="Halal 3T Scanner">Join the launch list</a>
+        <a class="btn btn-ghost" href="https://trilogy-trading-journal-production.up.railway.app/api/checkout?product=halal&amp;interval=month" data-plan="Halal 3T Scanner">Start 7-day free trial</a>
       </div>
       <div class="plan">
         <span class="cycle">Monthly</span>
@@ -1039,7 +1029,7 @@
           <li>Seven-section trading workflow</li>
           <li>Cancel anytime</li>
         </ul>
-        <a class="btn btn-ghost" href="#waitlist" data-plan="Trilogy Journal">Join the launch list</a>
+        <a class="btn btn-ghost" href="https://trilogy-trading-journal-production.up.railway.app/api/checkout?product=journal&amp;interval=month" data-plan="Trilogy Journal">Start 7-day free trial</a>
       </div>
       <div class="plan">
         <span class="cycle">Monthly</span>
@@ -1052,7 +1042,7 @@
           <li>Hit rates, median moves, quant desk read</li>
           <li>Release calendar with countdowns</li>
         </ul>
-        <a class="btn btn-ghost" href="#waitlist" data-plan="The Reaction Lab">Join the launch list</a>
+        <a class="btn btn-ghost" href="https://trilogy-trading-journal-production.up.railway.app/api/checkout?product=reaction-lab&amp;interval=month" data-plan="The Reaction Lab">Start 7-day free trial</a>
       </div>
       <div class="plan">
         <span class="cycle">Monthly · Two tiers</span>
@@ -1065,7 +1055,7 @@
           <li>Five calculators + the trader rulebook</li>
           <li>Only finished answers count against your quota</li>
         </ul>
-        <a class="btn btn-ghost" href="#waitlist" data-plan="Trilogy Tax Edge">Join the launch list</a>
+        <a class="btn btn-ghost" href="https://trilogy-trading-journal-production.up.railway.app/api/checkout?product=tax-edge-starter&amp;interval=month" data-plan="Trilogy Tax Edge">Start 7-day free trial</a>
       </div>
       <div class="plan yr">
         <span class="cycle">Yearly</span>
@@ -1077,7 +1067,7 @@
           <li>Adult, teen &amp; student modes</li>
           <li>All future updates included</li>
         </ul>
-        <a class="btn btn-ghost" href="#waitlist" data-plan="Wealth Builder">Join the launch list</a>
+        <a class="btn btn-ghost" href="https://trilogy-trading-journal-production.up.railway.app/api/checkout?product=wealth&amp;interval=year" data-plan="Wealth Builder">Start 7-day free trial</a>
       </div>
       <div class="plan yr">
         <span class="cycle">Yearly</span>
@@ -1089,12 +1079,13 @@
           <li>DRIP, account &amp; total-return checks</li>
           <li>All future updates included</li>
         </ul>
-        <a class="btn btn-ghost" href="#waitlist" data-plan="Dividend Calendar">Join the launch list</a>
+        <a class="btn btn-ghost" href="https://trilogy-trading-journal-production.up.railway.app/api/checkout?product=dividends&amp;interval=year" data-plan="Dividend Calendar">Start 7-day free trial</a>
       </div>
     </div>
 
 
-    <div class="trial-offer" data-when="checkout" hidden>
+
+    <div class="trial-offer">
       <h3>Try any tool <span class="serif-i grad-text">free for 7 days</span></h3>
       <ul>
         <li><b>Pick one tool.</b> The scanner, the Journal, the Reaction Lab, Tax Edge or the Dividend Calendar: start a 7-day free trial on whichever you want to try first.</li>
@@ -1107,19 +1098,6 @@
     <div class="bundles-head" id="waitlist">
       <h3>Package <span class="serif-i grad-text">deals</span></h3>
       <p>Each tool is stronger next to the others — the discount is just the bonus. Pay the year upfront and take another <b>10% off any package or monthly tool</b>.</p>
-      <!-- Launch-list form -> Formspree (form "Trilogy launch list"). Submissions arrive by email and in the Formspree dashboard.
-           Free plan: 50 submissions/month. If data-endpoint is ever emptied, submit falls back to a prefilled email. -->
-      <form class="wl-form" id="waitlistForm" data-endpoint="https://formspree.io/f/xkjrnvnq" data-fallback="info@trilogytradingtools.com" novalidate>
-        <p class="wl-plan" id="wlPlanNote" hidden></p>
-        <label class="sr-only" for="wlEmail">Email address</label>
-        <input type="email" id="wlEmail" name="email" required autocomplete="email" placeholder="you@email.com">
-        <input type="hidden" name="plan" id="wlPlan" value="">
-        <input type="hidden" name="_subject" value="New Trilogy launch-list signup">
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-        <button class="btn btn-brand" type="submit">Join the launch list</button>
-        <p class="wl-msg" id="wlMsg" role="status" aria-live="polite"></p>
-      </form>
-
     </div>
     <div class="bundles">
       <div class="bundle">
@@ -1178,8 +1156,7 @@
     </div>
     <div class="faq">
       <details><summary>Can I cancel anytime?</summary><p>Yes. Monthly tools renew each month and you can cancel whenever you like — access runs to the end of the period you paid for. No long contracts.</p></details>
-      <details data-when="launchlist"><summary>Is there a free trial?</summary><p>Yes. Every single tool starts with a 7-day free trial (one trial per person across all Trilogy tools; bundles don't include one). Cancel before day 8 and you pay nothing. After that, payments aren't refunded, but you can cancel any time and keep access until the end of the period you paid for.</p></details>
-      <details data-when="checkout" hidden><summary>Is there a free trial?</summary><p>Yes. Every single tool starts with a 7-day free trial. A card is needed to start, and it's charged on day 8 unless you cancel first; cancel any time from Manage billing in the app. One free trial per person across all Trilogy tools, so pick the one you want to try first. Bundles don't include a trial. After the trial, payments aren't refunded, but cancelling keeps your access until the end of the period you paid for.</p></details>
+      <details><summary>Is there a free trial?</summary><p>Yes. Every single tool starts with a 7-day free trial. A card is needed to start, and it's charged on day 8 unless you cancel first; cancel any time from Manage billing in the app. One free trial per person across all Trilogy tools, so pick the one you want to try first. Bundles don't include a trial. After the trial, payments aren't refunded, but cancelling keeps your access until the end of the period you paid for.</p></details>
       <details><summary>What currency are the prices in?</summary><p>All prices are in Canadian dollars (CAD). Applicable sales tax for where you live (GST, HST or PST) is added at checkout and shown before you pay. Pay the year upfront and take 10% off any monthly tool or package.</p></details>
       <details><summary>How is payment handled?</summary><p>Checkout and billing run entirely through Stripe. We never see or store your card number.</p></details>
       <details><summary>Is the market data real-time?</summary><p>Yes. The scanner runs on real-time US stock data from Massive (formerly Polygon.io), and the board refreshes about every 8 seconds from premarket through after-hours. Like any market data feed, it can occasionally lag or carry an error, so confirm the price in your broker before you place an order.</p></details>
@@ -1221,7 +1198,8 @@
         <span class="founder-links"><a href="/about/#leo">Read Leo's story →</a><a href="https://www.linkedin.com/in/leo-suen-4073b5214/" rel="me noopener" target="_blank">LinkedIn ↗</a></span>
       </div>
     </div>
-      </div>
+    
+  </div>
 </section>
 
 <!-- ============ CONTACT ============ -->
@@ -1230,7 +1208,7 @@
     <div class="sec-head" style="margin-bottom:28px">
       <canvas class="ghost-cv" data-word="CONTACT" aria-hidden="true"></canvas>
       <h2>Questions? We <span class="serif-i grad-text">answer</span></h2>
-      <p>Rentals, bundles, launch lists, or anything about your data — email us and a real trader replies, usually within a day.</p>
+      <p>Rentals, bundles, free trials, or anything about your data — email us and a real trader replies, usually within a day.</p>
     </div>
     <div class="contact-row">
       <a class="btn btn-brand" href="mailto:info@trilogytradingtools.com?subject=Trilogy%20Trading%20Tools">✉ Email us</a>
@@ -1277,7 +1255,7 @@
     <h4>What we collect</h4>
     <ul>
       <li><b>Account information</b> — your email address, and a display name if you set one.</li>
-      <li><b>Launch-list signups</b> — your email and the tool you picked, used only to tell you when it opens. The form is processed and stored by Formspree on our behalf. Ask us and we remove it.</li>
+      <li><b>Launch-list signups (pre-launch)</b> — the email and tool pick you gave us before launch, used only to tell you when it opened. They were processed and stored by Formspree on our behalf. Ask us and we remove it.</li>
       <li><b>Data you enter</b> — trades, setups, notes, goals, budgets, and preferences inside the apps.</li>
       <li><b>Ticker lookups</b> — the stock symbols you search, used only to fetch market data.</li>
       <li><b>Technical data</b> — basic logs and cookies strictly needed to keep you signed in and secure.</li>
@@ -1793,67 +1771,6 @@
     $$(".stage").forEach((stage) => io.observe(stage));
   }
 
-  // src/waitlist.ts
-  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  function initWaitlist() {
-    const form = $("#waitlistForm");
-    const email = $("#wlEmail");
-    const plan = $("#wlPlan");
-    const planNote = $("#wlPlanNote");
-    const msg = $("#wlMsg");
-    if (!form || !email || !plan || !msg) return;
-    const say = (text, isError = false) => {
-      msg.textContent = text;
-      msg.classList.toggle("err", isError);
-    };
-    $$("a[data-plan]").forEach((btn) => btn.addEventListener("click", () => {
-      plan.value = btn.dataset.plan ?? "";
-      if (planNote) {
-        planNote.textContent = plan.value ? `You picked: ${plan.value}` : "";
-        planNote.hidden = !plan.value;
-      }
-      setTimeout(() => email.focus({ preventScroll: true }), 450);
-    }));
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const address = email.value.trim();
-      if (!EMAIL_RE.test(address)) {
-        say("Enter a valid email address.", true);
-        email.focus();
-        return;
-      }
-      const endpoint = form.dataset.endpoint?.trim();
-      if (!endpoint) {
-        const to = form.dataset.fallback ?? "";
-        const subject = encodeURIComponent("Launch list");
-        const body = encodeURIComponent(`Add me to the launch list.
-Email: ${address}
-Tool: ${plan.value || "Not sure yet"}`);
-        location.href = `mailto:${to}?subject=${subject}&body=${body}`;
-        say("Opening your email app — hit send and you are on the list.");
-        return;
-      }
-      const button = form.querySelector("button[type=submit]");
-      if (button) button.disabled = true;
-      say("Adding you…");
-      try {
-        const res = await fetch(endpoint, {
-          method: "POST",
-          headers: { Accept: "application/json" },
-          body: new FormData(form)
-        });
-        if (!res.ok) throw new Error(String(res.status));
-        form.reset();
-        if (planNote) planNote.hidden = true;
-        say("You're on the list. We'll email you the day it opens.");
-      } catch {
-        say("That did not go through. Try again, or email info@trilogytradingtools.com.", true);
-      } finally {
-        if (button) button.disabled = false;
-      }
-    });
-  }
-
   // src/checkout.ts
   var CHECKOUT_LIVE = true;
   var CHECKOUT_URL = "https://trilogy-trading-journal-production.up.railway.app/api/checkout";
@@ -2111,7 +2028,6 @@ Tool: ${plan.value || "Not sure yet"}`);
   initTicker();
   initStages();
   initCheckout();
-  initWaitlist();
   initAiChat();
 })();
 </script>
