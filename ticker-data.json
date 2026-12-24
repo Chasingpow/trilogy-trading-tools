@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "entries": [
     {
-      "symbol": "CPHI",
-      "company": "China Pharma Holdings, Inc",
-      "price": 0.7245,
-      "changePct": 61.64659
+      "symbol": "HTCR",
+      "company": "HeartCore Enterprises, Inc",
+      "price": 2.66,
+      "changePct": 141.42313
     },
     {
-      "symbol": "VBIO",
-      "company": "Valion Bio, Inc.",
-      "price": 2.23,
-      "changePct": 53.7931
+      "symbol": "EHGO",
+      "company": "Eshallgo Inc. Class A Ordi",
+      "price": 2.81,
+      "changePct": 95.13889
     },
     {
-      "symbol": "PAXLX",
-      "company": "Impax Large Cap Fund Inves",
-      "price": 4.59,
-      "changePct": -58.19672
+      "symbol": "MNOV",
+      "company": "MediciNova, Inc.",
+      "price": 0.5587,
+      "changePct": -60.37589
     },
     {
-      "symbol": "FLD",
-      "company": "Fold Holdings, Inc.",
-      "price": 0.265,
-      "changePct": 52.91402
+      "symbol": "HIHO",
+      "company": "Highway Holdings Limited",
+      "price": 0.9869,
+      "changePct": 58.33467
     },
     {
-      "symbol": "SIF",
-      "company": "SIFCO Industries, Inc.",
-      "price": 31.89,
-      "changePct": 47.16198
+      "symbol": "NCPL",
+      "company": "Netcapital Inc.",
+      "price": 0.4712,
+      "changePct": 58.06776
     },
     {
-      "symbol": "FMGIX",
-      "company": "Frontier MFG Core Infrastr",
-      "price": 5.949,
-      "changePct": -56.53984
+      "symbol": "WETO",
+      "company": "Wetour Robotics Limited",
+      "price": 0.6874,
+      "changePct": -30.46029
     },
     {
-      "symbol": "CELU",
-      "company": "Celularity Inc.",
-      "price": 0.733,
-      "changePct": 45.14851
+      "symbol": "GPRO",
+      "company": "GoPro, Inc.",
+      "price": 0.73,
+      "changePct": 56.11634
     },
     {
-      "symbol": "DFSC",
-      "company": "DEFSEC Technologies Inc.",
-      "price": 8.73,
-      "changePct": 41.83591
+      "symbol": "VRAX",
+      "company": "Virax Biolabs Group Limite",
+      "price": 0.5663,
+      "changePct": 53.2197
     },
     {
-      "symbol": "RIVRX",
-      "company": "Riverbridge Growth Fund - ",
-      "price": 12.36,
-      "changePct": -52.84243
+      "symbol": "NTZ",
+      "company": "Natuzzi S.p.A.",
+      "price": 0.4549,
+      "changePct": -30.01538
     },
     {
-      "symbol": "SOC",
-      "company": "Sable Offshore Corp.",
-      "price": 0.6403,
-      "changePct": 38.62308
+      "symbol": "JDZG",
+      "company": "JIADE Limited",
+      "price": 1.48,
+      "changePct": 38.31776
     },
     {
-      "symbol": "NCI",
-      "company": "Neo-Concept International ",
-      "price": 4.95,
-      "changePct": 36.95598
+      "symbol": "ATCX",
+      "company": "Atlas Critical Minerals Co",
+      "price": 1.94,
+      "changePct": 37.58865
     },
     {
-      "symbol": "RIVBX",
-      "company": "Riverbridge Growth Fund - ",
-      "price": 13.58,
-      "changePct": -50.5102
+      "symbol": "MTNB",
+      "company": "Matinas BioPharma Holdings",
+      "price": 0.8561,
+      "changePct": -28.65833
     }
   ]
 }
