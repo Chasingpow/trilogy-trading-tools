@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "entries": [
     {
-      "symbol": "HTCR",
-      "company": "HeartCore Enterprises, Inc",
-      "price": 2.66,
-      "changePct": 141.42313
+      "symbol": "SGLY",
+      "company": "Compower Ltd.",
+      "price": 4.24,
+      "changePct": 126.73797
     },
     {
-      "symbol": "EHGO",
-      "company": "Eshallgo Inc. Class A Ordi",
-      "price": 2.81,
-      "changePct": 95.13889
+      "symbol": "CLRB",
+      "company": "Cellectar Biosciences, Inc",
+      "price": 1.2,
+      "changePct": 105.65553
     },
     {
-      "symbol": "MNOV",
-      "company": "MediciNova, Inc.",
-      "price": 0.5587,
-      "changePct": -60.37589
+      "symbol": "RETO",
+      "company": "ReTo Eco-Solutions, Inc.",
+      "price": 0.3098,
+      "changePct": -93.804
     },
     {
-      "symbol": "HIHO",
-      "company": "Highway Holdings Limited",
-      "price": 0.9869,
-      "changePct": 58.33467
+      "symbol": "XIFR",
+      "company": "XPLR Infrastructure, LP",
+      "price": 10.78,
+      "changePct": 95.64428
     },
     {
-      "symbol": "NCPL",
-      "company": "Netcapital Inc.",
-      "price": 0.4712,
-      "changePct": 58.06776
+      "symbol": "WNW",
+      "company": "Meiwu Technology Company L",
+      "price": 1.05,
+      "changePct": 82.41835
     },
     {
-      "symbol": "WETO",
-      "company": "Wetour Robotics Limited",
-      "price": 0.6874,
-      "changePct": -30.46029
+      "symbol": "NCI",
+      "company": "Neo-Concept International ",
+      "price": 2.51,
+      "changePct": -51.73077
     },
     {
-      "symbol": "GPRO",
-      "company": "GoPro, Inc.",
-      "price": 0.73,
-      "changePct": 56.11634
+      "symbol": "AXNX",
+      "company": "Axonex AI Group Limited",
+      "price": 1.63,
+      "changePct": 81.01055
     },
     {
-      "symbol": "VRAX",
-      "company": "Virax Biolabs Group Limite",
-      "price": 0.5663,
-      "changePct": 53.2197
+      "symbol": "TAOP",
+      "company": "Taoping Inc.",
+      "price": 0.2926,
+      "changePct": 64.47442
     },
     {
-      "symbol": "NTZ",
-      "company": "Natuzzi S.p.A.",
-      "price": 0.4549,
-      "changePct": -30.01538
+      "symbol": "SXTC",
+      "company": "China SXT Pharmaceuticals,",
+      "price": 0.411,
+      "changePct": -34.87561
     },
     {
-      "symbol": "JDZG",
-      "company": "JIADE Limited",
-      "price": 1.48,
-      "changePct": 38.31776
+      "symbol": "NUCL",
+      "company": "Eagle Nuclear Energy Corp.",
+      "price": 3.54,
+      "changePct": 48.11715
     },
     {
-      "symbol": "ATCX",
-      "company": "Atlas Critical Minerals Co",
-      "price": 1.94,
-      "changePct": 37.58865
+      "symbol": "REBN",
+      "company": "Reborn Coffee, Inc.",
+      "price": 1.02,
+      "changePct": 47.61216
     },
     {
-      "symbol": "MTNB",
-      "company": "Matinas BioPharma Holdings",
-      "price": 0.8561,
-      "changePct": -28.65833
+      "symbol": "ATER",
+      "company": "Aterian, Inc.",
+      "price": 2.29,
+      "changePct": -31.84524
     }
   ]
 }
