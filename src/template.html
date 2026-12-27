@@ -1,6 +1,5 @@
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap">
 <style>
+__SHELL__
   /* Midnight Terminal — committed dark design */
   :root{
     --brand:#7c7cff; --brand-2:#b18cff; --brand-3:#2fd4f5;
@@ -37,22 +36,6 @@
   .num{font-variant-numeric:tabular-nums}
 
   /* ---------- nav ---------- */
-  .nav{position:sticky; top:0; z-index:50; backdrop-filter:blur(14px);
-    background:color-mix(in srgb,var(--bg) 82%,transparent); border-bottom:1px solid var(--line-soft)}
-  .nav-in{display:flex; align-items:center; gap:22px; height:88px}
-  .mark{width:52px;height:52px;border-radius:14px;background:var(--brand-grad);
-    display:grid;place-items:center;box-shadow:var(--sh-brand);flex:none}
-  .mark svg{width:30px;height:30px}
-  .wordmark{display:flex;flex-direction:column;line-height:1.14; text-decoration:none;color:var(--ink)}
-  .wordmark{flex:none;padding:4px 0}
-  .wordmark b{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:21px;letter-spacing:.01em;white-space:nowrap}
-  .wordmark span{white-space:nowrap}
-  .wordmark b .serif-i{font-size:22px}
-  .wordmark span{font-size:11.5px;letter-spacing:.24em;color:var(--ink-3);font-weight:600}
-  .nav-links{display:flex;gap:18px;margin-left:auto;align-items:center}
-  .nav-links a{white-space:nowrap}
-  .nav-links a{font-size:16px;font-weight:600;color:var(--ink-2);text-decoration:none}
-  .nav-links a:hover{color:var(--brand-ink)}
   .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 24px;
     font-weight:700;font-size:14.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;
     transition:transform .15s ease, box-shadow .15s ease}
@@ -63,31 +46,6 @@
   .btn-brand:hover{transform:translateY(-1px);box-shadow:0 12px 40px rgba(124,124,255,.55)}
   .btn-ghost{border-color:var(--line);color:var(--ink);background:var(--surface)}
   .btn-ghost:hover{border-color:var(--brand)}
-  .nav .btn{padding:12px 22px;font-size:15.5px}
-  .nav-burger{display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);
-    border-radius:10px;width:46px;height:46px;cursor:pointer;
-    flex-direction:column;justify-content:center;align-items:center;gap:5px;flex:none}
-  .nav-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s ease,opacity .2s ease}
-  .nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-  .nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
-  .nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-  .nav-burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
-  @media (max-width:1520px){
-    .nav-in{position:relative;height:72px;gap:16px}
-    .mark{width:44px;height:44px;border-radius:12px}
-    .mark svg{width:25px;height:25px}
-    .wordmark b{font-size:17px}.wordmark b .serif-i{font-size:18px}
-    .wordmark span{font-size:10px}
-    .nav-burger{display:flex}
-    .nav-links{display:none;position:absolute;top:100%;left:-24px;right:-24px;z-index:49;
-      flex-direction:column;align-items:stretch;gap:0;margin-left:0;
-      background:var(--surface);border-bottom:1px solid var(--line);
-      padding:6px 24px 18px;box-shadow:var(--sh-card)}
-    .nav-links.open{display:flex}
-    .nav-links a:not(.btn){padding:13px 4px;font-size:16px;border-bottom:1px solid var(--line-soft)}
-    .nav-links a:not(.btn)::after{content:none}
-    .nav-links .btn{margin-top:12px;justify-content:center}
-  }
 
   /* ---------- hero ---------- */
   .hero{padding:84px 0 40px; position:relative; overflow:hidden}
@@ -478,14 +436,8 @@
   .vs .faq{margin:0 0 24px}
   .sources{font-size:14px;color:var(--ink-3)}
 
-  /* ---------- footer ---------- */
-  footer{border-top:1px solid var(--line-soft);padding:44px 0 60px;background:var(--surface)}
-  .foot{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-  .foot .wordmark b{font-size:15px}
-  .foot-right{margin-left:auto;color:var(--ink-3);font-size:13px;max-width:52ch}
 
   /* ---------- stand-out layer ---------- */
-  #cosmos{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
   .progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brand-grad);z-index:60;
     border-radius:0 3px 3px 0;transition:width .1s linear}
   .sec-head{perspective:640px}
@@ -513,7 +465,6 @@
     from{transform:translateZ(0)}
     to{transform:translateZ(12px)}
   }
-  #ribbons{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
   .hero .wrap{position:relative}
   .stage{border:1px solid color-mix(in srgb,var(--brand) 40%,var(--stage-line));
     box-shadow:0 16px 50px -12px rgba(0,0,0,.6),
@@ -526,10 +477,6 @@
   .plan:hover::after,.bundle:hover::after,.soon-card:hover::after{opacity:1}
   .plan,.bundle{transition:transform .25s ease,box-shadow .25s ease}
   .plan:hover,.bundle:hover{transform:translateY(-4px);box-shadow:var(--sh-card),var(--sh-brand)}
-  .nav-links a:not(.btn){position:relative}
-  .nav-links a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;
-    background:var(--brand-grad);border-radius:2px;transition:right .25s ease}
-  .nav-links a:not(.btn):hover::after{right:0}
   .rv-in{animation:rise .7s cubic-bezier(.22,.8,.28,1) backwards}
   @keyframes rise{from{opacity:0;transform:translateY(26px)}}
 
@@ -549,7 +496,6 @@
     .contact-row .btn{width:100%;justify-content:center}
     .aud-strip{padding:40px 0 0}
     .ticker{margin-top:32px}
-    .foot-right{margin-left:0}
   }
 
   /* ---------- Trilogy Ai Chat (/ai-chat/) ---------- */
@@ -613,348 +559,50 @@
     *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
     .ticker-track{animation:none}
   }
+
+  /* ---------- new look (December 2026): one quiet dark ground, white buttons, colour kept for the logo and the products ---------- */
+  :root{--bg:#04050b;--surface:#0b0d1e;--surface-2:#13162c;--line:#ffffff1f;--line-soft:#ffffff14;--ink:#f3f4ff;--ink-2:#b2b8d6;--ink-3:#8d94b8;--brand:#8c6cff;--brand-ink:#c3b6ff;--brand-soft:#17142f;--sh-card:none;--sh-brand:none}
+  body{background:var(--bg);font-size:17px}
+  h1,h2,h3{letter-spacing:-.02em;font-weight:700}
+  .grad-text{background:none;color:inherit;-webkit-text-fill-color:currentColor}
+  .wrap{max-width:1288px}
+  .btn{min-height:48px;font-size:15.5px;transition:background .2s}
+  .btn-brand,.btn-brand:hover{background:#fff;color:#0b0b22;border-color:transparent;text-shadow:none;box-shadow:none;transform:none;font-weight:700}.btn-brand:hover{background:#dcdcff}
+  .btn-ghost{background:#ffffff14;border-color:#ffffff33}.btn-ghost:hover{background:#ffffff29;border-color:#ffffff33}
+  .progress{display:none}
+  .sec-head{max-width:none;margin:0 0 56px;text-align:left;justify-items:start}.sec-head::before{display:none}.sec-head h1,.sec-head h2{font-size:clamp(38px,5.6vw,72px);font-weight:700;letter-spacing:-.025em;text-shadow:none;max-width:16em}.sec-head p{font-size:19px}
+  .section[style]{background:none!important;border:0!important}
+  .plan,.bundle,.pillar,.founder,.quote,.method,.trial-offer,.shipped,.matrix-scroll,.faq details,.soon-card{border-color:transparent;border-radius:20px;box-shadow:none}
+  .plan:hover,.bundle:hover{transform:none;box-shadow:none}.plan::after,.bundle::after{display:none}
+  .plan.hl,.bundle.hl{border-color:#8c6cff}
+  .plans{justify-content:flex-start}.bundles-head{max-width:none}.founders{justify-content:start;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .plan .cycle,.bundle .cycle,.plans-label,.log .prod{letter-spacing:0;text-transform:none;font-size:14px;font-weight:600}
+  .plan .feat li{display:block;position:relative;padding-left:20px}.feat li::before{border-radius:50%;background:#2fd4f5;transform:none}.plan .feat li::before{position:absolute;left:0;top:.5em;margin:0}
+  .yr-deal .pct{text-transform:none;letter-spacing:0;font-size:12px}
+  .quote .avatar{background:#2c2566}
+  .faq{max-width:none}.faq details{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0}.faq summary{font-size:18px}
+  .bio{max-width:none}
+  .aic-mark{width:76px;height:76px;background:none;box-shadow:none}.aic-mark img{width:76px;height:76px}.aic-send{background:#fff;color:#0b0b22}
+  @media (max-width:640px){.sec-head{margin-bottom:36px}}
+  img{height:auto}
+  .plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}.plans>.plan{min-width:0}
+  .plans-label{text-align:left;margin-inline:0}
+  .yr-deal{flex-wrap:wrap;gap:4px 10px}.yr-deal .pct{margin-left:0}.yr-deal .yr-link{margin-left:0;font-size:14px}.bundle .yr-link{font-size:14px}
+  .bundle .b-save{border-radius:12px}
+  .matrix,.pricing-quote{max-width:none}.matrix h3{text-align:left;font-size:32px}.matrix-note{text-align:left}.pricing-quote{margin-inline:0;max-width:900px}
+  .contact-row{justify-content:flex-start}
+  .faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px}.faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"";flex:none;width:9px;height:9px;margin-right:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s ease}.faq details[open] summary::after{transform:rotate(225deg)}
 </style>
 
-<nav class="nav">
-  <div class="wrap nav-in">
-    <div class="mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round">
-        <path d="M12 3 L21 19 L3 19 Z"/><path d="M12 10 L16.5 19 L7.5 19 Z" opacity=".55"/>
-      </svg>
-    </div>
-    <a class="wordmark" href="#top">
-      <b>Trilogy <span class="serif-i">Trading</span> Tools</b>
-      <span>SCANNER · JOURNAL · WEALTH</span>
-    </a>
-    <button class="nav-burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-    <div class="nav-links" id="navLinks">
-      <a href="#scanner">3T Pro Scanner</a>
-      <a href="#journal">Trilogy Journal</a>
-      <a href="#wealth">Wealth Builder</a>
-      <a href="#dividends">Dividends</a>
-      <a href="/pricing/">Pricing</a>
-      <a href="/about/">About</a>
-      <a href="/ai-chat/">Ai Chat</a>
-      <a href="/blog/" data-blog-link hidden>Blog</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn-brand" href="/pricing/">Start free trial</a>
-    </div>
-  </div>
-</nav>
-
+__NAV__
 <div class="progress" id="progress" aria-hidden="true"></div>
-<header class="hero" id="top">
-  <canvas id="ribbons" aria-hidden="true"></canvas>
-  <div class="wrap hero-in">
-    <span class="eyebrow">For small-cap momentum traders</span>
-    <h1>Three tools.<br>One <span class="serif-i grad-text">complete</span> trader.</h1>
-    <p class="lede">Find the move with the 3T Pro Scanner. Prove your edge in the Trilogy Journal. Grow what you keep with Wealth Builder. Built by traders who use them live, every session.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-brand" href="#scanner">See the tools</a>
-      <a class="btn btn-ghost" href="#pricing">View pricing</a>
-    </div>
-    <span class="hero-note">Rented month-to-month — no long contracts. Now with the Halal 3T Scanner and the Dividend Calendar.</span>
-    <!-- Offer: 7-day free trial on every single tool, no refunds (owner, 2026-12-08). Terms match. -->
-    <p class="guarantee">Try any single tool free for 7 days. Cancel before day 8 and you pay nothing.</p>
-  </div>
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track" id="tickerTrack"></div>
-  </div>
-</header>
-
-<!-- ============ WHO IT'S FOR ============ -->
-<section class="aud-strip">
-  <div class="wrap">
-    <p class="aud-title">Built for wherever you are in the game</p>
-    <div class="aud-grid">
-      <a class="aud" href="#pricing" data-plan="Trader Pack">
-        <b>Active traders</b>
-        <span>You trade every session — find the movers first, and let the journal grade every fill.</span>
-        <i>Scanner + Journal · Trader Pack →</i>
-      </a>
-      <a class="aud" href="#pricing">
-        <b>Aspiring traders</b>
-        <span>You're building the skill. A free spreadsheet can log your trades, but it won't tell you which setup pays — the journal does that math every time you log. Start with one tool, month to month.</span>
-        <i>Pick your first tool →</i>
-      </a>
-      <a class="aud" href="#wealth">
-        <b>Budget-conscious</b>
-        <span>You don't trade — you just want every dollar of income to have a job and your goals to fill on autopilot.</span>
-        <i>Start with Wealth Builder →</i>
-      </a>
-      <a class="aud" href="#pricing" data-plan="The Full Trilogy">
-        <b>Professionals</b>
-        <span>You want the full edge — all three tools working as one stack, and first in line for every new Trilogy tool.</span>
-        <i>Get the Full Trilogy →</i>
-      </a>
-    </div>
-    <p class="not-for"><b>Not for:</b> anyone looking for alerts to copy or stock picks to buy and hold. These are tools — you still make every call.</p>
-  </div>
-</section>
-
-<!-- ============ 3T PRO SCANNER ============ -->
-<section class="section" id="scanner">
-  <div class="wrap">
-    <div class="sec-head">
-      <canvas class="ghost-cv" data-word="SCANNER" aria-hidden="true"></canvas>
-      <h2>3T Pro Scanner finds the <span class="serif-i grad-text">gappers</span> before the crowd</h2>
-      <p>A real-time small-cap gapper scanner streaming live market data — the same board we trade from every premarket. Be on the mover while the crowd is still looking for it.</p>
-    </div>
-    <div class="product">
-      <div class="p-copy">
-        <ul class="feat">
-          <li><span class="f-t">Live gapper board</span><span class="f-d">Real-time price, gap %, volume and float, streaming all session.</span></li>
-          <li><span class="f-t">Dual charts</span><span class="f-d">Independent timeframes, drawing tools and a one-click layout toggle.</span></li>
-          <li><span class="f-t">Audio alerts</span><span class="f-d">Pick a sound, step away, and let the scanner call you back.</span></li>
-          <li><span class="f-t">Built for small-cap momentum</span><span class="f-d">Low float, high relative volume, news-day gaps — the criteria that matter.</span></li>
-        </ul>
-        <div class="steps" data-demo="scanner">
-          <div class="step on"><b>Premarket, the board fills</b><span>Gappers stream in ranked by gap % as the market wakes up.</span></div>
-          <div class="step"><b>The scanner flags the mover</b><span>Float, volume and gap line up — the row lights and the alert fires.</span></div>
-          <div class="step"><b>You're on the chart first</b><span>One click to dual charts and you're planning the trade, not chasing it.</span></div>
-        </div>
-      </div>
-      <div>
-        <div class="stage" data-stage>
-          <div class="stage-bar">
-            <span class="dot3"><i></i><i></i><i></i></span>
-            <span class="stage-url">3T Pro Scanner — Gappers</span>
-            <span class="stage-live"><i></i>LIVE</span>
-          </div>
-          <div class="stage-body stage-video">
-            <video data-autoplay muted loop playsinline preload="none" poster="/img/scanner-poster-640.webp" data-poster-lg="/img/scanner-poster.webp" width="1280" height="638" aria-label="Live recording of the 3T Pro Scanner during a trading session">
-              <source src="__VIDEO_SRC__" type="video/mp4">
-              <img src="/img/scanner-poster-640.webp" srcset="/img/scanner-poster-640.webp 640w, /img/scanner-poster.webp 1280w" sizes="(max-width: 900px) 100vw, 640px" loading="lazy" width="1280" alt="The 3T Pro Scanner gapper board: small caps ranked by change from close with VWAP and float columns, two live charts side by side with EMA and VWAP lines, a live tape of fresh pops, and a market news feed.">
-            </video>
-          </div>
-          <div class="video-note">▶ Real footage — the 3T Pro Scanner live during a session</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="risk">
-      <div class="risk-copy">
-        <h3>Know the exit before you enter</h3>
-        <p>Open any mover and the panel under its chart answers the questions small caps punish you for skipping.</p>
-        <ol class="risk-list">
-          <li><b>Dilution check</b><span>Recent offerings and reverse splits from SEC filings (424B5, S-1, R/S) and how long ago they hit. See the dilution before you buy the spike.</span></li>
-          <li><b>Squeeze read</b><span>Float, borrow fee and shares available, and recent short volume on one line, with a squeeze score and whether a squeeze is actually in progress.</span></li>
-          <li><b>Exit ladder</b><span>Levels at VWAP and 1.5×, 2× and 2.5× VWAP next to the high of day. Type your entry and your % targets are drawn on the chart as resting limits.</span></li>
-        </ol>
-        <p class="risk-note">Signals and levels only — not advice.</p>
-      </div>
-      <figure class="risk-shot">
-        <div class="risk-frame">
-          <img src="/img/scanner-risk-panel.webp" srcset="/img/scanner-risk-panel.webp 592w" sizes="(max-width: 900px) 100vw, 600px" width="592" height="332" loading="lazy" alt="3T Pro Scanner chart panel for CHSN at 2.66: momentum, VWAP 2.84, relative volume 1.36×, float 2.32M, rotation 0.7×, high 2.83, low 2.35, volume 1.54M. Dilution line: offering priced, 424B5, 10 months ago; reverse split 1-for-100, 6 months ago. Squeeze line: score 50, float 2.3M, borrow 813% fee, 150K available, short volume 56%, 49%, 49%; no squeeze in progress. Exit ladder: VWAP 2.84, 1.5× 4.26, 2× 5.69, 2.5× 7.11, high of day 3.38 at 5:04.">
-          <span class="risk-box b1" aria-hidden="true"><i>1</i></span>
-          <span class="risk-box b2" aria-hidden="true"><i>2</i></span>
-          <span class="risk-box b3" aria-hidden="true"><i>3</i></span>
-        </div>
-        <figcaption>Real screenshot — the panel under each chart in the 3T Pro Scanner</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ TRILOGY JOURNAL ============ -->
-<section class="section" id="journal" style="background:color-mix(in srgb,var(--surface) 82%,transparent);border-block:1px solid var(--line-soft)">
-  <div class="wrap">
-    <div class="sec-head">
-      <canvas class="ghost-cv" data-word="JOURNAL" aria-hidden="true"></canvas>
-      <h2>Trilogy Journal turns trades into an <span class="serif-i grad-text">edge</span></h2>
-      <p>Log every trade in seconds, then watch the journal do the math: win rate, expectancy, and a 3D map of exactly where your money comes from.</p>
-    </div>
-    <div class="product flip">
-      <div class="p-copy">
-        <ul class="feat">
-          <li><span class="f-t">Fast trade logging</span><span class="f-d">Symbol, size, entries and exits, setup tag — done in seconds.</span></li>
-          <li><span class="f-t">Live performance stats</span><span class="f-d">Win rate, profit factor and average R update as you log.</span></li>
-          <li><span class="f-t">3D Edge Surface</span><span class="f-d">A live WebGL map showing which setups and times actually pay you.</span></li>
-          <li><span class="f-t">Seven focused sections</span><span class="f-d">From daily plan to review — one place for your whole process.</span></li>
-        </ul>
-        <div class="steps" data-demo="journal">
-          <div class="step on"><b>1 · Log the trade</b><span>A few fields right after the fill — the journal keeps you honest.</span></div>
-          <div class="step"><b>2 · Stats update live</b><span>Win rate, profit factor and your equity curve redraw as you log.</span></div>
-          <div class="step"><b>3 · Find your edge</b><span>The 3D Edge Surface and profit calendar show which setups actually pay.</span></div>
-        </div>
-      </div>
-      <div>
-        <div class="stage" data-stage>
-          <div class="stage-bar">
-            <span class="dot3"><i></i><i></i><i></i></span>
-            <span class="stage-url">Trilogy Journal — This week</span>
-          </div>
-          <div class="stage-body stage-video">
-            <video data-autoplay muted loop playsinline preload="none" poster="/img/journal-poster-640.webp" data-poster-lg="/img/journal-poster.webp" width="1280" height="712" aria-label="Reel of the Trilogy Journal: trade logging, the 3D Edge Surface, analytics, and the profit calendar">
-              <source src="__VIDEO_JR__" type="video/mp4">
-              <img src="/img/journal-poster-640.webp" srcset="/img/journal-poster-640.webp 640w, /img/journal-poster.webp 1280w" sizes="(max-width: 900px) 100vw, 640px" loading="lazy" width="1280" alt="The Trilogy Journal's 3D Edge Surface: cumulative P&amp;L ribbons for each setup (Opening Range Break, VWAP Reclaim, Gap &amp; Go, Breakout, Pullback, Reversal) plotted over time, with each setup's running total listed below.">
-            </video>
-          </div>
-          <div class="video-note">▶ Real footage — inside the Trilogy Journal</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ WEALTH BUILDER ============ -->
-<section class="section" id="wealth">
-  <div class="wrap">
-    <div class="sec-head">
-      <canvas class="ghost-cv" data-word="WEALTH" aria-hidden="true"></canvas>
-      <h2>Wealth Builder keeps what the market <span class="serif-i grad-text">gives</span> you</h2>
-      <p>A budgeting app built around the Trilogy Split — every dollar of income gets a job the moment it lands, and your goals fill on autopilot.</p>
-    </div>
-    <div class="product">
-      <div class="p-copy">
-        <ul class="feat">
-          <li><span class="f-t">The Trilogy Split</span><span class="f-d">55% living · 5% giving · 10% safety · 15% investing · 15% freedom.</span></li>
-          <li><span class="f-t">Bill calendar</span><span class="f-d">See every due date coming before it hits your account.</span></li>
-          <li><span class="f-t">Card interest tracker</span><span class="f-d">Know exactly what carrying a balance really costs.</span></li>
-          <li><span class="f-t">Multiple savings goals</span><span class="f-d">Fund a house, a runway, and a dream at the same time.</span></li>
-        </ul>
-        <div class="steps" data-demo="wealth">
-          <div class="step on"><b>1 · Enter your income</b><span>Paycheck, trading profits, side hustle — add it as it arrives.</span></div>
-          <div class="step"><b>2 · The Split allocates it</b><span>Five buckets fill automatically — no willpower required.</span></div>
-          <div class="step"><b>3 · Goals fill on autopilot</b><span>Watch your freedom fund climb month after month.</span></div>
-        </div>
-      </div>
-      <div>
-        <div class="stage" data-stage>
-          <div class="stage-bar">
-            <span class="dot3"><i></i><i></i><i></i></span>
-            <span class="stage-url">Trilogy Wealth Builder — September</span>
-          </div>
-          <div class="stage-body stage-video">
-            <video data-autoplay muted loop playsinline preload="none" poster="/img/wealth-poster-640.webp" data-poster-lg="/img/wealth-poster.webp" width="1280" height="696" aria-label="Screen recording of the Wealth Builder: the Trilogy Plan, money flow, bill calendar and savings goals">
-              <source src="__VIDEO_WB__" type="video/mp4">
-              <img src="/img/wealth-poster-640.webp" srcset="/img/wealth-poster-640.webp 640w, /img/wealth-poster.webp 1280w" sizes="(max-width: 900px) 100vw, 640px" loading="lazy" width="1280" alt="The Wealth Builder dashboard on sample data: monthly income flowing into essentials, fun, debt payoff, save and invest buckets, with progress bars showing how much of each budget is spent or moved this month.">
-            </video>
-          </div>
-          <div class="video-note">▶ Real footage — inside the Wealth Builder</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ DIVIDEND CALENDAR ============ -->
-<section class="section" id="dividends" style="background:color-mix(in srgb,var(--surface) 82%,transparent);border-block:1px solid var(--line-soft)">
-  <div class="wrap">
-    <div class="sec-head">
-      <canvas class="ghost-cv" data-word="DIVIDENDS" aria-hidden="true"></canvas>
-      <h2>The Dividend Calendar shows what your income is <span class="serif-i grad-text">really</span> earning</h2>
-      <p>Every payout from your US and Canadian ETFs on one calendar — weekly, monthly and quarterly — with DRIP, tax-smart account checks, and the truth about total return.</p>
-    </div>
-    <div class="product flip">
-      <div class="p-copy">
-        <ul class="feat">
-          <li><span class="f-t">Month-by-month income</span><span class="f-d">Weekly, monthly and quarterly payers projected 12 months out, in CAD or USD.</span></li>
-          <li><span class="f-t">DRIP on or off, per holding</span><span class="f-d">See the extra shares each payment buys and what compounding adds over a year.</span></li>
-          <li><span class="f-t">Account check for Canadians</span><span class="f-d">Flags US-listed ETFs in a TFSA or FHSA losing 15% to US tax, and shows the yearly cost.</span></li>
-          <li><span class="f-t">Total return check</span><span class="f-d">Tells you when a high-yield ETF's falling price is eating the dividends it pays you.</span></li>
-          <li><span class="f-t">Yearly progress &amp; goals</span><span class="f-d">Log what you received, set a yearly target, and compare against last year.</span></li>
-        </ul>
-        <div class="steps" data-demo="dividends">
-          <div class="step on"><b>1 · Add your holdings</b><span>Ticker, account, shares and payout. See every month of income land on the calendar.</span></div>
-          <div class="step"><b>2 · Fix the leaks</b><span>Account warnings show which ETFs are losing tax in the wrong account.</span></div>
-          <div class="step"><b>3 · Check the real return</b><span>Price change plus dividends tells you if your income is profit or your own money coming back.</span></div>
-        </div>
-      </div>
-      <div>
-        <div class="stage" data-stage>
-          <div class="stage-bar">
-            <span class="dot3"><i></i><i></i><i></i></span>
-            <span class="stage-url">Trilogy Dividend Calendar</span>
-          </div>
-          <div class="stage-body stage-shots" data-shots="dividends">
-            <img class="on" src="/img/dividend-dashboard-640.webp" srcset="/img/dividend-dashboard-640.webp 640w, /img/dividend-dashboard.webp 1280w" sizes="(max-width: 900px) 100vw, 760px" width="1280" height="800" loading="lazy" alt="Dividend Calendar dashboard on a sample portfolio: $12,822 received in 2026 so far, a goal ring at 85% of a $15,000 target, up 56% on 2025, and glowing monthly bars from January to November with December projected.">
-            <img src="/img/dividend-account-640.webp" srcset="/img/dividend-account-640.webp 640w, /img/dividend-account.webp 1280w" sizes="(max-width: 900px) 100vw, 760px" width="1280" height="711" loading="lazy" alt="Holdings table with an account warning open: SCHD in a TFSA loses 15% of every payout to US withholding, about $85 a year, with a suggestion to hold US-listed ETFs in an RRSP.">
-            <img src="/img/dividend-return-640.webp" srcset="/img/dividend-return-640.webp 640w, /img/dividend-return.webp 1280w" sizes="(max-width: 900px) 100vw, 760px" width="1280" height="1026" loading="lazy" alt="Total return check on a sample portfolio: most holdings marked Growing, YMAX marked Dividends covering a drop, and ULTY marked Losing money because its share price fell more than the dividends it paid.">
-          </div>
-          <div class="video-note">Screenshots of the Dividend Calendar on a sample portfolio</div>
-        </div>
-      </div>
-    </div>
-    <div class="shots">
-      <figure><a href="/img/dividend-dashboard.webp"><img src="/img/dividend-dashboard-640.webp" width="640" height="400" loading="lazy" alt="Dividend Calendar yearly progress view in dark mode on sample data."></a><figcaption><b>Yearly progress</b>Received so far, still to come, goal ring and change vs last year.</figcaption></figure>
-      <figure><a href="/img/dividend-account.webp"><img src="/img/dividend-account-640.webp" width="640" height="355" loading="lazy" alt="Holdings table with DRIP switches and an account placement warning on sample data."></a><figcaption><b>Account check</b>Spots US-listed ETFs losing tax in a TFSA or FHSA.</figcaption></figure>
-      <figure><a href="/img/dividend-return.webp"><img src="/img/dividend-return-640.webp" width="640" height="513" loading="lazy" alt="Total return check table with Growing, Covering a drop and Losing money verdicts on sample data."></a><figcaption><b>Total return check</b>Is the payout profit, or your own capital coming back?</figcaption></figure>
-      <figure><a href="/img/dividend-light.webp"><img src="/img/dividend-light-640.webp" width="640" height="379" loading="lazy" alt="Dividend Calendar in light mode showing 12 months of projected income by payout frequency on sample data."></a><figcaption><b>Dark or light</b>Switch themes any time; your portfolio saves in your browser.</figcaption></figure>
-    </div>
-    <p class="div-note">Screenshots use a sample portfolio. Account checks are general information for Canadian investors, not tax or financial advice.</p>
-  </div>
-</section>
-
-<!-- ============ COMING SOON ============ -->
-<section class="section soon" id="soon">
-  <div class="wrap">
-    <div class="sec-head">
-      <canvas class="ghost-cv" data-word="NEW" aria-hidden="true"></canvas>
-      <h2>Fresh out of the <span class="serif-i grad-text">lab</span></h2>
-    </div>
-    <div class="soon-grid">
-      <div class="soon-card live">
-        <span class="soon-tag live">NOW AVAILABLE</span>
-        <h3>The Reaction Lab</h3>
-        <p>How the tape reacts to scheduled macro events — minute by minute. CPI, FOMC, jobs day and six more releases, backtested across years of 1-minute bars: hit rates, median moves, the range you must survive, and a quant desk read before you step into the candle.</p>
-        <ul class="feat">
-          <li><span class="f-t">Nine events, one workflow</span><span class="f-d">NFP · CPI · FOMC · PCE · PPI · retail · GDP · JOLTS · ISM, plus a release calendar with countdowns.</span></li>
-        </ul>
-        <div class="card-cta"><a class="btn btn-brand" href="#pricing">$50 CAD/month · see pricing</a></div>
-      </div>
-      <div class="soon-card live">
-        <span class="soon-tag live">NOW AVAILABLE</span>
-        <h3>Trilogy Tax Edge</h3>
-        <p>An AI tax agent built for traders, covering the CRA and the IRS. Ask it anything about your trading taxes and it answers only from canada.ca and irs.gov — with calculators for capital gains, wash sales and superficial losses, which account each holding belongs in, and contribution room.</p>
-        <ul class="feat">
-          <li><span class="f-t">Canada + US, cited answers</span><span class="f-d">A curated trader rulebook, five calculators, and every answer sourced from the tax authority itself.</span></li>
-        </ul>
-        <div class="card-cta"><a class="btn btn-ghost" href="#pricing">From $39 CAD/month · see pricing</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ TESTIMONIALS ============ -->
-<!-- Beta testers' own words, shared with permission; no photos by request (initials instead). -->
-<section class="section" id="traders">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>What beta testers <span class="serif-i grad-text">say</span></h2>
-    </div>
-    <div class="quotes">
-      <figure class="quote">
-        <blockquote><p>&ldquo;The scanner flagged OMH breaking out of its morning range before I'd even pulled up the chart. Having setups come to me instead of digging through watchlists has made my mornings a lot more focused.&rdquo;</p><p>&ldquo;The scanner worked great, I was notified so fast about OMH on Nov 9th, 10th, and 11th. It was so good to finally have something work so quickly.&rdquo;</p></blockquote>
-        <figcaption><span class="avatar" aria-hidden="true">RL</span><span><b>Raymond L.</b>Day trader · 3T Pro Scanner · <time datetime="2026-11">Nov 2026</time></span></figcaption>
-      </figure>
-      <figure class="quote">
-        <blockquote>&ldquo;Tax Edge showed me I was holding the wrong assets in the wrong accounts. Moving them around was a simple fix I'd been putting off for years, and now every new dollar goes where it makes the most sense.&rdquo;</blockquote>
-        <figcaption><span class="avatar" aria-hidden="true">JS</span><span><b>Jaspreet S.</b>Portfolio builder · Tax Edge beta · <time datetime="2026-11">Nov 2026</time></span></figcaption>
-      </figure>
-      <figure class="quote">
-        <blockquote>&ldquo;For the first time, I know where my extra money goes each month. Seeing it land against my goals and investments, instead of disappearing into my chequing account, keeps me consistent.&rdquo;</blockquote>
-        <figcaption><span class="avatar" aria-hidden="true">JA</span><span><b>Janet A.</b>New mom on maternity leave · Wealth Builder · <time datetime="2026-11">Nov 2026</time></span></figcaption>
-      </figure>
-      <figure class="quote">
-        <blockquote>&ldquo;I'd held back from investing because I couldn't easily tell which companies fit my faith. The Halal board screens that for me, so I can build my portfolio with peace of mind.&rdquo;</blockquote>
-        <figcaption><span class="avatar" aria-hidden="true">SM</span><span><b>Safwat M.</b>Halal investor · Halal 3T Scanner · <time datetime="2026-11">Nov 2026</time></span></figcaption>
-      </figure>
-    </div>
-    <p class="quotes-note">Shared by beta testers in their own words. Individual experiences; not a promise of results.</p>
-  </div>
-</section>
-<!-- PROOF-BLOCK (filled by the build from src/proof.json when proof entries exist) -->
-
-<!-- STATS-STRIP (filled by the build from src/proof.json "stats" when set) -->
+<!-- The homepage lives in src/home.html. This file holds the styles, the pricing and about blocks, and the legal dialogs for every other page. -->
 <!-- PAGE:pricing -->
 <!-- ============ PRICING ============ -->
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="sec-head">
-      <canvas class="ghost-cv" data-word="PRICING" aria-hidden="true"></canvas>
       <h2>Rent the tools you <span class="serif-i grad-text">need</span></h2>
       <p>Month to month on the trading tools, simple yearly plans on Wealth Builder and the Dividend Calendar. All prices in CAD, plus applicable sales tax. Cancel anytime.</p>
     </div>
@@ -965,13 +613,13 @@
         <h3>3T Pro Scanner</h3>
         <span class="amount">$175<small> CAD/mo</small></span>
         <div class="yr-deal num">Year upfront: <b>$1,890</b><span class="pct">save 10%</span></div>
-        <p>Live small-cap gapper scanning, dual charts, audio alerts.</p>
+        <p>Live gapper scanning on small, mid and large caps, dual charts, audio alerts.</p>
         <ul class="feat">
           <li>Real-time market data included</li>
           <li>Premarket through power hour</li>
           <li>Cancel anytime</li>
         </ul>
-        <p class="value-line">Roughly Trade Ideas money, tuned for low-float gappers instead of every US stock. <a href="/vs/trade-ideas">Compare →</a></p>
+        <p class="value-line">Roughly Trade Ideas money, built around one ranked gapper board and dual charts. <a href="/vs/trade-ideas">Compare →</a></p>
         <a class="btn btn-brand" href="https://trilogy-trading-journal-production.up.railway.app/api/checkout?product=scanner&amp;interval=month" data-plan="3T Pro Scanner">Start 7-day free trial</a>
       </div>
       <div class="plan">
@@ -1168,7 +816,6 @@
 <section class="section" id="about">
   <div class="wrap">
     <div class="sec-head">
-      <canvas class="ghost-cv" data-word="ABOUT" aria-hidden="true"></canvas>
       <h2>Built by traders who <span class="serif-i grad-text">live</span> in these tools</h2>
       <p>Trilogy Trading Tools started as the software we built for our own trading — a scanner we watch every premarket, a journal that keeps us honest, and a budget that protects what the market gives us. We rent out the exact tools we run live, and every update we ship is one we wanted for ourselves first.</p>
     </div>
@@ -1225,7 +872,6 @@
 <section class="section" id="contact" style="background:color-mix(in srgb,var(--surface) 82%,transparent);border-block:1px solid var(--line-soft)">
   <div class="wrap">
     <div class="sec-head" style="margin-bottom:28px">
-      <canvas class="ghost-cv" data-word="CONTACT" aria-hidden="true"></canvas>
       <h2>Questions? We <span class="serif-i grad-text">answer</span></h2>
       <p>Rentals, bundles, free trials, or anything about your data — email us and a real trader replies, usually within a day.</p>
     </div>
@@ -1236,34 +882,7 @@
 </section>
 <!-- /PAGE:about -->
 
-<footer>
-  <div class="wrap foot">
-    <div class="mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round">
-        <path d="M12 3 L21 19 L3 19 Z"/><path d="M12 10 L16.5 19 L7.5 19 Z" opacity=".55"/>
-      </svg>
-    </div>
-    <div class="wordmark">
-      <b>Trilogy <span class="serif-i">Trading</span> Tools</b>
-      <span>SCANNER · JOURNAL · WEALTH</span>
-    </div>
-    <div class="foot-links">
-      <a href="/about/">About</a>
-      <a href="/pricing/">Pricing</a>
-      <a href="/blog/" data-blog-link hidden>Blog</a>
-      <a href="/vs/trade-ideas">vs Trade Ideas</a>
-      <a href="/vs/tradezella">vs TradeZella</a>
-      <a href="/vs/tradetracker">vs TradeTracker</a>
-      <a href="/changelog/">Changelog</a>
-      <a href="#contact">Contact</a>
-      <a href="https://www.linkedin.com/in/keith-harasymiw-2a2323237/" rel="noopener" target="_blank">Keith on LinkedIn</a>
-      <a href="https://www.linkedin.com/in/leo-suen-4073b5214/" rel="noopener" target="_blank">Leo on LinkedIn</a>
-      <button type="button" data-dlg="dlgPrivacy">Privacy</button>
-      <button type="button" data-dlg="dlgTerms">Terms</button>
-    </div>
-    <p class="foot-right">© 2026 Trilogy Trading Tools. Tools for education and process — nothing here is financial advice. Trading involves substantial risk of loss.</p>
-  </div>
-</footer>
+__FOOTER__
 
 <dialog class="legal" id="dlgPrivacy">
   <div class="legal-in">

@@ -46,7 +46,7 @@ function enabled(): boolean {
   }
 }
 
-const link = (id: string, interval: 'month' | 'year') =>
+export const checkoutLink = (id: string, interval: 'month' | 'year'): string =>
   `${CHECKOUT_URL}?product=${encodeURIComponent(id)}&interval=${interval}`;
 
 /** Must run before initWaitlist(): buttons switched to checkout lose data-plan, so the launch-list handler skips them. */
@@ -58,7 +58,7 @@ export function initCheckout(): void {
   $$<HTMLAnchorElement>('a[data-plan]').forEach(a => {
     const p = PRODUCTS[a.dataset.plan ?? ''];
     if (!p || !p.ready) return;
-    a.href = link(p.id, p.yearlyOnly ? 'year' : 'month');
+    a.href = checkoutLink(p.id, p.yearlyOnly ? 'year' : 'month');
     a.removeAttribute('data-plan');
     // Plan-grid buttons are single tools; the homepage audience cards (bundles) keep their own text.
     if (!p.bundle && a.classList.contains('btn')) {
@@ -70,10 +70,10 @@ export function initCheckout(): void {
         y.className = 'yr-link';
         if (p.id === 'tax-edge-starter') {
           // Tax Edge has no yearly plan; the line under its price is the Pro tier.
-          y.href = link('tax-edge-pro', 'month');
+          y.href = checkoutLink('tax-edge-pro', 'month');
           y.textContent = 'Start with Pro';
         } else {
-          y.href = link(p.id, 'year');
+          y.href = checkoutLink(p.id, 'year');
           y.textContent = 'Pay yearly';
         }
         yr.appendChild(y);
@@ -88,8 +88,8 @@ export function initCheckout(): void {
     if (!p || !p.ready || card.querySelector('.b-buy')) return;
     const row = document.createElement('div');
     row.className = 'b-buy';
-    row.innerHTML = `<a class="btn btn-brand" href="${link(p.id, 'month')}">Get the ${name} · monthly</a>` +
-      `<a class="yr-link" href="${link(p.id, 'year')}">or pay the year upfront</a>`;
+    row.innerHTML = `<a class="btn btn-brand" href="${checkoutLink(p.id, 'month')}">Get ${name.startsWith("The ") ? "" : "the "}${name}</a>` +
+      `<a class="yr-link" href="${checkoutLink(p.id, 'year')}">or pay the year upfront</a>`;
     card.appendChild(row);
   });
 

@@ -1,13 +1,11 @@
 /**
  * Build script for the Trilogy Trading Tools site.
  *
- * 1. Bundles src/main.ts with esbuild (TypeScript -> one inline IIFE).
- * 2. Injects the bundle + video sources into src/template.html.
+ * 1. Bundles src/home.ts (homepage) and src/main.ts (every other page) with esbuild.
+ * 2. Fills src/home.html and src/template.html with the shared nav, footer, shell styles and script.
  * 3. Emits:
- *      index.html, pricing/index.html, about/index.html — deployable pages (full <head>, JSON-LD)
+ *      index.html (from src/home.html), pricing/, about/, blog/, changelog/, vs/, ai-chat/ (from src/template.html)
  *      sitemap.xml, robots.txt, llms.txt — crawler files
- *      artifact.html  — Claude artifact preview build (videos embedded as data URIs,
- *                       no doctype/head wrapper — the artifact runtime adds its own).
  *
  * Run with: npm run build   (typecheck runs first via prebuild)
  */
@@ -20,45 +18,38 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => readFileSync(resolve(root, p));
 
-// 1. bundle the TypeScript entry point
-const result = buildSync({
-  entryPoints: [resolve(root, 'src/main.ts')],
+// 1. bundle the TypeScript entry points
+const bundle = (entry) => buildSync({
+  entryPoints: [resolve(root, entry)],
   bundle: true,
   format: 'iife',
   target: 'es2020',
   charset: 'utf8',
   write: false,
-});
-const js = result.outputFiles[0].text;
+}).outputFiles[0].text;
 
-// 2. fill the template
+// 2. fill the templates
 // NOTE: every replacement uses a function so the inserted text is taken
 // literally — with a plain string, sequences like `$$` are replace() escapes
 // and would silently corrupt the bundled code.
-const fill = (haystack, token, value) => haystack.replace(token, () => value);
-
-const template = read('src/template.html').toString('utf8');
-const withScript = fill(template, '__SCRIPT__', `<script>\n${js}</script>`);
-
-const videoAsFile =
-  fill(fill(fill(withScript,
-    '__VIDEO_SRC__', 'scanner-live.mp4'),
-    '__VIDEO_JR__', 'journal-reel.mp4'),
-    '__VIDEO_WB__', 'wealth-builder.mp4');
-
-const dataUri = (p) => `data:video/mp4;base64,${read(p).toString('base64')}`;
-const videoEmbedded =
-  fill(fill(fill(withScript,
-    '__VIDEO_SRC__', dataUri('scanner-live.mp4')),
-    '__VIDEO_JR__', dataUri('journal-reel.mp4')),
-    '__VIDEO_WB__', dataUri('wealth-builder.mp4'));
+const fill = (haystack, token, value) => {
+  if (!haystack.includes(token)) throw new Error(`missing ${token}`);
+  return haystack.replace(token, () => value);
+};
+const text = (p) => read(p).toString('utf8');
+const shell = text('src/shell.css');
+const chromeAround = (html, entry) => fill(fill(fill(html,
+  '__NAV__\n', text('src/partials/nav.html')),
+  '__FOOTER__', text('src/partials/footer.html').trim()),
+  '__SCRIPT__', `<script>\n${bundle(entry)}</script>`);
+const template = chromeAround(fill(text('src/template.html'), '__SHELL__', shell), 'src/main.ts');
 
 // 3. emit the pages
 const SITE = 'https://trilogytradingtools.com';
 const OG_IMAGE = `${SITE}/og-image.png`;
 
 const plans = [
-  { name: '3T Pro Scanner', price: 175, unit: 'MON', desc: 'Real-time small-cap gapper scanner: live gap %, volume and float, dual charts and audio alerts, premarket through power hour.' },
+  { name: '3T Pro Scanner', price: 175, unit: 'MON', desc: 'Real-time gapper scanner for small, mid and large caps: live gap %, volume and float, dual charts and audio alerts, premarket through power hour.' },
   { name: 'Halal 3T Scanner', price: 200, unit: 'MON', desc: 'The 3T scanning engine on a Sharia-compliant, AAOIFI-screened universe.' },
   { name: 'Trilogy Journal', price: 100, unit: 'MON', desc: 'Trading journal with fast trade logging, live win rate, profit factor and average R, and the 3D Edge Surface.' },
   { name: 'Wealth Builder', price: 200, unit: 'ANN', desc: 'Budgeting app built around the Trilogy Split, with a bill calendar, card interest tracker and savings goals.' },
@@ -108,13 +99,17 @@ function head({ title, description, path, ld, image = OG_IMAGE, type = 'website'
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#04050b">
 <meta property="og:site_name" content="Trilogy Trading Tools">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:type" content="${type}">
 <meta property="og:image" content="${image}">
-${image === OG_IMAGE ? '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' : ''}<meta property="og:image:alt" content="Trilogy Trading Tools: small-cap scanner, trade journal and budgeting app">
+${image === OG_IMAGE ? '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' : ''}<meta property="og:image:alt" content="Trilogy Trading Tools: stock scanner, trading journal and budgeting app">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
@@ -256,13 +251,9 @@ function changelogLatest() {
   if (!changelog.length) return '';
   const items = changelog.slice(0, 3).map(e =>
     `<li><time datetime="${esc(e.date)}">${escText(clDate(e.date))}</time><span><b>${escText(e.product)}:</b> ${escText(e.title)}</span></li>`).join('\n        ');
-  return `<div class="shipped">
-      <h3>Recently shipped</h3>
-      <ol>
+  return `<ol>
         ${items}
-      </ol>
-      <a class="more" href="/changelog/">Full changelog →</a>
-    </div>`;
+      </ol>`;
 }
 function changelogPage(site) {
   const items = changelog.map(e => `<li><time datetime="${esc(e.date)}">${escText(clDate(e.date))}</time><div>
@@ -308,27 +299,40 @@ function fillTrust(html) {
 }
 
 const homeDesc = 'Trilogy Trading Tools - rent the 3T Pro Scanner, Halal 3T Scanner, Trilogy Journal, Wealth Builder, and Dividend Calendar. Find the move, prove your edge, keep what the market gives you.';
-const stripAboutOnly = (html) => html.replace(/<!-- ABOUT-ONLY[\s\S]*?<!-- \/ABOUT-ONLY -->\n?/g, '');
-const stripPricingOnly = (html) => html.replace(/ *<!-- PRICING-ONLY[\s\S]*?<!-- \/PRICING-ONLY -->\n?/g, '');
-const siteBase = fillTrust(videoAsFile.replace('<!-- CHANGELOG-LATEST (filled by the build from src/changelog.json) -->', changelogLatest()));
-const site = articles.length >= 3 ? siteBase.replace(/ data-blog-link hidden>/g, ' data-blog-link>') : siteBase;
+const showBlog = (html) => (articles.length >= 3 ? html.replace(/ data-blog-link hidden>/g, ' data-blog-link>') : html);
+const site = showBlog(template);
+
+// Homepage: src/home.html. FAQ and legal dialogs come from template.html so they are only ever written once.
+const faqItems = [...template.matchAll(/<details><summary>.*?<\/summary><p>.*?<\/p><\/details>/g)].map(m => m[0]);
+if (!faqItems.length) throw new Error('no FAQ items found in template.html');
+const dialogs = template.slice(template.indexOf('<dialog class="legal"'), template.lastIndexOf('</dialog>') + '</dialog>'.length);
+const CHECKOUT = 'https://trilogy-trading-journal-production.up.railway.app/api/checkout';
+const homeText = text('src/home.html').replace('<style>\n', () => `<style>\n${shell}\n`);   // first <style> on the page
+const comment = /<!--\n {2}Homepage \(new look[\s\S]*?-->\n/;
+const home = showBlog(fillTrust([
+  ['__FAQ__', faqItems.map(f => '  ' + f).join('\n')],
+  ['__SHIPPED__', changelogLatest()],
+  ['__DIALOGS__', dialogs],
+  ['__CHECKOUT_FULL__', `${CHECKOUT}?product=full-trilogy&amp;interval=month`],
+].reduce((html, [token, value]) => fill(html, token, value), chromeAround(homeText.replace(comment, ''), 'src/home.ts'))));
 const pages = [
   {
-    file: 'index.html', path: '/', body: stripPricingOnly(stripAboutOnly(site)),
-    title: 'Trilogy - Small-Cap Scanner, Journal & Budget',
+    file: 'index.html', path: '/', body: home,
+    title: 'Trilogy - Stock Scanner, Trading Journal & Budget App',
     description: homeDesc,
-    ld: [org, ...products].map(jsonLd).join('\n') + '\n' + faqLd(videoAsFile),
+    ld: [org, ...products].map(jsonLd).join('\n') + '\n' + faqLd(home)
+      + '\n<link rel="preload" as="image" href="/media/hero.webp" fetchpriority="high">',
   },
   {
     file: 'pricing/index.html', path: '/pricing/', body: subpage(site, 'pricing'),
     title: 'Trading Tool Pricing in CAD - Trilogy',
     description: 'CAD pricing: 3T Pro Scanner $175/mo, Halal 3T Scanner $200/mo, Journal $100/mo, Wealth Builder $200/yr, Dividend Calendar $100/yr, bundles from $225/mo. Cancel anytime.',
-    ld: products.map(jsonLd).join('\n') + '\n' + faqLd(block(videoAsFile, 'pricing')),
+    ld: products.map(jsonLd).join('\n') + '\n' + faqLd(block(site, 'pricing')),
   },
   {
     file: 'about/index.html', path: '/about/', body: subpage(site, 'about'),
-    title: 'About Trilogy - Built by Small-Cap Traders',
-    description: 'Trilogy Trading Tools started as the scanner, journal and budget we built for our own small-cap trading. We rent out the exact tools we run live.',
+    title: 'About Trilogy - Built by Traders',
+    description: 'Trilogy Trading Tools started as the scanner, journal and budget we built for our own trading. We rent out the exact tools we run live.',
     ld: jsonLd(org),
   },
 ];
@@ -339,7 +343,7 @@ const goodArticles = articles.filter(a => SAFE_SLUG.test(a.slug));
 pages.push({
   file: 'blog/index.html', path: '/blog/', body: blogIndex(site), inSitemap: goodArticles.length > 0,
   title: 'Blog - Trilogy Trading Tools',
-  description: 'Articles for small-cap momentum traders from the team behind the 3T Pro Scanner, Trilogy Journal and Wealth Builder.',
+  description: 'Articles for active traders from the team behind the 3T Pro Scanner, Trilogy Journal and Wealth Builder.',
   ld: '',
 });
 for (const a of goodArticles) {
@@ -359,10 +363,10 @@ pages.push({ file: 'changelog/index.html', path: '/changelog/', body: changelogP
 
 // comparison pages (/vs/...), written by hand in src/pages
 const vsPages = [
-  { slug: 'trade-ideas', title: 'Trilogy vs Trade Ideas - Small-Cap Scanner Comparison',
-    description: 'Trilogy vs Trade Ideas: prices, real-time data, small-cap scanning, journal and budgeting compared side by side. Prices checked November 2026.' },
-  { slug: 'tradetracker', title: 'Trilogy vs TradeTracker - Small-Cap Scanner & Journal Comparison',
-    description: 'Trilogy vs TradeTracker for small-cap day traders: prices, live board, edge stats, dilution and exit tools compared side by side. Prices checked November 2026.' },
+  { slug: 'trade-ideas', title: 'Trilogy vs Trade Ideas - Stock Scanner Comparison',
+    description: 'Trilogy vs Trade Ideas: prices, real-time data, scanning, journal and budgeting compared side by side. Prices checked November 2026.' },
+  { slug: 'tradetracker', title: 'Trilogy vs TradeTracker - Scanner & Journal Comparison',
+    description: 'Trilogy vs TradeTracker for day traders: prices, live board, edge stats, dilution and exit tools compared side by side. Prices checked November 2026.' },
   { slug: 'tradezella', title: 'Trilogy vs TradeZella - Trading Journal Comparison',
     description: 'Trilogy Journal vs TradeZella: prices, stats, replay and the scanner-to-journal loop compared side by side. Prices checked November 2026.' },
 ];
@@ -381,7 +385,7 @@ mkdirSync(resolve(root, 'ai-chat'), { recursive: true });
 pages.push({
   file: 'ai-chat/index.html', path: '/ai-chat/',
   body: withContent(site, fill(read('src/pages/ai-chat.html').toString('utf8'), '__AI_CHAT_ENDPOINT__', AI_CHAT_ENDPOINT)),
-  title: 'Trilogy Ai Chat - Free Trading Q&A for Small-Cap Traders',
+  title: 'Trilogy Ai Chat - Free Trading Q&A',
   description: 'Ask Trilogy Ai Chat about gappers, float, halts, reading the tape, position sizing and budgeting. Free, 20 questions a day. Education only, not investment advice.',
   ld: jsonLd(org),
 });
@@ -396,7 +400,6 @@ for (const f of readdirSync(resolve(root, 'blog'))) {
 mkdirSync(resolve(root, 'pricing'), { recursive: true });
 mkdirSync(resolve(root, 'about'), { recursive: true });
 for (const p of pages) writeFileSync(resolve(root, p.file), head(p) + p.body + tail);
-writeFileSync(resolve(root, 'artifact.html'), videoEmbedded);
 
 // crawler files
 const today = new Date().toISOString().slice(0, 10);
@@ -425,7 +428,7 @@ Sitemap: ${SITE}/sitemap.xml
 `);
 writeFileSync(resolve(root, 'llms.txt'), `# Trilogy Trading Tools
 
-> Rentable trading software for small-cap momentum traders: a real-time gapper scanner, a trading journal, a budgeting app and a dividend calendar, priced in CAD. Every single tool starts with a 7-day free trial.
+> Rentable trading software for active traders: a real-time gapper scanner for small, mid and large caps, a trading journal, a budgeting app and a dividend calendar, priced in CAD. Every single tool starts with a 7-day free trial.
 
 ## Tools
 ${plans.map(p => `- ${p.name}: $${p.price} CAD/${p.unit === 'MON' ? 'mo' : 'yr'}. ${p.desc}`).join('\n')}
@@ -450,6 +453,6 @@ Contact: info@trilogytradingtools.com. Nothing here is financial advice.
 `);
 
 console.log(`blog: ${goodArticles.length} article(s)`);
-for (const f of [...pages.filter(p => !p.file.startsWith('blog/') || p.file === 'blog/index.html').map(p => p.file), 'artifact.html', 'sitemap.xml', 'robots.txt', 'llms.txt']) {
+for (const f of [...pages.filter(p => !p.file.startsWith('blog/') || p.file === 'blog/index.html').map(p => p.file), 'sitemap.xml', 'robots.txt', 'llms.txt']) {
   console.log(f.padEnd(20), readFileSync(resolve(root, f)).length, 'bytes');
 }
