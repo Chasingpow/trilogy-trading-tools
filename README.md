@@ -1,9 +1,13 @@
 # Trilogy Trading Tools
-Marketing site - deployed via GitHub Pages. index.html is the live site; source-with-tokens.html is the editable source (video srcs as __TOKENS__).
+Marketing site, deployed by GitHub Pages from `main`: anything on `main` is live.
 
 ## Build
-`npm run build` regenerates index.html, pricing/index.html, about/index.html, sitemap.xml, robots.txt and llms.txt from src/template.html.
-Edit src/template.html (not the generated pages). Content between `<!-- PAGE:name -->` markers becomes the standalone /name/ page.
+`npm run build` type-checks, then regenerates every page, sitemap.xml, robots.txt and llms.txt. Never edit the generated pages.
+- `src/home.html` + `src/home.ts`: the homepage (films, scroll push-in, price builder).
+- `src/template.html` + `src/main.ts`: styles for the other pages, the Pricing and About sections (`<!-- PAGE:name -->`), the FAQ and the Privacy/Terms dialogs (both also used on the homepage).
+- `src/shell.css` and `src/partials/`: the fonts, menu and footer shared by every page.
+- `media/` and `fonts/`: films, stills, logo and typefaces.
+- Prices live in `src/home.ts`, `src/checkout.ts` and `src/template.html`: change them together.
 
 ## Owner TODOs (search the template for `TODO(owner)`)
 - Launch-list form: posts to Formspree (https://formspree.io/f/xkjrnvnq, free plan 50/month); emptying data-endpoint falls back to a prefilled email.

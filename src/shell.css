@@ -1,0 +1,30 @@
+  /* Shared by every page: fonts, navigation, footer. Page styles live in home.html (homepage) and template.html (all others). */
+  @font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+  @font-face{font-family:"Public Sans";src:url(/fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+  .tn{position:sticky;top:0;z-index:50;background:#04050be6;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+  .tn-in,.tf{width:min(1240px,100% - 48px);margin-inline:auto}
+  .tn-in{position:relative;display:flex;align-items:center;gap:26px;height:72px}
+  .tn-brand{display:flex;align-items:center;gap:11px;margin-right:auto;color:#f3f4ff;text-decoration:none;white-space:nowrap;font:700 18px/1 "Bricolage Grotesque",sans-serif}
+  .tn-brand img{width:40px;height:40px;flex:none}
+  .tn-links{display:flex;align-items:center;gap:24px}
+  .tn-links a{color:#d5d8ee;font:500 15px/1.2 "Public Sans",system-ui,sans-serif;text-decoration:none;padding:10px 0;white-space:nowrap}
+  .tn-links a:hover{color:#fff}
+  .tn-links a.tn-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;background:#fff;color:#0b0b22;font-weight:700}
+  .tn-links a.tn-cta:hover{background:#dcdcff;color:#0b0b22}
+  .tn a:focus-visible,.tn button:focus-visible,footer a:focus-visible,footer button:focus-visible{outline:3px solid #2fd4f5;outline-offset:3px;border-radius:8px}
+  .nav-burger{display:none;width:46px;height:46px;flex:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:0;border-radius:12px;background:#ffffff14;cursor:pointer}
+  .nav-burger span{display:block;width:20px;height:2px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
+  .nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  @media(max-width:1080px){.nav-burger{display:flex}
+    .tn-links{display:none;position:absolute;top:100%;left:-24px;right:-24px;flex-direction:column;align-items:stretch;gap:0;padding:6px 24px 22px;background:#080a18;box-shadow:0 30px 60px #000a}
+    .tn-links.open{display:flex}.tn-links a{padding:15px 2px;font-size:17px;border-bottom:1px solid #ffffff17}.tn-links a.tn-cta{margin-top:16px;border:0}}
+  @media(max-width:820px){.tn-in,.tf{width:calc(100% - 40px)}.tn-in{height:64px}}
+  footer{border-top:1px solid #ffffff1f;background:#04050b;color:#b2b8d6;font:15px/1.6 "Public Sans",system-ui,sans-serif}
+  .tf{display:grid;gap:20px;padding:48px 0 60px}
+  .tf-links{display:flex;flex-wrap:wrap;gap:2px 26px}
+  .tf-links a,.tf-links button{padding:9px 0;border:0;background:none;color:#d5d8ee;font:inherit;text-decoration:none;cursor:pointer}
+  .tf-links a:hover,.tf-links button:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+  .tf p{margin:0;max-width:92ch;font-size:14px;color:#8d94b8}
+  .tn [hidden],.tf [hidden]{display:none!important}

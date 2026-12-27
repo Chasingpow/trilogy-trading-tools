@@ -3,28 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Trilogy - Built by Small-Cap Traders</title>
-<meta name="description" content="Trilogy Trading Tools started as the scanner, journal and budget we built for our own small-cap trading. We rent out the exact tools we run live.">
+<title>About Trilogy - Built by Traders</title>
+<meta name="description" content="Trilogy Trading Tools started as the scanner, journal and budget we built for our own trading. We rent out the exact tools we run live.">
 <link rel="canonical" href="https://trilogytradingtools.com/about/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#04050b">
 <meta property="og:site_name" content="Trilogy Trading Tools">
-<meta property="og:title" content="About Trilogy - Built by Small-Cap Traders">
-<meta property="og:description" content="Trilogy Trading Tools started as the scanner, journal and budget we built for our own small-cap trading. We rent out the exact tools we run live.">
+<meta property="og:title" content="About Trilogy - Built by Traders">
+<meta property="og:description" content="Trilogy Trading Tools started as the scanner, journal and budget we built for our own trading. We rent out the exact tools we run live.">
 <meta property="og:url" content="https://trilogytradingtools.com/about/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://trilogytradingtools.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Trilogy Trading Tools: small-cap scanner, trade journal and budgeting app">
+<meta property="og:image:alt" content="Trilogy Trading Tools: stock scanner, trading journal and budgeting app">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About Trilogy - Built by Small-Cap Traders">
-<meta name="twitter:description" content="Trilogy Trading Tools started as the scanner, journal and budget we built for our own small-cap trading. We rent out the exact tools we run live.">
+<meta name="twitter:title" content="About Trilogy - Built by Traders">
+<meta name="twitter:description" content="Trilogy Trading Tools started as the scanner, journal and budget we built for our own trading. We rent out the exact tools we run live.">
 <meta name="twitter:image" content="https://trilogytradingtools.com/og-image.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Trilogy Trading Tools","url":"https://trilogytradingtools.com/","logo":"https://trilogytradingtools.com/logo.png","email":"info@trilogytradingtools.com","founder":[{"@type":"Person","name":"Keith Harasymiw","jobTitle":"Co-Founder, Product & Operations","image":"https://trilogytradingtools.com/img/founder-keith.webp","url":"https://trilogytradingtools.com/about/#keith","sameAs":["https://www.linkedin.com/in/keith-harasymiw-2a2323237/"]},{"@type":"Person","name":"Leo Suen","jobTitle":"Co-Founder, Research & Operations","image":"https://trilogytradingtools.com/img/founder-leo.webp","url":"https://trilogytradingtools.com/about/#leo","sameAs":["https://www.linkedin.com/in/leo-suen-4073b5214/"]}]}</script>
 </head>
 <body style="margin:0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap">
 <style>
+  /* Shared by every page: fonts, navigation, footer. Page styles live in home.html (homepage) and template.html (all others). */
+  @font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+  @font-face{font-family:"Public Sans";src:url(/fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+  .tn{position:sticky;top:0;z-index:50;background:#04050be6;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+  .tn-in,.tf{width:min(1240px,100% - 48px);margin-inline:auto}
+  .tn-in{position:relative;display:flex;align-items:center;gap:26px;height:72px}
+  .tn-brand{display:flex;align-items:center;gap:11px;margin-right:auto;color:#f3f4ff;text-decoration:none;white-space:nowrap;font:700 18px/1 "Bricolage Grotesque",sans-serif}
+  .tn-brand img{width:40px;height:40px;flex:none}
+  .tn-links{display:flex;align-items:center;gap:24px}
+  .tn-links a{color:#d5d8ee;font:500 15px/1.2 "Public Sans",system-ui,sans-serif;text-decoration:none;padding:10px 0;white-space:nowrap}
+  .tn-links a:hover{color:#fff}
+  .tn-links a.tn-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;background:#fff;color:#0b0b22;font-weight:700}
+  .tn-links a.tn-cta:hover{background:#dcdcff;color:#0b0b22}
+  .tn a:focus-visible,.tn button:focus-visible,footer a:focus-visible,footer button:focus-visible{outline:3px solid #2fd4f5;outline-offset:3px;border-radius:8px}
+  .nav-burger{display:none;width:46px;height:46px;flex:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:0;border-radius:12px;background:#ffffff14;cursor:pointer}
+  .nav-burger span{display:block;width:20px;height:2px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
+  .nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  @media(max-width:1080px){.nav-burger{display:flex}
+    .tn-links{display:none;position:absolute;top:100%;left:-24px;right:-24px;flex-direction:column;align-items:stretch;gap:0;padding:6px 24px 22px;background:#080a18;box-shadow:0 30px 60px #000a}
+    .tn-links.open{display:flex}.tn-links a{padding:15px 2px;font-size:17px;border-bottom:1px solid #ffffff17}.tn-links a.tn-cta{margin-top:16px;border:0}}
+  @media(max-width:820px){.tn-in,.tf{width:calc(100% - 40px)}.tn-in{height:64px}}
+  footer{border-top:1px solid #ffffff1f;background:#04050b;color:#b2b8d6;font:15px/1.6 "Public Sans",system-ui,sans-serif}
+  .tf{display:grid;gap:20px;padding:48px 0 60px}
+  .tf-links{display:flex;flex-wrap:wrap;gap:2px 26px}
+  .tf-links a,.tf-links button{padding:9px 0;border:0;background:none;color:#d5d8ee;font:inherit;text-decoration:none;cursor:pointer}
+  .tf-links a:hover,.tf-links button:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+  .tf p{margin:0;max-width:92ch;font-size:14px;color:#8d94b8}
+  .tn [hidden],.tf [hidden]{display:none!important}
+
   /* Midnight Terminal — committed dark design */
   :root{
     --brand:#7c7cff; --brand-2:#b18cff; --brand-3:#2fd4f5;
@@ -61,22 +94,6 @@
   .num{font-variant-numeric:tabular-nums}
 
   /* ---------- nav ---------- */
-  .nav{position:sticky; top:0; z-index:50; backdrop-filter:blur(14px);
-    background:color-mix(in srgb,var(--bg) 82%,transparent); border-bottom:1px solid var(--line-soft)}
-  .nav-in{display:flex; align-items:center; gap:22px; height:88px}
-  .mark{width:52px;height:52px;border-radius:14px;background:var(--brand-grad);
-    display:grid;place-items:center;box-shadow:var(--sh-brand);flex:none}
-  .mark svg{width:30px;height:30px}
-  .wordmark{display:flex;flex-direction:column;line-height:1.14; text-decoration:none;color:var(--ink)}
-  .wordmark{flex:none;padding:4px 0}
-  .wordmark b{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:21px;letter-spacing:.01em;white-space:nowrap}
-  .wordmark span{white-space:nowrap}
-  .wordmark b .serif-i{font-size:22px}
-  .wordmark span{font-size:11.5px;letter-spacing:.24em;color:var(--ink-3);font-weight:600}
-  .nav-links{display:flex;gap:18px;margin-left:auto;align-items:center}
-  .nav-links a{white-space:nowrap}
-  .nav-links a{font-size:16px;font-weight:600;color:var(--ink-2);text-decoration:none}
-  .nav-links a:hover{color:var(--brand-ink)}
   .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 24px;
     font-weight:700;font-size:14.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;
     transition:transform .15s ease, box-shadow .15s ease}
@@ -87,31 +104,6 @@
   .btn-brand:hover{transform:translateY(-1px);box-shadow:0 12px 40px rgba(124,124,255,.55)}
   .btn-ghost{border-color:var(--line);color:var(--ink);background:var(--surface)}
   .btn-ghost:hover{border-color:var(--brand)}
-  .nav .btn{padding:12px 22px;font-size:15.5px}
-  .nav-burger{display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);
-    border-radius:10px;width:46px;height:46px;cursor:pointer;
-    flex-direction:column;justify-content:center;align-items:center;gap:5px;flex:none}
-  .nav-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s ease,opacity .2s ease}
-  .nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-  .nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
-  .nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-  .nav-burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
-  @media (max-width:1520px){
-    .nav-in{position:relative;height:72px;gap:16px}
-    .mark{width:44px;height:44px;border-radius:12px}
-    .mark svg{width:25px;height:25px}
-    .wordmark b{font-size:17px}.wordmark b .serif-i{font-size:18px}
-    .wordmark span{font-size:10px}
-    .nav-burger{display:flex}
-    .nav-links{display:none;position:absolute;top:100%;left:-24px;right:-24px;z-index:49;
-      flex-direction:column;align-items:stretch;gap:0;margin-left:0;
-      background:var(--surface);border-bottom:1px solid var(--line);
-      padding:6px 24px 18px;box-shadow:var(--sh-card)}
-    .nav-links.open{display:flex}
-    .nav-links a:not(.btn){padding:13px 4px;font-size:16px;border-bottom:1px solid var(--line-soft)}
-    .nav-links a:not(.btn)::after{content:none}
-    .nav-links .btn{margin-top:12px;justify-content:center}
-  }
 
   /* ---------- hero ---------- */
   .hero{padding:84px 0 40px; position:relative; overflow:hidden}
@@ -502,14 +494,8 @@
   .vs .faq{margin:0 0 24px}
   .sources{font-size:14px;color:var(--ink-3)}
 
-  /* ---------- footer ---------- */
-  footer{border-top:1px solid var(--line-soft);padding:44px 0 60px;background:var(--surface)}
-  .foot{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-  .foot .wordmark b{font-size:15px}
-  .foot-right{margin-left:auto;color:var(--ink-3);font-size:13px;max-width:52ch}
 
   /* ---------- stand-out layer ---------- */
-  #cosmos{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
   .progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brand-grad);z-index:60;
     border-radius:0 3px 3px 0;transition:width .1s linear}
   .sec-head{perspective:640px}
@@ -537,7 +523,6 @@
     from{transform:translateZ(0)}
     to{transform:translateZ(12px)}
   }
-  #ribbons{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
   .hero .wrap{position:relative}
   .stage{border:1px solid color-mix(in srgb,var(--brand) 40%,var(--stage-line));
     box-shadow:0 16px 50px -12px rgba(0,0,0,.6),
@@ -550,10 +535,6 @@
   .plan:hover::after,.bundle:hover::after,.soon-card:hover::after{opacity:1}
   .plan,.bundle{transition:transform .25s ease,box-shadow .25s ease}
   .plan:hover,.bundle:hover{transform:translateY(-4px);box-shadow:var(--sh-card),var(--sh-brand)}
-  .nav-links a:not(.btn){position:relative}
-  .nav-links a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;
-    background:var(--brand-grad);border-radius:2px;transition:right .25s ease}
-  .nav-links a:not(.btn):hover::after{right:0}
   .rv-in{animation:rise .7s cubic-bezier(.22,.8,.28,1) backwards}
   @keyframes rise{from{opacity:0;transform:translateY(26px)}}
 
@@ -573,7 +554,6 @@
     .contact-row .btn{width:100%;justify-content:center}
     .aud-strip{padding:40px 0 0}
     .ticker{margin-top:32px}
-    .foot-right{margin-left:0}
   }
 
   /* ---------- Trilogy Ai Chat (/ai-chat/) ---------- */
@@ -637,43 +617,64 @@
     *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
     .ticker-track{animation:none}
   }
+
+  /* ---------- new look (December 2026): one quiet dark ground, white buttons, colour kept for the logo and the products ---------- */
+  :root{--bg:#04050b;--surface:#0b0d1e;--surface-2:#13162c;--line:#ffffff1f;--line-soft:#ffffff14;--ink:#f3f4ff;--ink-2:#b2b8d6;--ink-3:#8d94b8;--brand:#8c6cff;--brand-ink:#c3b6ff;--brand-soft:#17142f;--sh-card:none;--sh-brand:none}
+  body{background:var(--bg);font-size:17px}
+  h1,h2,h3{letter-spacing:-.02em;font-weight:700}
+  .grad-text{background:none;color:inherit;-webkit-text-fill-color:currentColor}
+  .wrap{max-width:1288px}
+  .btn{min-height:48px;font-size:15.5px;transition:background .2s}
+  .btn-brand,.btn-brand:hover{background:#fff;color:#0b0b22;border-color:transparent;text-shadow:none;box-shadow:none;transform:none;font-weight:700}.btn-brand:hover{background:#dcdcff}
+  .btn-ghost{background:#ffffff14;border-color:#ffffff33}.btn-ghost:hover{background:#ffffff29;border-color:#ffffff33}
+  .progress{display:none}
+  .sec-head{max-width:none;margin:0 0 56px;text-align:left;justify-items:start}.sec-head::before{display:none}.sec-head h1,.sec-head h2{font-size:clamp(38px,5.6vw,72px);font-weight:700;letter-spacing:-.025em;text-shadow:none;max-width:16em}.sec-head p{font-size:19px}
+  .section[style]{background:none!important;border:0!important}
+  .plan,.bundle,.pillar,.founder,.quote,.method,.trial-offer,.shipped,.matrix-scroll,.faq details,.soon-card{border-color:transparent;border-radius:20px;box-shadow:none}
+  .plan:hover,.bundle:hover{transform:none;box-shadow:none}.plan::after,.bundle::after{display:none}
+  .plan.hl,.bundle.hl{border-color:#8c6cff}
+  .plans{justify-content:flex-start}.bundles-head{max-width:none}.founders{justify-content:start;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .plan .cycle,.bundle .cycle,.plans-label,.log .prod{letter-spacing:0;text-transform:none;font-size:14px;font-weight:600}
+  .plan .feat li{display:block;position:relative;padding-left:20px}.feat li::before{border-radius:50%;background:#2fd4f5;transform:none}.plan .feat li::before{position:absolute;left:0;top:.5em;margin:0}
+  .yr-deal .pct{text-transform:none;letter-spacing:0;font-size:12px}
+  .quote .avatar{background:#2c2566}
+  .faq{max-width:none}.faq details{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0}.faq summary{font-size:18px}
+  .bio{max-width:none}
+  .aic-mark{width:76px;height:76px;background:none;box-shadow:none}.aic-mark img{width:76px;height:76px}.aic-send{background:#fff;color:#0b0b22}
+  @media (max-width:640px){.sec-head{margin-bottom:36px}}
+  img{height:auto}
+  .plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}.plans>.plan{min-width:0}
+  .plans-label{text-align:left;margin-inline:0}
+  .yr-deal{flex-wrap:wrap;gap:4px 10px}.yr-deal .pct{margin-left:0}.yr-deal .yr-link{margin-left:0;font-size:14px}.bundle .yr-link{font-size:14px}
+  .bundle .b-save{border-radius:12px}
+  .matrix,.pricing-quote{max-width:none}.matrix h3{text-align:left;font-size:32px}.matrix-note{text-align:left}.pricing-quote{margin-inline:0;max-width:900px}
+  .contact-row{justify-content:flex-start}
+  .faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px}.faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"";flex:none;width:9px;height:9px;margin-right:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s ease}.faq details[open] summary::after{transform:rotate(225deg)}
 </style>
 
-<nav class="nav">
-  <div class="wrap nav-in">
-    <div class="mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round">
-        <path d="M12 3 L21 19 L3 19 Z"/><path d="M12 10 L16.5 19 L7.5 19 Z" opacity=".55"/>
-      </svg>
-    </div>
-    <a class="wordmark" href="/#top">
-      <b>Trilogy <span class="serif-i">Trading</span> Tools</b>
-      <span>SCANNER · JOURNAL · WEALTH</span>
-    </a>
-    <button class="nav-burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-    <div class="nav-links" id="navLinks">
-      <a href="/#scanner">3T Pro Scanner</a>
-      <a href="/#journal">Trilogy Journal</a>
-      <a href="/#wealth">Wealth Builder</a>
+<nav class="tn" id="siteNav" aria-label="Main">
+  <div class="tn-in">
+    <a class="tn-brand" href="/"><img src="/media/mark.svg" alt="" width="40" height="40">Trilogy Trading Tools</a>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    <div class="tn-links" id="navLinks">
+      <a href="/#scanner">Scanner</a>
+      <a href="/#journal">Journal</a>
+      <a href="/#wealth">Wealth</a>
       <a href="/#dividends">Dividends</a>
       <a href="/pricing/">Pricing</a>
       <a href="/about/">About</a>
       <a href="/ai-chat/">Ai Chat</a>
       <a href="/blog/" data-blog-link hidden>Blog</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn-brand" href="/pricing/">Start free trial</a>
+      <a class="tn-cta" href="/pricing/">Start free trial</a>
     </div>
   </div>
 </nav>
-
 
 <!-- ============ ABOUT ============ -->
 <section class="section" id="about">
   <div class="wrap">
     <div class="sec-head">
-      <canvas class="ghost-cv" data-word="ABOUT" aria-hidden="true"></canvas>
       <h1>Built by traders who <span class="serif-i grad-text">live</span> in these tools</h1>
       <p>Trilogy Trading Tools started as the software we built for our own trading — a scanner we watch every premarket, a journal that keeps us honest, and a budget that protects what the market gives us. We rent out the exact tools we run live, and every update we ship is one we wanted for ourselves first.</p>
     </div>
@@ -730,7 +731,6 @@
 <section class="section" id="contact" style="background:color-mix(in srgb,var(--surface) 82%,transparent);border-block:1px solid var(--line-soft)">
   <div class="wrap">
     <div class="sec-head" style="margin-bottom:28px">
-      <canvas class="ghost-cv" data-word="CONTACT" aria-hidden="true"></canvas>
       <h2>Questions? We <span class="serif-i grad-text">answer</span></h2>
       <p>Rentals, bundles, free trials, or anything about your data — email us and a real trader replies, usually within a day.</p>
     </div>
@@ -740,31 +740,24 @@
   </div>
 </section>
 <footer>
-  <div class="wrap foot">
-    <div class="mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round">
-        <path d="M12 3 L21 19 L3 19 Z"/><path d="M12 10 L16.5 19 L7.5 19 Z" opacity=".55"/>
-      </svg>
-    </div>
-    <div class="wordmark">
-      <b>Trilogy <span class="serif-i">Trading</span> Tools</b>
-      <span>SCANNER · JOURNAL · WEALTH</span>
-    </div>
-    <div class="foot-links">
+  <div class="tf">
+    <a class="tn-brand" href="/"><img src="/media/mark.svg" alt="" width="40" height="40" loading="lazy">Trilogy Trading Tools</a>
+    <div class="tf-links">
       <a href="/about/">About</a>
       <a href="/pricing/">Pricing</a>
       <a href="/blog/" data-blog-link hidden>Blog</a>
+      <a href="/ai-chat/">Ai Chat</a>
       <a href="/vs/trade-ideas">vs Trade Ideas</a>
       <a href="/vs/tradezella">vs TradeZella</a>
       <a href="/vs/tradetracker">vs TradeTracker</a>
       <a href="/changelog/">Changelog</a>
-      <a href="#contact">Contact</a>
+      <a href="/#contact">Contact</a>
       <a href="https://www.linkedin.com/in/keith-harasymiw-2a2323237/" rel="noopener" target="_blank">Keith on LinkedIn</a>
       <a href="https://www.linkedin.com/in/leo-suen-4073b5214/" rel="noopener" target="_blank">Leo on LinkedIn</a>
       <button type="button" data-dlg="dlgPrivacy">Privacy</button>
       <button type="button" data-dlg="dlgTerms">Terms</button>
     </div>
-    <p class="foot-right">© 2026 Trilogy Trading Tools. Tools for education and process — nothing here is financial advice. Trading involves substantial risk of loss.</p>
+    <p>© 2026 Trilogy Trading Tools. Tools for education and process. Nothing here is financial, tax or legal advice. Trading involves substantial risk of loss. Market data may lag or contain errors.</p>
   </div>
 </footer>
 
@@ -836,10 +829,6 @@
   function $$(selector) {
     return [...document.querySelectorAll(selector)];
   }
-  function cssVar(name, fallback) {
-    const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-    return value || fallback;
-  }
 
   // src/chrome.ts
   function initProgressBar() {
@@ -906,393 +895,6 @@
     }));
   }
 
-  // src/ribbons.ts
-  var FALLBACK_COLORS = ["#5b5bf0", "#8b5cf6", "#12b5d6"];
-  function initHeroRibbons() {
-    const cv = $("#ribbons");
-    if (!cv) return;
-    const ctx = cv.getContext("2d");
-    if (!ctx) return;
-    const colors = ["--brand", "--brand-2", "--brand-3"].map((v, i) => cssVar(v, FALLBACK_COLORS[i]));
-    let w = 0, h = 0;
-    const t0 = performance.now();
-    function size() {
-      const r = cv.parentElement.getBoundingClientRect();
-      w = cv.width = r.width * devicePixelRatio;
-      h = cv.height = r.height * devicePixelRatio;
-    }
-    size();
-    addEventListener("resize", size);
-    function draw(now) {
-      const t = (now - t0) / 1e3;
-      ctx.clearRect(0, 0, w, h);
-      ctx.globalCompositeOperation = "lighter";
-      colors.forEach((color, k) => {
-        const yBase = h * (0.28 + k * 0.22);
-        const amp = h * 0.09;
-        const speed = 0.35 + k * 0.12;
-        ctx.beginPath();
-        for (let x = 0; x <= w; x += w / 70) {
-          const y = yBase + Math.sin(x / w * 4.2 + t * speed + k * 2.1) * amp + Math.sin(x / w * 9.5 - t * speed * 0.7 + k) * amp * 0.35;
-          x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
-        }
-        ctx.strokeStyle = color;
-        ctx.globalAlpha = 0.17;
-        ctx.lineWidth = 34 * devicePixelRatio;
-        ctx.lineCap = "round";
-        ctx.filter = `blur(${18 * devicePixelRatio}px)`;
-        ctx.stroke();
-        ctx.filter = "none";
-        ctx.globalAlpha = 0.5;
-        ctx.lineWidth = 2 * devicePixelRatio;
-        ctx.stroke();
-      });
-      ctx.globalAlpha = 1;
-      ctx.globalCompositeOperation = "source-over";
-      if (!reduced) requestAnimationFrame(draw);
-    }
-    requestAnimationFrame(draw);
-  }
-
-  // src/cosmos.ts
-  function initCosmos() {
-    const cv = document.createElement("canvas");
-    cv.id = "cosmos";
-    document.body.prepend(cv);
-    const ctx = cv.getContext("2d");
-    if (!ctx) return;
-    const DPR = devicePixelRatio;
-    let W = 0, H = 0;
-    let stars = [];
-    let meteors = [];
-    let bolt = null;
-    let boltT = 0;
-    let nextMeteor = performance.now() + 2200;
-    let nextBolt = performance.now() + 5e3;
-    function size() {
-      W = cv.width = innerWidth * DPR;
-      H = cv.height = innerHeight * DPR;
-      stars = [];
-      const count = Math.min(320, Math.round(W * H / (11e3 * DPR * DPR)));
-      for (let i = 0; i < count; i++) {
-        stars.push({
-          x: Math.random() * W,
-          y: Math.random() * H,
-          r: (Math.random() * 1.1 + 0.3) * DPR,
-          ph: Math.random() * 6.28,
-          sp: 0.4 + Math.random()
-        });
-      }
-    }
-    size();
-    addEventListener("resize", size);
-    function spawnMeteor() {
-      meteors.push({
-        x: Math.random() * W * 0.85,
-        y: Math.random() * H * 0.35,
-        vx: (6 + Math.random() * 7) * DPR,
-        vy: (2.5 + Math.random() * 3) * DPR,
-        life: 1
-      });
-    }
-    function spawnBolt() {
-      const pts = [];
-      let x = W * (0.12 + Math.random() * 0.76);
-      let y = -10 * DPR;
-      pts.push([x, y]);
-      while (y < H * (0.5 + Math.random() * 0.3)) {
-        x += (Math.random() - 0.5) * 90 * DPR;
-        y += (26 + Math.random() * 48) * DPR;
-        pts.push([x, y]);
-      }
-      const forkAt = 1 + Math.floor(Math.random() * (pts.length - 2));
-      const br = [[...pts[forkAt]]];
-      let bx = pts[forkAt][0], by = pts[forkAt][1];
-      for (let i = 0; i < 3; i++) {
-        bx += (Math.random() - 0.2) * 70 * DPR;
-        by += (20 + Math.random() * 30) * DPR;
-        br.push([bx, by]);
-      }
-      bolt = { pts, br };
-      boltT = 1;
-    }
-    function poly(points) {
-      ctx.beginPath();
-      points.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]));
-      ctx.stroke();
-    }
-    function draw(now) {
-      ctx.clearRect(0, 0, W, H);
-      for (const s of stars) {
-        const twinkle = 0.35 + 0.65 * Math.abs(Math.sin(now / 1100 * s.sp + s.ph));
-        ctx.globalAlpha = twinkle * 0.85;
-        ctx.fillStyle = "#cdd6ff";
-        ctx.beginPath();
-        ctx.arc(s.x, s.y, s.r, 0, 6.283);
-        ctx.fill();
-      }
-      if (now > nextMeteor) {
-        spawnMeteor();
-        nextMeteor = now + 2600 + Math.random() * 5e3;
-      }
-      meteors = meteors.filter((m) => m.life > 0);
-      for (const m of meteors) {
-        m.x += m.vx;
-        m.y += m.vy;
-        m.life -= 0.014;
-        const g = ctx.createLinearGradient(m.x, m.y, m.x - m.vx * 13, m.y - m.vy * 13);
-        g.addColorStop(0, `rgba(214,225,255,${0.95 * m.life})`);
-        g.addColorStop(1, "rgba(214,225,255,0)");
-        ctx.globalAlpha = 1;
-        ctx.strokeStyle = g;
-        ctx.lineWidth = 1.8 * DPR;
-        ctx.lineCap = "round";
-        ctx.beginPath();
-        ctx.moveTo(m.x, m.y);
-        ctx.lineTo(m.x - m.vx * 13, m.y - m.vy * 13);
-        ctx.stroke();
-      }
-      if (now > nextBolt) {
-        spawnBolt();
-        nextBolt = now + 7e3 + Math.random() * 9e3;
-      }
-      if (bolt) {
-        boltT -= 0.05;
-        if (boltT <= 0) bolt = null;
-        else {
-          ctx.globalAlpha = boltT * (boltT > 0.72 ? 1 : 0.55);
-          ctx.strokeStyle = "#aebcff";
-          ctx.lineCap = "round";
-          ctx.shadowColor = "#7c7cff";
-          ctx.shadowBlur = 24 * DPR;
-          ctx.lineWidth = 2.4 * DPR;
-          poly(bolt.pts);
-          ctx.lineWidth = 1.3 * DPR;
-          poly(bolt.br);
-          ctx.shadowBlur = 0;
-          if (boltT > 0.85) {
-            ctx.globalAlpha = 0.06;
-            ctx.fillStyle = "#7c7cff";
-            ctx.fillRect(0, 0, W, H);
-          }
-        }
-      }
-      ctx.globalAlpha = 1;
-      if (!reduced) requestAnimationFrame(draw);
-    }
-    requestAnimationFrame(draw);
-  }
-
-  // src/candles.ts
-  function initCandleWords() {
-    const canvases = $$(".ghost-cv");
-    if (!canvases.length) return;
-    const GAIN = cssVar("--gain", "#0eae74");
-    const LOSS = cssVar("--loss", "#e0455e");
-    function setup(cv) {
-      const ctx = cv.getContext("2d");
-      if (!ctx) return;
-      const DPR = devicePixelRatio;
-      let W = 0, H = 0, step = 8;
-      let cells = [];
-      let born = performance.now();
-      let raf = 0;
-      let running = false;
-      function build() {
-        const r = cv.getBoundingClientRect();
-        W = cv.width = Math.max(2, Math.round(r.width * DPR));
-        H = cv.height = Math.max(2, Math.round(r.height * DPR));
-        const off = document.createElement("canvas");
-        off.width = W;
-        off.height = H;
-        const o = off.getContext("2d");
-        o.fillStyle = "#000";
-        o.font = `800 ${Math.round(H * 0.72)}px "Bricolage Grotesque",sans-serif`;
-        o.textAlign = "center";
-        o.textBaseline = "middle";
-        o.fillText(cv.dataset.word ?? "", W / 2, H * 0.46);
-        const px = o.getImageData(0, 0, W, H).data;
-        cells = [];
-        step = Math.max(7 * DPR, W / 120);
-        for (let x = step / 2; x < W; x += step) {
-          for (let y = step / 2; y < H; y += step) {
-            if (px[((y | 0) * W + (x | 0)) * 4 + 3] > 110) {
-              cells.push({
-                x,
-                y,
-                up: Math.random() > 0.42,
-                ph: Math.random() * 6.28,
-                hb: step * (0.55 + Math.random() * 0.75),
-                delay: x / W * 900 + Math.random() * 250
-              });
-            }
-          }
-        }
-        born = performance.now();
-      }
-      function draw(now) {
-        const t = now - born;
-        ctx.clearRect(0, 0, W, H);
-        const bodyWidth = step * 0.52;
-        for (const c of cells) {
-          const appear = Math.min(1, (t - c.delay) / 350);
-          if (appear <= 0) continue;
-          const flicker = Math.sin(now / 640 + c.ph);
-          const h = c.hb * (0.85 + 0.3 * flicker);
-          if (Math.random() < 15e-4) c.up = !c.up;
-          ctx.globalAlpha = appear * (0.4 + 0.28 * flicker * flicker);
-          ctx.fillStyle = c.up ? GAIN : LOSS;
-          ctx.fillRect(c.x - DPR * 0.7, c.y - h * 0.85, DPR * 1.4, h * 1.7);
-          ctx.fillRect(c.x - bodyWidth / 2, c.y - h / 2, bodyWidth, h);
-        }
-        ctx.globalAlpha = 1;
-        if (running && !reduced) raf = requestAnimationFrame(draw);
-      }
-      const head = cv.closest(".sec-head");
-      function start() {
-        if (running) return;
-        running = true;
-        born = performance.now();
-        if (head) {
-          head.classList.remove("fly");
-          void head.offsetWidth;
-          head.classList.add("fly");
-        }
-        raf = requestAnimationFrame(draw);
-      }
-      function stop() {
-        running = false;
-        cancelAnimationFrame(raf);
-        head?.classList.remove("fly");
-      }
-      build();
-      if (reduced) {
-        born = -1e6;
-        draw(performance.now());
-      } else {
-        const io = new IntersectionObserver(
-          (entries) => entries.forEach((e) => e.isIntersecting ? start() : stop()),
-          { threshold: 0.05 }
-        );
-        io.observe(cv);
-      }
-      addEventListener("resize", () => {
-        stop();
-        build();
-        if (reduced) {
-          born = -1e6;
-          draw(performance.now());
-        } else start();
-      });
-    }
-    const go = () => canvases.forEach(setup);
-    (document.fonts?.ready ?? Promise.resolve()).then(go).catch(go);
-  }
-
-  // src/ticker.ts
-  var ENTRIES = [
-    { symbol: "NRXS", company: "NRx Sustain", price: 4.18, changePct: 42.7 },
-    { symbol: "LGVN", company: "Longeveron", price: 3.62, changePct: 28.4 },
-    { symbol: "CYCC", company: "Cyclacel", price: 2.09, changePct: 21.6 },
-    { symbol: "GFAI", company: "Guardforce AI", price: 1.44, changePct: 18.2 },
-    { symbol: "MULN", company: "Mullen Auto", price: 0.87, changePct: -6.3 },
-    { symbol: "TOPS", company: "Top Ships", price: 6.55, changePct: 15.9 },
-    { symbol: "BDRX", company: "Biodexa", price: 1.92, changePct: 33.1 },
-    { symbol: "SINT", company: "SiNtx Tech", price: 0.61, changePct: 12.4 },
-    { symbol: "COSM", company: "Cosmos Health", price: 1.13, changePct: -4.1 },
-    { symbol: "VERB", company: "Verb Tech", price: 5.24, changePct: 24.8 }
-  ];
-  function render(track, entries, label) {
-    const cells = entries.map(({ symbol, company, price, changePct }) => {
-      const up = changePct >= 0;
-      return `<span class="tk"><b>${symbol}</b><span class="px num">${price.toFixed(2)}</span><span class="chg num ${up ? "up" : "dn"}">${up ? "▲" : "▼"} ${up ? "+" : ""}${changePct.toFixed(2)}%</span><span class="fl">${company.toUpperCase()}</span></span>`;
-    });
-    if (label) cells.unshift(`<span class="tk"><b class="tape-label">${label}</b></span>`);
-    const half = cells.join("");
-    track.innerHTML = half + half;
-  }
-  function initTicker() {
-    const track = $("#tickerTrack");
-    if (!track) return;
-    render(track, ENTRIES);
-    fetch("ticker-data.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : Promise.reject(new Error(String(r.status)))).then((data) => {
-      if (!Array.isArray(data.entries) || data.entries.length < 4) return;
-      const [y, m, d] = data.updated.split("-").map(Number);
-      const label = new Date(y, m - 1, d).toLocaleDateString("en-US", { month: "short", day: "numeric" });
-      render(track, data.entries, `TOP MOVERS · ${label}`);
-    }).catch(() => {
-    });
-  }
-
-  // src/stages.ts
-  var STEP_INTERVAL_MS = 4500;
-  function initStages() {
-    const rails = /* @__PURE__ */ new Map();
-    $$(".steps").forEach((rail) => {
-      const key = rail.dataset.demo;
-      if (key) rails.set(key, rail);
-    });
-    function setStep(demo, index) {
-      const rail = rails.get(demo);
-      if (!rail) return;
-      [...rail.children].forEach((step, j) => step.classList.toggle("on", j === index));
-      $$(`[data-shots="${demo}"] img`).forEach((img, j) => img.classList.toggle("on", j === index));
-    }
-    const timers = /* @__PURE__ */ new Map();
-    function startLoop(key) {
-      let i = 0;
-      setStep(key, 0);
-      timers.set(key, window.setInterval(() => {
-        i = (i + 1) % 3;
-        setStep(key, i);
-      }, STEP_INTERVAL_MS));
-    }
-    function stopLoop(key) {
-      const t = timers.get(key);
-      if (t !== void 0) {
-        clearInterval(t);
-        timers.delete(key);
-      }
-    }
-    const videos = $$(".stage-video video");
-    videos.forEach((v) => {
-      const lg = v.dataset.posterLg;
-      if (lg && v.getBoundingClientRect().width * devicePixelRatio > 700) v.poster = lg;
-    });
-    const saveData = Boolean(navigator.connection?.saveData) || matchMedia("(prefers-reduced-data: reduce)").matches;
-    if (reduced || saveData) {
-      videos.forEach((v) => v.setAttribute("controls", ""));
-      if (reduced) rails.forEach((rail) => [...rail.children].forEach((s) => s.classList.add("on")));
-      if (reduced) return;
-    } else {
-      const vio = new IntersectionObserver((entries) => entries.forEach((entry) => {
-        const v = entry.target;
-        if (entry.isIntersecting) {
-          v.preload = "auto";
-          v.play().catch(() => v.setAttribute("controls", ""));
-        } else if (!v.paused) v.pause();
-      }), { threshold: 0.2 });
-      videos.forEach((v) => vio.observe(v));
-    }
-    const running = /* @__PURE__ */ new Set();
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        const section = entry.target.closest("section");
-        if (!section) return;
-        const key = ["scanner", "journal", "wealth", "dividends"].find((k) => k === section.id);
-        if (!key) return;
-        if (entry.isIntersecting && !running.has(key)) {
-          running.add(key);
-          startLoop(key);
-        } else if (!entry.isIntersecting && running.has(key)) {
-          running.delete(key);
-          stopLoop(key);
-        }
-      });
-    }, { threshold: 0.25 });
-    $$(".stage").forEach((stage) => io.observe(stage));
-  }
-
   // src/checkout.ts
   var CHECKOUT_LIVE = true;
   var CHECKOUT_URL = "https://trilogy-trading-journal-production.up.railway.app/api/checkout";
@@ -1319,14 +921,14 @@
       return false;
     }
   }
-  var link = (id, interval) => `${CHECKOUT_URL}?product=${encodeURIComponent(id)}&interval=${interval}`;
+  var checkoutLink = (id, interval) => `${CHECKOUT_URL}?product=${encodeURIComponent(id)}&interval=${interval}`;
   function initCheckout() {
     if (!enabled()) return;
     document.documentElement.classList.add("checkout-on");
     $$("a[data-plan]").forEach((a) => {
       const p = PRODUCTS[a.dataset.plan ?? ""];
       if (!p || !p.ready) return;
-      a.href = link(p.id, p.yearlyOnly ? "year" : "month");
+      a.href = checkoutLink(p.id, p.yearlyOnly ? "year" : "month");
       a.removeAttribute("data-plan");
       if (!p.bundle && a.classList.contains("btn")) {
         a.textContent = "Start 7-day free trial";
@@ -1335,10 +937,10 @@
           const y = document.createElement("a");
           y.className = "yr-link";
           if (p.id === "tax-edge-starter") {
-            y.href = link("tax-edge-pro", "month");
+            y.href = checkoutLink("tax-edge-pro", "month");
             y.textContent = "Start with Pro";
           } else {
-            y.href = link(p.id, "year");
+            y.href = checkoutLink(p.id, "year");
             y.textContent = "Pay yearly";
           }
           yr.appendChild(y);
@@ -1351,7 +953,7 @@
       if (!p || !p.ready || card.querySelector(".b-buy")) return;
       const row = document.createElement("div");
       row.className = "b-buy";
-      row.innerHTML = `<a class="btn btn-brand" href="${link(p.id, "month")}">Get the ${name} · monthly</a><a class="yr-link" href="${link(p.id, "year")}">or pay the year upfront</a>`;
+      row.innerHTML = `<a class="btn btn-brand" href="${checkoutLink(p.id, "month")}">Get ${name.startsWith("The ") ? "" : "the "}${name}</a><a class="yr-link" href="${checkoutLink(p.id, "year")}">or pay the year upfront</a>`;
       card.appendChild(row);
     });
     $$('[data-when="launchlist"]').forEach((el) => {
@@ -1544,11 +1146,6 @@
   initCardSpotlight();
   initRevealOnScroll();
   initLegalDialogs();
-  initHeroRibbons();
-  initCosmos();
-  initCandleWords();
-  initTicker();
-  initStages();
   initCheckout();
   initAiChat();
 })();

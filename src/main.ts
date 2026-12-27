@@ -1,15 +1,10 @@
 /**
- * Trilogy Trading Tools — site entry point.
+ * Trilogy Trading Tools — script for every page except the homepage (that one is src/home.ts).
  *
  * Each feature lives in its own module; this file only wires them up.
- * The bundle is built by scripts/build.mjs (esbuild) and inlined into index.html.
+ * The bundle is built by scripts/build.mjs (esbuild) and inlined into each page.
  */
 import { initProgressBar, initCardSpotlight, initRevealOnScroll, initLegalDialogs, initMobileNav } from './chrome';
-import { initHeroRibbons } from './ribbons';
-import { initCosmos } from './cosmos';
-import { initCandleWords } from './candles';
-import { initTicker } from './ticker';
-import { initStages } from './stages';
 import { initCheckout } from './checkout';
 import { initAiChat } from './aichat';
 
@@ -18,10 +13,5 @@ initProgressBar();
 initCardSpotlight();
 initRevealOnScroll();
 initLegalDialogs();
-initHeroRibbons();
-initCosmos();
-initCandleWords();
-initTicker();
-initStages();
 initCheckout();
 initAiChat();

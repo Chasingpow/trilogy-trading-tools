@@ -1,0 +1,243 @@
+<style>
+/* Trilogy brand: night navy, violet to cyan, Bricolage Grotesque + Public Sans. The page runs premarket dark -> daylight -> night. */
+:root{color-scheme:dark;--night:#04050b;--ink:#f3f4ff;--soft:#b2b8d6;--day:#eceeff;--dayink:#14143a;--daysoft:#4d5179;--violet:#8c6cff;--cyan:#2fd4f5;--mint:#5cf0bd;--beam:linear-gradient(100deg,#7657ff,#5a7bff 55%,#1ba6e4)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--night)}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;font-weight:700;line-height:1.04;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5.2vw,64px)}h3{font-size:21px;line-height:1.2;letter-spacing:-.01em}
+p{margin:0;text-wrap:pretty}a{color:inherit}img,video{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;background:#fff;color:#0b0b22;transition:background .2s,transform .2s}
+.btn:hover{background:#dcdcff}.btn.alt{background:#ffffff14;color:#fff;box-shadow:inset 0 0 0 1px #ffffff40}.btn.alt:hover{background:#ffffff29}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 64px;align-items:end}
+.intro p{font-size:19px;color:var(--soft)}.intro b{color:var(--ink);white-space:nowrap}
+.win{border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px #ffffff1f,0 50px 120px -30px var(--glow,#4a35d688);transform-origin:50% 100%;will-change:transform}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 48px}.facts p{color:var(--soft);margin-top:6px}
+.fine{font-size:14px;color:#8d94b8}
+@media(max-width:820px){.wrap{width:calc(100% - 40px)}.intro,.facts{grid-template-columns:1fr}.intro p{font-size:17px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.win{transform:none!important}.push{height:auto!important}}
+.big-line{font:600 clamp(24px,2.7vw,36px)/1.3 "Bricolage Grotesque",sans-serif!important;letter-spacing:-.015em;color:#fff!important}
+/* the shared nav floats over the film */
+.tn-brand img{height:40px;width:40px}
+.tn{position:fixed;inset:0 0 auto;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;transition:background .3s}.tn.on,.tn:has(.tn-links.open){background:#04050be6;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+[hidden]{display:none!important}
+dialog.legal{width:min(720px,100% - 32px);max-height:82vh;padding:0;border:0;border-radius:20px;background:#0b0d1e;color:var(--ink)}dialog.legal::backdrop{background:#02030acc}
+.legal-in{display:grid;gap:14px;max-height:82vh;padding:28px clamp(20px,4vw,36px);overflow-y:auto;font-size:15.5px;color:var(--soft)}.legal-in h3{font-size:28px;color:var(--ink)}.legal-in h4{margin:10px 0 0;color:var(--ink);font-size:17px}.legal-in ul{margin:0;padding-left:20px;display:grid;gap:6px}.legal-in b{color:var(--ink)}.legal-in .updated{font-size:13px}.close-x{position:sticky;top:0;justify-self:end;border:0;cursor:pointer;min-height:44px;font:700 15px "Public Sans",sans-serif}
+</style>
+<!--
+  Homepage (new look, December 2026). Built into /index.html by scripts/build.mjs.
+  Shared nav, footer and fonts: src/partials/*.html and src/shell.css. Behaviour: src/home.ts.
+  Filled by the build: __NAV__, __FOOTER__, __FAQ__ (from template.html, so the two never drift), __SHIPPED__ (changelog.json), __DIALOGS__, __CHECKOUT_FULL__, __SCRIPT__.
+-->
+__NAV__
+<style>
+.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;overflow:hidden;display:flex;align-items:center}
+.hero video{position:absolute;inset:0;height:100%;object-fit:cover;object-position:72% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#04050bcc,#04050b00 58%),linear-gradient(#04050b00 72%,#04050b)}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:24px;justify-items:start}
+h1{font-size:clamp(44px,7vw,96px);font-weight:750;max-width:6.6em}
+.hero p{font-size:20px;max-width:31em;color:#d5d8ee}.hero .trial{font-size:16px;color:var(--mint)}
+@media(min-width:821px) and (max-width:1279px){.hero video{width:116vw;height:auto;inset:50% auto auto -5vw;translate:0 -50%;-webkit-mask-image:linear-gradient(#0000,#000 16%,#000 84%,#0000);mask-image:linear-gradient(#0000,#000 16%,#000 84%,#0000)}h1{font-size:6.6vw}.hero p{font-size:18px;max-width:41vw}}
+@media(max-width:820px){.hero{align-items:flex-end;padding-bottom:36px;min-height:660px}
+ .hero video{height:62%;object-position:92% 50%}h1{max-width:none}.hero::after{background:linear-gradient(#04050b66,#04050b00 20%,#04050b00 34%,#04050b 60%)}
+ .hero .wrap{gap:16px}.hero p{font-size:17px}h1{font-size:clamp(30px,8.9vw,60px)}}
+</style>
+
+<header class="hero" id="top">
+  <video data-play poster="/media/hero.webp" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"><source src="/media/hero-720.mp4" media="(max-width:820px)" type="video/mp4"><source src="/media/hero.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <h1>Three tools. <span class="nb">One complete</span> trader.</h1>
+    <p>Find the move with the 3T Pro Scanner. Prove your edge in the Trilogy Journal. Grow what you keep with Wealth Builder.</p>
+    <div class="row"><a class="btn" href="#scanner">See the tools</a><a class="btn alt" href="#pricing">View pricing</a></div>
+    <p class="trial">Try any single tool free for 7 days. Cancel before day 8 and you pay nothing.</p>
+  </div>
+</header>
+<style>
+.ticker{overflow:hidden;border-block:1px solid #ffffff17;font-variant-numeric:tabular-nums}
+.ticker-track{display:flex;width:max-content;animation:tick 60s linear infinite}@keyframes tick{to{transform:translateX(-50%)}}
+.tk{display:flex;align-items:baseline;gap:10px;padding:14px 26px;white-space:nowrap;font-size:14px;color:#8d94b8}.tk b{color:#f3f4ff}.tk .up{color:var(--mint)}.tk .dn{color:#ff8ba0}.tk .fl{font-size:12px}.tk .tape-label{color:#b9a5ff}
+@media(prefers-reduced-motion:reduce){.ticker{overflow-x:auto}}
+</style>
+<div class="ticker" id="ticker" aria-hidden="true" hidden><div class="ticker-track" id="tickerTrack"></div></div>
+
+<style>
+#scanner{--glow:#12c98455}
+.push{height:260vh;margin-top:-1px}
+.room{position:sticky;top:0;height:100vh;overflow:hidden;background:#04050b}
+.set{position:absolute;left:50%;top:50%;width:max(100vw,177.78vh);aspect-ratio:16/9;translate:-50% -50%;will-change:transform}
+.set>*{position:absolute}.set>img{inset:0;height:100%}
+.set video{left:30.1%;top:32.8%;width:39.8%;height:34.4%;object-fit:cover;background:#050807}
+.room::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#04050b,#04050b00 26%,#04050b00 80%,#04050b);opacity:var(--edge,1)}
+.room h2{position:absolute;z-index:1;inset:clamp(92px,13vh,150px) 24px auto;text-align:center;font-size:clamp(36px,5.6vw,84px);text-shadow:0 2px 40px #04050b}
+.after{padding-top:clamp(48px,6vw,84px)}.close-up{display:none}
+@media(max-width:820px),(max-aspect-ratio:1/1){.push{height:auto}.room{position:relative;height:auto;padding-top:64px}.room h2{position:static;padding:0 20px;margin-bottom:0;z-index:2;font-size:clamp(36px,8vw,60px)}
+ .set{position:relative;top:0;width:235vw;translate:-50% 0;-webkit-mask-image:linear-gradient(#0000,#000 24%);mask-image:linear-gradient(#0000,#000 24%)}.room::after{background:linear-gradient(#04050b00 82%,#04050b)}.room h2{position:relative;inset:auto}
+ .close-up{display:block;margin-bottom:14px}.close-up video{aspect-ratio:4/5;object-fit:cover;object-position:29.5% 50%}.after{padding-top:8px}}
+.exit{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center;padding:clamp(72px,9vw,130px) 0}
+.exit h2{font-size:clamp(32px,4vw,48px)}.exit dl{margin:28px 0 0;display:grid;gap:18px}.exit dt{font:700 19px/1.3 "Bricolage Grotesque",sans-serif}.exit dd{margin:4px 0 0;color:var(--soft)}
+@media(max-width:820px){#scanner video{aspect-ratio:4/5;object-position:29.5% 50%}.exit{grid-template-columns:1fr}.exit .win{order:2}}
+</style>
+<section id="scanner">
+<div class="push" id="push"><div class="room">
+  <h2 id="roomTitle">Find the gappers before the crowd</h2>
+  <div class="set" id="set"><video data-play src="/media/scanner.mp4" poster="/media/scanner.webp" muted loop playsinline preload="none" aria-label="Recording of the 3T Pro Scanner with ranked gappers beside two live charts"></video><img src="/media/room.webp" alt="" loading="lazy" width="2720" height="1530"></div>
+</div></div>
+<div class="wrap after">
+  <div class="win close-up"><video data-play src="/media/scanner.mp4" poster="/media/scanner.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+  <div class="intro"><p class="big-line">The 3T Pro Scanner streams live data on small, mid and large caps and ranks every mover, from premarket through power hour.</p><p><b>$175 CAD a month.</b><br><span class="fine">On screen: real footage from a session in September 2026.</span></p></div>
+  <div class="facts" style="margin-top:52px">
+    <div><h3>Live gapper board</h3><p>Price, gap %, volume and float, streaming all session. Switch between small caps and mid / large caps in one click.</p></div>
+    <div><h3>Dual charts</h3><p>Separate timeframes and drawing tools, one click from any mover.</p></div>
+    <div><h3>Audio alerts</h3><p>Pick a sound, step away and let the scanner call you back.</p></div>
+  </div>
+  <div class="exit">
+    <div class="win"><img src="/img/scanner-risk-panel.webp" width="592" height="332" alt="Chart panel with momentum, VWAP, float, dilution history, squeeze score and exit ladder" loading="lazy"></div>
+    <div><h2>Know the exit before you enter</h2><dl>
+      <div><dt>Dilution check</dt><dd>Recent offerings and reverse splits from SEC filings, and how long ago they hit.</dd></div>
+      <div><dt>Squeeze read</dt><dd>Float, borrow fee, shares available and short volume on one line.</dd></div>
+      <div><dt>Exit ladder</dt><dd>Levels at VWAP and its multiples. Type your entry and your targets draw on the chart.</dd></div>
+    </dl><p class="fine" style="margin-top:22px">Signals and levels only, not advice.</p></div>
+  </div>
+</div></section>
+
+<style>
+.dawn{position:relative;height:clamp(420px,62vw,980px);overflow:hidden;background:#04050b}
+.dawn img{position:absolute;inset:-6% 0 0;height:106%;object-fit:cover;object-position:40% 50%}
+.dawn::after{content:"";position:absolute;inset:0;background:linear-gradient(#04050b,#04050b00 24%,#eceeff00 58%,#eceeffb3 82%,#eceeff 98%)}
+.day{background:var(--day);color:var(--dayink);--ink:var(--dayink);--soft:var(--daysoft);--glow:#5a48d666}
+.day .fine{color:#5f6388}.day .win{box-shadow:0 0 0 1px #14143a14,0 40px 90px -34px var(--glow)}
+.duo{display:grid;grid-template-columns:632fr 690fr;gap:24px;margin-top:24px}
+.duo .win{background:#fff;padding:10px;display:flex;align-items:center}
+#journal .edge{margin-top:clamp(36px,5vw,64px)}
+@media(max-width:820px){.duo{grid-template-columns:1fr;gap:16px}#journal .edge img{aspect-ratio:1.4;object-fit:cover;object-position:58% 50%}}
+</style>
+<div class="dawn" aria-hidden="true"><img src="/media/ridge.webp" alt="" id="ridge" loading="lazy"></div>
+<div class="day">
+<section id="journal"><div class="wrap">
+  <div class="intro"><h2>See which setups actually pay you</h2><p>Log a trade in seconds. The Trilogy Journal does the math and maps your edge in 3D, setup by setup. <b>$100 CAD a month.</b></p></div>
+  <div class="win edge" data-tilt><img src="/media/edge.webp" alt="The Edge Surface: one 3D ribbon per trading setup, plotted by time and cumulative profit" loading="lazy"></div>
+  <div class="duo">
+    <div class="win"><img src="/media/equity.webp" alt="Equity curve chart from the Trilogy Journal" loading="lazy"></div>
+    <div class="win"><img src="/media/setups.webp" alt="Net profit and loss by setup, with Breakout highest and Pullback negative" loading="lazy"></div>
+  </div>
+  <p class="fine" style="margin-top:16px">Screens from the Trilogy Journal. Figures shown are not a promise of results.</p>
+</div></section>
+<style>
+#wealth{padding-top:clamp(80px,11vw,160px)}
+.table{position:relative;overflow:hidden;margin-top:clamp(28px,4vw,56px)}
+.table .set{position:relative;top:0;width:100vw;translate:-50% 0}
+.table .set video{left:34.8%;top:40%;width:30.5%;height:34.4%;object-position:0 0}
+.table::before{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(#eceeff,#eceeff00 34%)}
+.day .table .fine{position:absolute;z-index:1;right:24px;bottom:16px;color:#2b2115;font-weight:600}
+@media(max-width:820px){.table{margin-top:24px}.table .set{width:200vw}}
+</style>
+<section id="wealth"><div class="wrap"><div class="intro"><h2>Keep what the market gives you</h2><p>Wealth Builder gives every dollar of income a job the moment it lands, tracks each bill before it's due and shows your goals filling up. <b>$200 CAD a year.</b></p></div></div>
+<div class="table"><div class="set"><video data-play src="/media/wealth.mp4" poster="/media/wealth.webp" muted loop playsinline preload="none" aria-label="Recording of the Wealth Builder dashboard on sample data"></video><img src="/media/laptop.webp" alt="" loading="lazy"></div><p class="fine">Real footage, sample data.</p></div>
+</section>
+</div>
+
+<style>
+#dividends{padding:clamp(80px,10vw,150px) 0 clamp(60px,7vw,100px);--glow:#12a5c866}#dividends .win{margin:clamp(36px,5vw,64px) 0 14px}#dividends .facts{margin-top:44px}
+</style>
+<section id="dividends"><div class="wrap">
+  <div class="intro"><h2>See what your dividends are really earning</h2><p>The Dividend Calendar puts every payout from your US and Canadian ETFs on one calendar, then checks whether that income is profit or your own money coming back. <b>$100 CAD a year.</b></p></div>
+  <div class="win" data-tilt><img src="/img/dividend-dashboard.webp" srcset="/img/dividend-dashboard-640.webp 640w, /img/dividend-dashboard.webp 1280w" sizes="(max-width:820px) 100vw, 1240px" width="1280" height="800" loading="lazy" alt="Dividend Calendar on a sample portfolio: $12,822 received in 2026 so far, a goal ring at 85% and monthly income bars"></div>
+  <p class="fine">Sample portfolio. General information for Canadian investors, not tax or financial advice.</p>
+  <div class="facts">
+    <div><h3>Account check</h3><p>Flags US-listed ETFs in a TFSA or FHSA losing 15% to US tax, and shows the yearly cost.</p></div>
+    <div><h3>Total return check</h3><p>Tells you when a high-yield ETF's falling price is eating the dividends it pays you.</p></div>
+    <div><h3>DRIP, per holding</h3><p>See the extra shares each payment buys and what compounding adds over a year.</p></div>
+  </div>
+</div></section>
+
+<style>
+.full{position:relative;min-height:min(860px,100svh);display:flex;align-items:center;overflow:hidden}
+.full>video{position:absolute;inset:0;height:100%;object-fit:cover;object-position:72% 50%}
+.full::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#04050bcc,#04050b00 60%),linear-gradient(#04050b00 75%,#04050b)}
+.full .wrap{position:relative;z-index:1;display:grid;gap:22px;justify-items:start}.full p{font-size:19px;max-width:28em;color:#d5d8ee}
+.full .amt{font:750 clamp(44px,5vw,64px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;color:#fff}.full .amt small{font:500 17px/1.4 "Public Sans",sans-serif;letter-spacing:0;display:block;margin-top:8px;color:#d5d8ee}.nb{white-space:nowrap}
+@media(min-width:821px) and (max-width:1279px){.full>video{width:116vw;height:auto;inset:50% auto auto -5vw;translate:0 -50%;-webkit-mask-image:linear-gradient(#0000,#000 16%,#000 84%,#0000);mask-image:linear-gradient(#0000,#000 16%,#000 84%,#0000)}.full p{font-size:18px;max-width:41vw}}
+@media(max-width:820px){.full{align-items:flex-end;min-height:760px;padding-bottom:40px}.full>video{height:58%;object-position:92% 50%}.full::after{background:linear-gradient(#04050b00 28%,#04050b 56%)}.full p{font-size:17px}}
+</style>
+<section class="full"><video data-play poster="/media/hero.webp" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"><source src="/media/hero-720.mp4" media="(max-width:820px)" type="video/mp4"><source src="/media/hero.mp4" type="video/mp4"></video><div class="wrap">
+  <h2 style="max-width:9em"><span class="nb">Find it.</span> <span class="nb">Prove it.</span> <span class="nb">Keep it.</span></h2>
+  <p>The Full Trilogy puts both scanners, the Journal and Wealth Builder in one loop.</p>
+  <p class="amt">$325<small>CAD a month, instead of $492 bought separately</small></p>
+  <a class="btn" href="__CHECKOUT_FULL__">Get the Full Trilogy</a>
+</div></section>
+
+<style>
+.band{padding:clamp(72px,9vw,130px) 0}
+.price .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
+.price .lead{color:var(--soft);margin:16px 0 28px;max-width:46ch}
+.pick{border:0;margin:0;padding:0}.pick legend{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+.pick label{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:58px;border-top:1px solid #ffffff1f;cursor:pointer;font-weight:600}
+.pick label:hover{background:#ffffff0a}.pick input{appearance:none;width:24px;height:24px;margin:0;border:2px solid #8f97c8;border-radius:7px;display:grid;place-items:center;cursor:pointer}
+.pick input:checked{background:var(--cyan);border-color:var(--cyan)}.pick input:checked::after{content:"";width:11px;height:6px;border:solid #06122b;border-width:0 0 3px 3px;transform:translateY(-2px) rotate(-45deg)}
+.pick span{color:var(--soft);font-weight:500;white-space:nowrap}
+.sum{background:#eceeff;color:var(--dayink);border-radius:24px;padding:36px;display:grid;gap:14px;position:sticky;top:96px}
+.sum .big{font:750 clamp(52px,6vw,76px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em}.sum .big small{font:600 17px/1.3 "Public Sans",sans-serif;letter-spacing:0;display:block;margin-top:8px}
+.sum .big{display:flex;flex-wrap:wrap;gap:6px 16px}.sum .big i{font-style:normal;opacity:.6}
+.lines{list-style:none;margin:4px 0;padding:0}.lines li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid #14143a26}.lines b{white-space:nowrap}.lines .tot{font-weight:700;border-top:2px solid #14143a}.lines[hidden]{display:none}
+.lines li a{display:inline-block;margin-left:12px;font-weight:700;text-underline-offset:3px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#proof{padding:0 0 clamp(72px,9vw,130px)}#proof .proof{display:flex;flex-wrap:wrap;gap:14px}#proof a{display:flex;gap:12px;align-items:center;padding:14px 20px;border-radius:14px;background:#0b0d1e;text-decoration:none}#proof img{width:auto;height:28px}
+.sum .save{color:#0a7350;font-weight:700}.sum .btn{background:#14143a;color:#fff}.sum .btn:hover{background:#2c2a6b}
+.every{margin-top:34px}.every a{font-weight:600;text-underline-offset:4px}.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:clamp(64px,8vw,110px)}.more p{color:var(--soft);font-size:16px;margin-top:8px}.more b{display:block;margin-top:10px;color:var(--cyan)}
+@media(max-width:820px){.price .in{grid-template-columns:1fr}.sum{position:static;padding:28px 24px}}
+@media(max-width:820px){.more{grid-template-columns:1fr;gap:26px}}
+</style>
+<section class="price band" id="pricing"><div class="wrap">
+  <div class="in"><div><h2>Build your stack</h2><p class="lead">Tick the tools you want. If a bundle costs less, you'll see it. Prices in CAD, plus sales tax.</p><fieldset class="pick" id="pick"><legend>Tools</legend></fieldset></div>
+  <div class="sum" aria-live="polite"><h3 id="sName"></h3><div class="big" id="sPrice"></div><ul class="lines" id="sLines"></ul><p class="save" id="sSave"></p><p id="sWhat"></p><a class="btn" href="/pricing/" id="sGo"></a><p style="font-size:15px" id="sTerm"></p></div></div>
+  <p class="every"><a href="/pricing/">See every plan, yearly prices and the full comparison</a></p>
+  <div class="more" id="soon">
+    <div><h3>Halal 3T Scanner</h3><p>The 3T engine on an AAOIFI-screened universe, re-screened nightly. Screening is a filter, not a fatwa. <a href="/pricing/#screening">How we screen</a></p><b>$200 CAD a month</b></div>
+    <div><h3>The Reaction Lab</h3><p>How the tape reacts to CPI, FOMC, jobs day and six more releases, tested on years of 1-minute bars.</p><b>$50 CAD a month</b></div>
+    <div><h3>Trilogy Tax Edge</h3><p>An AI tax agent for traders that answers only from canada.ca and irs.gov, with five calculators.</p><b>From $39 CAD a month</b></div>
+  </div>
+</div></section>
+
+<style>
+.said{background:#0b0a22}
+.said .q{display:grid;grid-template-columns:1.35fr 1fr;gap:48px clamp(40px,7vw,110px);margin-top:48px}
+.said blockquote{margin:0}.said figure{margin:0}.said figure:first-child{grid-row:span 2}
+.said blockquote{color:#dfe1f6}.said figure:first-child blockquote{font:600 clamp(25px,2.9vw,38px)/1.25 "Bricolage Grotesque",sans-serif;letter-spacing:-.015em;color:#fff}
+.said figcaption{margin-top:16px;color:var(--soft);font-size:15px}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(40px,7vw,110px);margin-top:44px}
+.who>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:22px;align-items:start}.who img{border-radius:50%}.who p{color:var(--soft);margin-top:6px}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px}
+.faq details{border-top:1px solid #ffffff1f}.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:650;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"";position:absolute;right:8px;top:26px;width:9px;height:9px;border:solid var(--cyan);border-width:0 2px 2px 0;transform:rotate(45deg)}.faq [open] summary::after{transform:rotate(225deg);top:31px}
+.faq details p{color:var(--soft);padding:0 0 22px;max-width:64ch}
+@media(max-width:820px){.said .q,.who,.faq{grid-template-columns:1fr}.said .q{gap:36px}.who>div{grid-template-columns:76px minmax(0,1fr);gap:18px}}
+</style>
+<section class="said band" id="traders"><div class="wrap"><h2>What beta testers say</h2><div class="q">
+  <figure><blockquote>“The scanner flagged OMH breaking out of its morning range before I'd even pulled up the chart. Having setups come to me instead of digging through watchlists has made my mornings a lot more focused.”</blockquote><figcaption>Raymond L., day trader, on the 3T Pro Scanner</figcaption></figure>
+  <figure><blockquote>“Tax Edge showed me I was holding the wrong assets in the wrong accounts. Moving them around was a simple fix I'd been putting off for years, and now every new dollar goes where it makes the most sense.”</blockquote><figcaption>Jaspreet S., portfolio builder, on Tax Edge</figcaption></figure>
+  <figure><blockquote>“For the first time, I know where my extra money goes each month. Seeing it land against my goals and investments, instead of disappearing into my chequing account, keeps me consistent.”</blockquote><figcaption>Janet A., on Wealth Builder</figcaption></figure>
+</div><p class="fine" style="margin-top:36px">Individual experiences from November 2026, not a promise of results.</p></div></section>
+
+<section class="band wrap" id="about"><h2>Built by traders who use it</h2><div class="who">
+  <div><img src="/img/founder-keith.webp" width="104" height="104" alt="Keith Harasymiw" loading="lazy"><div><h3>Keith Harasymiw</h3><p>Co-founder, product and operations. More than 20 years in the markets, as a trader and as a developer building the tools he wished he'd had. <a href="/about/#keith">Read Keith's story</a></p></div></div>
+  <div><img src="/img/founder-leo.webp" width="104" height="104" alt="Leo Suen" loading="lazy"><div><h3>Leo Suen</h3><p>Co-founder, research and operations. An engineer who builds algorithmic trading strategies, from backtesting to live automated systems. <a href="/about/#leo">Read Leo's story</a></p></div></div>
+</div></section>
+
+<section class="band wrap faq" id="faq" style="padding-top:0"><h2>Before you join</h2><div>
+__FAQ__
+</div></section>
+<style>
+.last{background:#0b0a22}.last .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(40px,7vw,110px)}.last h2{font-size:clamp(30px,3.6vw,44px)}.last p{color:var(--soft);margin:16px 0 24px;max-width:44ch}
+.last ol{list-style:none;margin:20px 0 22px;padding:0}.last li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 16px;padding:13px 0;border-top:1px solid #ffffff1f;color:var(--soft);font-size:16px}.last li b{color:var(--ink)}.last time{font-size:14px;color:#8d94b8}
+@media(max-width:820px){.last .wrap{grid-template-columns:1fr}.last li{grid-template-columns:1fr}}
+</style>
+<section class="last band"><div class="wrap">
+  <div id="contact"><h2>Questions? We answer</h2><p>Trials, bundles, billing or anything about your data. Email us and a real trader replies, usually within a day.</p><div class="row"><a class="btn" href="mailto:info@trilogytradingtools.com?subject=Trilogy%20Trading%20Tools">Email us</a><a class="btn alt" href="/ai-chat/">Ask the Ai Chat</a></div><p style="margin-top:18px">info@trilogytradingtools.com</p></div>
+  <div><h2>Recently shipped</h2>__SHIPPED__<a href="/changelog/">Full changelog</a></div>
+</div></section>
+<!-- PROOF-BLOCK (filled by the build from src/proof.json when proof entries exist) -->
+__FOOTER__
+__DIALOGS__
+__SCRIPT__
