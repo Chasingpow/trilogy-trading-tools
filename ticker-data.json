@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "entries": [
     {
-      "symbol": "SGLY",
-      "company": "Compower Ltd.",
-      "price": 4.24,
-      "changePct": 126.73797
-    },
-    {
-      "symbol": "CLRB",
-      "company": "Cellectar Biosciences, Inc",
-      "price": 1.2,
-      "changePct": 105.65553
-    },
-    {
-      "symbol": "RETO",
-      "company": "ReTo Eco-Solutions, Inc.",
-      "price": 0.3098,
-      "changePct": -93.804
-    },
-    {
-      "symbol": "XIFR",
-      "company": "XPLR Infrastructure, LP",
-      "price": 10.78,
-      "changePct": 95.64428
-    },
-    {
-      "symbol": "WNW",
-      "company": "Meiwu Technology Company L",
-      "price": 1.05,
-      "changePct": 82.41835
-    },
-    {
-      "symbol": "NCI",
-      "company": "Neo-Concept International ",
-      "price": 2.51,
-      "changePct": -51.73077
-    },
-    {
-      "symbol": "AXNX",
-      "company": "Axonex AI Group Limited",
-      "price": 1.63,
-      "changePct": 81.01055
-    },
-    {
-      "symbol": "TAOP",
-      "company": "Taoping Inc.",
-      "price": 0.2926,
-      "changePct": 64.47442
+      "symbol": "SMX",
+      "company": "SMX (Security Matters) Pub",
+      "price": 7.705,
+      "changePct": 215.77869
     },
     {
       "symbol": "SXTC",
       "company": "China SXT Pharmaceuticals,",
-      "price": 0.411,
-      "changePct": -34.87561
+      "price": 0.788,
+      "changePct": 91.72749
     },
     {
-      "symbol": "NUCL",
-      "company": "Eagle Nuclear Energy Corp.",
-      "price": 3.54,
-      "changePct": 48.11715
+      "symbol": "CABO",
+      "company": "Cable One, Inc.",
+      "price": 0.45,
+      "changePct": -55
     },
     {
-      "symbol": "REBN",
-      "company": "Reborn Coffee, Inc.",
-      "price": 1.02,
-      "changePct": 47.61216
+      "symbol": "BDAI",
+      "company": "Biddance AI Systems, Inc.",
+      "price": 2.41,
+      "changePct": 82.57576
+    },
+    {
+      "symbol": "UCAR",
+      "company": "U Power Limited",
+      "price": 6.92,
+      "changePct": 70.8642
     },
     {
       "symbol": "ATER",
       "company": "Aterian, Inc.",
-      "price": 2.29,
-      "changePct": -31.84524
+      "price": 1.345,
+      "changePct": -41.26638
+    },
+    {
+      "symbol": "CTW",
+      "company": "CTW Cayman Class A Ordinar",
+      "price": 1.69,
+      "changePct": 65.68627
+    },
+    {
+      "symbol": "COOT",
+      "company": "Australian Oilseeds Holdin",
+      "price": 1.66,
+      "changePct": 59.61538
+    },
+    {
+      "symbol": "BQ",
+      "company": "Boqii Holding Limited",
+      "price": 0.4476,
+      "changePct": -40.85624
+    },
+    {
+      "symbol": "FFR",
+      "company": "FF EAI Robotics Ecosystem ",
+      "price": 1.06,
+      "changePct": 48.18957
+    },
+    {
+      "symbol": "BODI",
+      "company": "The Beachbody Company, Inc",
+      "price": 2.9,
+      "changePct": 47.5827
+    },
+    {
+      "symbol": "JEM",
+      "company": "707 Cayman Holdings Limite",
+      "price": 0.2476,
+      "changePct": -39.58028
     }
   ]
 }
