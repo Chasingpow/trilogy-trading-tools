@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "entries": [
     {
-      "symbol": "SMX",
-      "company": "SMX (Security Matters) Pub",
-      "price": 7.705,
-      "changePct": 215.77869
-    },
-    {
-      "symbol": "SXTC",
-      "company": "China SXT Pharmaceuticals,",
-      "price": 0.788,
-      "changePct": 91.72749
-    },
-    {
-      "symbol": "CABO",
-      "company": "Cable One, Inc.",
-      "price": 0.45,
-      "changePct": -55
-    },
-    {
-      "symbol": "BDAI",
-      "company": "Biddance AI Systems, Inc.",
-      "price": 2.41,
-      "changePct": 82.57576
-    },
-    {
-      "symbol": "UCAR",
-      "company": "U Power Limited",
-      "price": 6.92,
-      "changePct": 70.8642
-    },
-    {
-      "symbol": "ATER",
-      "company": "Aterian, Inc.",
-      "price": 1.345,
-      "changePct": -41.26638
-    },
-    {
-      "symbol": "CTW",
-      "company": "CTW Cayman Class A Ordinar",
-      "price": 1.69,
-      "changePct": 65.68627
-    },
-    {
-      "symbol": "COOT",
-      "company": "Australian Oilseeds Holdin",
-      "price": 1.66,
-      "changePct": 59.61538
-    },
-    {
-      "symbol": "BQ",
-      "company": "Boqii Holding Limited",
-      "price": 0.4476,
-      "changePct": -40.85624
-    },
-    {
-      "symbol": "FFR",
-      "company": "FF EAI Robotics Ecosystem ",
+      "symbol": "SEED",
+      "company": "Origin Agritech Limited",
       "price": 1.06,
-      "changePct": 48.18957
+      "changePct": 161.21242
     },
     {
-      "symbol": "BODI",
-      "company": "The Beachbody Company, Inc",
-      "price": 2.9,
-      "changePct": 47.5827
+      "symbol": "WTF",
+      "company": "Waton Financial Limited Or",
+      "price": 1.59,
+      "changePct": 118.70702
     },
     {
-      "symbol": "JEM",
-      "company": "707 Cayman Holdings Limite",
-      "price": 0.2476,
-      "changePct": -39.58028
+      "symbol": "NEXR",
+      "company": "Nexera Technologies Ltd",
+      "price": 0.6481,
+      "changePct": -54.99306
+    },
+    {
+      "symbol": "ENRD",
+      "company": "Einride AB",
+      "price": 0.7999,
+      "changePct": 90.45238
+    },
+    {
+      "symbol": "AUC",
+      "company": "ATIF Holdings Limited Ordi",
+      "price": 2.45,
+      "changePct": 66.66667
+    },
+    {
+      "symbol": "MAAS",
+      "company": "Maase Inc.",
+      "price": 12.07,
+      "changePct": -40.62961
+    },
+    {
+      "symbol": "YDDL",
+      "company": "One and one Green Technolo",
+      "price": 1.33,
+      "changePct": 66.25
+    },
+    {
+      "symbol": "LNKS",
+      "company": "Linkers Industries Limited",
+      "price": 1.02,
+      "changePct": 64.4896
+    },
+    {
+      "symbol": "ELPW",
+      "company": "Elong Power Holding Limite",
+      "price": 0.5432,
+      "changePct": -30.59034
+    },
+    {
+      "symbol": "CSAI",
+      "company": "Cloudastructure Inc. Cl A",
+      "price": 4.07,
+      "changePct": 57.75194
+    },
+    {
+      "symbol": "SNTI",
+      "company": "Senti Biosciences, Inc.",
+      "price": 1.84,
+      "changePct": 55.9322
+    },
+    {
+      "symbol": "CCOI",
+      "company": "Cogent Communications Hold",
+      "price": 2.905,
+      "changePct": -30.50239
     }
   ]
 }
