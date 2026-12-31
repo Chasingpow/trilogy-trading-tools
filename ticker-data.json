@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "entries": [
     {
-      "symbol": "SEED",
-      "company": "Origin Agritech Limited",
-      "price": 1.06,
-      "changePct": 161.21242
+      "symbol": "DFLI",
+      "company": "Dragonfly Energy Holdings ",
+      "price": 4,
+      "changePct": 173.9726
     },
     {
-      "symbol": "WTF",
-      "company": "Waton Financial Limited Or",
-      "price": 1.59,
-      "changePct": 118.70702
+      "symbol": "CYCU",
+      "company": "Cycurion, Inc. Common Stoc",
+      "price": 2.1,
+      "changePct": 131.99293
     },
     {
-      "symbol": "NEXR",
-      "company": "Nexera Technologies Ltd",
-      "price": 0.6481,
-      "changePct": -54.99306
+      "symbol": "LXEH",
+      "company": "Lixiang Education Holding ",
+      "price": 0.9365,
+      "changePct": -64.11877
     },
     {
-      "symbol": "ENRD",
-      "company": "Einride AB",
-      "price": 0.7999,
-      "changePct": 90.45238
+      "symbol": "JLHL",
+      "company": "Julong Holding Limited",
+      "price": 19.12,
+      "changePct": 77.03704
     },
     {
-      "symbol": "AUC",
-      "company": "ATIF Holdings Limited Ordi",
-      "price": 2.45,
-      "changePct": 66.66667
+      "symbol": "INTZ",
+      "company": "Intrusion Inc.",
+      "price": 0.2585,
+      "changePct": 72.21852
     },
     {
-      "symbol": "MAAS",
-      "company": "Maase Inc.",
-      "price": 12.07,
-      "changePct": -40.62961
+      "symbol": "WXM",
+      "company": "WF International Limited O",
+      "price": 0.381,
+      "changePct": -55.28169
     },
     {
-      "symbol": "YDDL",
-      "company": "One and one Green Technolo",
-      "price": 1.33,
-      "changePct": 66.25
+      "symbol": "FLL",
+      "company": "Full House Resorts, Inc.",
+      "price": 0.3959,
+      "changePct": 62.78783
+    },
+    {
+      "symbol": "NWGL",
+      "company": "CL Workshop Group Limited",
+      "price": 2.74,
+      "changePct": 59.30233
     },
     {
       "symbol": "LNKS",
       "company": "Linkers Industries Limited",
-      "price": 1.02,
-      "changePct": 64.4896
+      "price": 0.55,
+      "changePct": -46.07843
     },
     {
-      "symbol": "ELPW",
-      "company": "Elong Power Holding Limite",
-      "price": 0.5432,
-      "changePct": -30.59034
+      "symbol": "PLUT",
+      "company": "Plutus Financial Group Lim",
+      "price": 1,
+      "changePct": 51.28593
     },
     {
-      "symbol": "CSAI",
-      "company": "Cloudastructure Inc. Cl A",
-      "price": 4.07,
-      "changePct": 57.75194
+      "symbol": "TVRD",
+      "company": "Tvardi Therapeutics, Inc.",
+      "price": 1.33,
+      "changePct": 39.9558
     },
     {
-      "symbol": "SNTI",
-      "company": "Senti Biosciences, Inc.",
-      "price": 1.84,
-      "changePct": 55.9322
-    },
-    {
-      "symbol": "CCOI",
-      "company": "Cogent Communications Hold",
-      "price": 2.905,
-      "changePct": -30.50239
+      "symbol": "JEM",
+      "company": "707 Cayman Holdings Limite",
+      "price": 3.36,
+      "changePct": -42.85714
     }
   ]
 }
