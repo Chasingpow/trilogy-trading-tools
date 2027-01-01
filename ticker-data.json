@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "entries": [
     {
-      "symbol": "DFLI",
-      "company": "Dragonfly Energy Holdings ",
-      "price": 4,
-      "changePct": 173.9726
+      "symbol": "COPR",
+      "company": "Idaho Copper Corporation",
+      "price": 1.55,
+      "changePct": 153.26797
     },
     {
-      "symbol": "CYCU",
-      "company": "Cycurion, Inc. Common Stoc",
-      "price": 2.1,
-      "changePct": 131.99293
+      "symbol": "CPOP",
+      "company": "Pop Culture Group Co., Ltd",
+      "price": 3.27,
+      "changePct": 90.11628
     },
     {
-      "symbol": "LXEH",
-      "company": "Lixiang Education Holding ",
-      "price": 0.9365,
-      "changePct": -64.11877
+      "symbol": "SLXN",
+      "company": "Silexion Therapeutics Ltd.",
+      "price": 0.28,
+      "changePct": -77.41935
     },
     {
-      "symbol": "JLHL",
-      "company": "Julong Holding Limited",
-      "price": 19.12,
-      "changePct": 77.03704
+      "symbol": "VIVK",
+      "company": "Vivakor, Inc.",
+      "price": 1.03,
+      "changePct": 84.2576
     },
     {
-      "symbol": "INTZ",
-      "company": "Intrusion Inc.",
-      "price": 0.2585,
-      "changePct": 72.21852
+      "symbol": "APVO",
+      "company": "Aptevo Therapeutics Inc.",
+      "price": 2.53,
+      "changePct": 81.36201
     },
     {
-      "symbol": "WXM",
-      "company": "WF International Limited O",
-      "price": 0.381,
-      "changePct": -55.28169
-    },
-    {
-      "symbol": "FLL",
-      "company": "Full House Resorts, Inc.",
-      "price": 0.3959,
-      "changePct": 62.78783
-    },
-    {
-      "symbol": "NWGL",
-      "company": "CL Workshop Group Limited",
-      "price": 2.74,
-      "changePct": 59.30233
-    },
-    {
-      "symbol": "LNKS",
-      "company": "Linkers Industries Limited",
-      "price": 0.55,
-      "changePct": -46.07843
-    },
-    {
-      "symbol": "PLUT",
-      "company": "Plutus Financial Group Lim",
-      "price": 1,
-      "changePct": 51.28593
-    },
-    {
-      "symbol": "TVRD",
-      "company": "Tvardi Therapeutics, Inc.",
-      "price": 1.33,
-      "changePct": 39.9558
+      "symbol": "MNTK",
+      "company": "Montauk Renewables, Inc.",
+      "price": 0.3173,
+      "changePct": -52.7335
     },
     {
       "symbol": "JEM",
       "company": "707 Cayman Holdings Limite",
-      "price": 3.36,
-      "changePct": -42.85714
+      "price": 5.83,
+      "changePct": 73.5119
+    },
+    {
+      "symbol": "NAMI",
+      "company": "Jinxin Technology Holding ",
+      "price": 0.7972,
+      "changePct": 71.9215
+    },
+    {
+      "symbol": "UZX",
+      "company": "Linkage Global Inc. Class ",
+      "price": 1.03,
+      "changePct": -49.5098
+    },
+    {
+      "symbol": "CDTG",
+      "company": "CDT Environmental Technolo",
+      "price": 0.93,
+      "changePct": 41.61718
+    },
+    {
+      "symbol": "TONX",
+      "company": "TON Strategy Co.",
+      "price": 1.92,
+      "changePct": 41.17647
+    },
+    {
+      "symbol": "NVX",
+      "company": "Novonix Limited",
+      "price": 0.85,
+      "changePct": -45.16129
     }
   ]
 }
